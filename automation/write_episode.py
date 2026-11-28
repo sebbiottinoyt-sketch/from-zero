@@ -4,6 +4,8 @@ import sys
 
 from common import DATA, MOCK, ROOT, ask_json, config, ep_folder, load_json, log, save_json, state
 
+AUDIENCE_WORDS = ("FOLLOWER", "LIKES", "AUDIENCE")
+
 STR = {"type": "string"}
 SCHEMA = {
     "type": "object", "additionalProperties": False,
@@ -117,7 +119,8 @@ AUDIENCE RESULTS:
 - LEO'S CURRENT OUTFIT: {look}
 {note}
 - New followers: {col['new_followers']}, likes on the last episode: {col['likes_last_episode']} ->
-  the audience gave him ${col['money_from_audience']:,}.
+  the audience gave him ${col['money_from_audience']:,}. This audience money is ALREADY added automatically
+  in shot 1 (the counter rolls up there): do NOT add it as a money event yourself.
 - CASH at the start of this episode: ${col['net_worth_start']:,} (he ended last episode with
   ${prev.get('final_net_worth', 0):,}). HOME: {stats.get('home')}, JOB: {stats.get('job')}.
 
@@ -174,6 +177,7 @@ def build_episode(n, cfg, st, col, script):
                 continue
             img_of.append((src, None))
     cash = col["net_worth_start"]
+    aud = int(col.get("money_from_audience") or 0)
     scenes = []
     for i, s in enumerate(shots):
         name, prompt = img_of[i]
@@ -188,6 +192,9 @@ def build_episode(n, cfg, st, col, script):
         money = []
         for m in s.get("money", []):
             amt = int(m["amount"])
+            lab = (m.get("label") or "").upper()
+            if amt > 0 and ((i <= 2 and amt == aud) or any(w in lab for w in AUDIENCE_WORDS)):
+                continue  # i soldi del pubblico li aggiunge il programma (sotto), non GPT: niente doppio conteggio
             if amt < 0 and -amt > cash:  # non si spende piu' di quanto si ha
                 amt = -int(cash)
             if amt == 0:
@@ -251,6 +258,12 @@ def build_episode(n, cfg, st, col, script):
     finale = bool(script.get("is_arc_finale"))
     footer = cfg["episode"].get("finale_footer" if finale else "footer",
                                 "A NEW STORY STARTS TOMORROW" if finale else "TOMORROW 6PM · PART {next}")
+    start_cash = col["net_worth_start"]
+    if aud > 0 and scenes:
+        # il contatore parte da quanto aveva alla fine della puntata prima e sale con i soldi del pubblico
+        tgt = scenes[1] if len(scenes) > 1 else scenes[0]
+        tgt.setdefault("money", []).insert(0, {"amount": aud, "label": "FOLLOWERS + LIKES", "at": 0.5})
+        start_cash -= aud
     scenes.append({
         "image": scenes[-1]["image"], "darken": 0.45, "blur": 3, "duration": 5.0, "timer": "hide",
         "narration": script["vote"]["narration"].strip(), "camera": {"zoom": [1.05, 1.1]},
@@ -261,7 +274,7 @@ def build_episode(n, cfg, st, col, script):
     })
     caption = fans_section(script["instagram_caption"].strip(), col.get("supporters") or [], n - 1)
     ep = {"episode": n, "day_label": script["day_label"].upper()[:10], "title": script["title"],
-          **cfg["voice"], "caption_mode": "words", "net_worth": col["net_worth_start"],
+          **cfg["voice"], "caption_mode": "words", "net_worth": start_cash,
           "stats": prev.get("stats") or {"home": "NO", "job": "NO"}, "scenes": scenes,
           "instagram_caption": caption,
           "new_look": (script.get("new_look") or "").strip()[:400],
