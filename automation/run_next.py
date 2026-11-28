@@ -37,6 +37,9 @@ def make():
         log(f"L'episodio {n} è già pronto: pubblicalo prima di crearne un altro.")
         return None
     if last["episode"] > 1 and not last.get("media_id") and not MOCK:
+        if config().get("auto_publish") and last.get("auto"):
+            log(f"L'episodio {last['episode']} è pronto ma non ancora pubblicato: lo pubblica il passo successivo.")
+            return None
         raise SystemExit(f"L'episodio {last['episode']} non risulta pubblicato: pubblicalo (workflow "
                          "'Pubblica episodio') prima di crearne uno nuovo.")
     gap = config().get("min_hours_between_episodes", 20)
