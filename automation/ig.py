@@ -160,6 +160,37 @@ def publish_reel(video_url, caption, ai_label=True):
         time.sleep(10)
     else:
         raise SystemExit("Instagram ci mette troppo a elaborare il video")
-    pub = _post(f"{uid}/media_publish", {"creation_id": cid})
-    info = _get(pub["id"], {"fields": "id,permalink,timestamp"})
-    return info
+    started = time.time()
+    last_err = None
+    for attempt in range(4):
+        try:
+            pub = _post(f"{uid}/media_publish", {"creation_id": cid})
+            return _get(pub["id"], {"fields": "id,permalink,timestamp"})
+        except RuntimeError as e:
+            last_err = e
+            log(f"  pubblicazione non riuscita (tentativo {attempt + 1}/4): {str(e)[:300]}")
+        # a volte Instagram risponde "errore" ma il Reel esce lo stesso: controllo prima di riprovare
+        time.sleep(45)
+        done = _published_since(cid, started)
+        if done:
+            log("  Instagram aveva dato errore, ma il Reel risulta pubblicato.")
+            return done
+    raise SystemExit(f"Instagram non pubblica il Reel dopo 4 tentativi: {last_err}")
+
+
+def _published_since(cid, started):
+    """Il Reel di questo contenitore e' gia' online? (evita doppioni quando si riprova)"""
+    try:
+        if _get(cid, {"fields": "status_code"}).get("status_code") == "PUBLISHED":
+            lr = latest_reel()
+            if lr:
+                return _get(lr["id"], {"fields": "id,permalink,timestamp"})
+        lr = latest_reel()
+        if lr and lr.get("timestamp"):
+            from datetime import datetime
+            ts = datetime.fromisoformat(lr["timestamp"].replace("+0000", "+00:00")).timestamp()
+            if ts >= started - 600:
+                return _get(lr["id"], {"fields": "id,permalink,timestamp"})
+    except (RuntimeError, SystemExit) as e:
+        log(f"  (controllo pubblicazione non riuscito: {str(e)[:200]})")
+    return None
