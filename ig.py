@@ -21,9 +21,12 @@ def hide(text):
     return re.sub(r"(EAA|IG)[A-Za-z0-9_\-]{10,}", "[TOKEN NASCOSTO]", str(text))
 
 
+_HOST = None  # per provare un altro indirizzo dell'API senza cambiare config.json
+
+
 def _cfg():
     c = config()["instagram"]
-    return c["api_host"].rstrip("/"), c["api_version"]
+    return (_HOST or c["api_host"]).rstrip("/"), c["api_version"]
 
 
 def unified():
@@ -187,40 +190,70 @@ def _try_publish(uid, cid, started, tries):
     return None, last
 
 
+def diagnose(uid):
+    """Scrive nel log cosa dice Meta del token e dell'account (non mostra mai il token)."""
+    host, ver = _cfg()
+    log("  --- DIAGNOSI ---")
+    try:
+        r = requests.get(f"https://graph.facebook.com/{ver}/debug_token",
+                         params={"input_token": token(), "access_token": token()}, timeout=60)
+        d = r.json().get("data", r.json())
+        log(f"  token: tipo={d.get('type')} valido={d.get('is_valid')} scade={d.get('expires_at')} "
+            f"permessi={d.get('scopes')}")
+        for g in d.get("granular_scopes", []) or []:
+            log(f"    {g.get('scope')}: {g.get('target_ids')}")
+    except Exception as e:  # noqa: BLE001
+        log(f"  token: non leggibile ({hide(str(e))[:150]})")
+    for path, params in ((uid, {"fields": "id,username,followers_count,media_count"}),
+                         (f"{uid}/content_publishing_limit", {"fields": "config,quota_usage"})):
+        try:
+            log(f"  {path.split('/')[-1]}: {json.dumps(_get(path, params))[:300]}")
+        except (RuntimeError, SystemExit) as e:
+            log(f"  {path.split('/')[-1]}: ERRORE {str(e)[:300]}")
+    log("  ---------------")
+
+
 def publish_reel(video_url, caption, ai_label=True, video_path=None):
-    """Pubblica il Reel. Se Instagram rifiuta, prova strade diverse e scrive nel log quale funziona:
-    1) link pubblico  2) file caricato direttamente  3) senza etichetta IA  4) descrizione senza @menzioni."""
+    """Pubblica il Reel. Se Instagram rifiuta, prova strade diverse e scrive nel log quale funziona."""
+    global _HOST
     if MOCK:
         log(f"  [prova] pubblicherei {video_url}")
         return {"id": "MOCK_MEDIA", "permalink": "https://instagram.com/p/mock"}
     acct = me()
     uid = acct["user_id"]
+    diagnose(uid)
     base = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
     if ai_label:
         base["is_ai_generated"] = "true"
     no_ai = {k: v for k, v in base.items() if k != "is_ai_generated"}
     plain = dict(no_ai, caption=re.sub(r"@([A-Za-z0-9._]+)", r"\1", caption))
+    short = dict(no_ai, caption=caption.strip().splitlines()[0][:150] if caption.strip() else "")
     has_file = bool(video_path and os.path.exists(video_path))
-    ways = [("link pubblico", base, None, 2)]
+    other_host = "https://graph.instagram.com" if unified() else "https://graph.facebook.com"
+    ways = [("link pubblico", base, None, None, 1),
+            ("senza etichetta IA", no_ai, None, None, 1),
+            ("senza etichetta IA e senza @menzioni", plain, None, None, 1),
+            ("descrizione di una sola riga", short, None, None, 1),
+            (f"indirizzo API {other_host.split('//')[1]}", short, None, other_host, 1)]
     if has_file:
-        ways.append(("file caricato direttamente", base, video_path, 2))
-    ways.append(("senza etichetta IA", no_ai, video_path if has_file else None, 1))
-    ways.append(("descrizione senza @menzioni", plain, video_path if has_file else None, 1))
+        ways.append(("file caricato direttamente", short, video_path, None, 1))
     started = time.time()
     errors = []
-    for i, (name, params, path, tries) in enumerate(ways, 1):
+    for i, (name, params, path, host, tries) in enumerate(ways, 1):
         log(f"  Strada {i}/{len(ways)}: {name}")
         if i > 1:
             done = _published_since(None, started)
             if done:
                 return done
+        _HOST = host
         try:
             cid = _make_container(uid, params, path)
-        except RuntimeError as e:
-            log(f"    contenitore non creato: {str(e)[:220]}")
-            errors.append(f"{name}: {str(e)[:150]}")
-            continue
-        info, err = _try_publish(uid, cid, started, tries)
+            info, err = _try_publish(uid, cid, started, tries)
+        except (RuntimeError, SystemExit) as e:
+            info, err = None, e
+            log(f"    non riuscita: {str(e)[:220]}")
+        finally:
+            _HOST = None
         if info:
             log(f"  PUBBLICATO con la strada: {name}")
             return info
