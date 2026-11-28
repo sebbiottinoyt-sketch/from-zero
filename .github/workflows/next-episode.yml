@@ -5,7 +5,7 @@ name: Nuovo episodio (automatico)
 # (workflow "Pubblica episodio").
 on:
   schedule:
-    - cron: "0 16 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 concurrency:
