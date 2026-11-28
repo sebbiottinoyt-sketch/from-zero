@@ -103,7 +103,30 @@ def publish(force=False):
         # gli episodi pubblicati a mano (come l'episodio 1) non vanno mai ripubblicati
         log("Niente da pubblicare.")
         return
+    if adopt_manual(st, last):
+        return
     pub.publish(last["episode"])
+
+
+def adopt_manual(st, last):
+    """Se l'episodio e' gia' stato pubblicato a mano dall'app, lo registra invece di ripubblicarlo."""
+    if MOCK:
+        return False
+    import ig
+    lr = ig.latest_reel()
+    known = {e.get("media_id") for e in st["episodes"] if e.get("media_id")}
+    if not lr or lr["id"] in known:
+        return False
+    info = ig.media_info(lr["id"])
+    last["media_id"] = lr["id"]
+    last["permalink"] = info.get("permalink") or lr.get("permalink")
+    last["published_at"] = (lr.get("timestamp") or "").replace("+0000", "+00:00") or \
+        datetime.now(timezone.utc).isoformat(timespec="seconds")
+    last["followers_at_publish"] = ig.me().get("followers_count")
+    last["manual"] = True
+    save_state(st)
+    log(f"Episodio {last['episode']} già pubblicato a mano: {last['permalink']} (non lo ripubblico)")
+    return True
 
 
 if __name__ == "__main__":
