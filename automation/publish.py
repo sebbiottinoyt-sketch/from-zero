@@ -39,7 +39,8 @@ def publish(n):
     caption = ep.get("instagram_caption", "")
     url = video_url(name)
     log(f"Pubblico l'episodio {n} da {url}")
-    info = ig.publish_reel(url, caption, ai_label=cfg.get("ai_label", True))
+    info = ig.publish_reel(url, caption, ai_label=cfg.get("ai_label", True),
+                           video_path=os.path.join(ROOT, "output", f"{name}.mp4"))
     acct = ig.me()
     rec["media_id"] = info["id"]
     rec["permalink"] = info.get("permalink")
