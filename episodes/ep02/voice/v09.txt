@@ -1,0 +1,1 @@
+["\u201cTry one,\u201d he says, watching the timer.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

@@ -1,0 +1,648 @@
+{
+  "title": "The Black Car: No Questions",
+  "new_look": "",
+  "arc_title": "The Black Car",
+  "arc_part": 2,
+  "is_arc_finale": false,
+  "day_label": "DAY 2",
+  "summary": "The vote tied, so I chose the risky deal, but refused to unlock phones without proof of ownership. The driver left the phones behind after claiming they came from a storage unit; a tiny star sticker matched the star on my sister’s old photo. Audience support added $43, bringing my cash to $71, and I earned nothing from the deal. The phones are being logged with a café worker, and I still don’t know who owned them—or why that star matters.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, messy dark curls with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with a star sleeve patch, ripped dark jeans, dirty white sneakers, olive backpack with tan star patch. He watches a black car from across a warmly lit café window at dusk.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Last night, a black car offered *$500*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "DEAL EXPIRES IN",
+        "seconds": 1800
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of Leo's face lit by a small phone screen showing simple follower and like counts; his worried brown eyes and nose bandage are clear, orange beanie edge visible.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "The vote tied; your support adds *$43*.",
+      "money": [
+        {
+          "amount": 43,
+          "label": "4 FOLLOWERS + 3 LIKES",
+          "at": 0.8
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH NOW",
+          "value": "$71",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo stands under a café awning, gripping his backpack straps, determined but uneasy; warm light behind him, black car blurred in the background.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "No comment; I choose the risky *deal*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "TIED VOTE",
+          "value": "I PICK THE DRAMATIC PATH",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo approaches a black car parked beside a small, warmly lit café in a public street at dusk; the driver waits with the window partly open.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "At dusk, I meet him by a *café*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "THE DRIVER",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, detail shot of an open black hard case on a café table, holding twenty assorted locked phones, no visible logos, warm light and deep shadows.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Twenty locked phones wait in his *case*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "THE OFFER",
+          "value": "20 PHONES · $500",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The driver gestures toward the phones from inside the car; Leo stays outside, framed through the open window, cautious and alert.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "“Unlock them. No questions. Cash *tonight*.”",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE DRIVER",
+          "value": "",
+          "color": "white",
+          "sender": "THE DRIVER",
+          "text": "Unlock them. No questions. Cash tonight.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo points at the case without touching it, asking questions; his hands stay visible on the café table.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I ask for receipts and proof of *ownership*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of a handwritten inventory sheet with twenty numbered blank name lines and no receipts; a hand rests near its edge.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "His list has twenty names, all *blank*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "NO PROOF",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The driver taps one phone impatiently while Leo watches the glowing countdown reflected in the car window.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "“Try one,” he says, watching the *timer*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "",
+        "seconds": 1200
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE DRIVER",
+          "value": "",
+          "color": "white",
+          "sender": "THE DRIVER",
+          "text": "Just try one.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo sits upright with both hands open on the table, facing the driver; his expression is calm but firm.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "I keep my hands visible and set *terms*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo speaks firmly across the table while the driver listens from the car window; phones remain untouched between them.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "“I return phones; I don't break *locks*.”",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "DEAL EXPIRES IN",
+        "seconds": 300
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "ME",
+          "value": "",
+          "color": "white",
+          "sender": "ME",
+          "text": "I return phones; I don't break locks.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The driver's smile disappears; he shuts the car window as Leo stays still beside the table.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "His smile fades; the five-hundred offer *vanishes*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "OFFER GONE",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of one locked phone lighting up on the table with an incoming call labeled MOM; no brand marks, dark case around the bright screen.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "One phone lights up: “MOM” calls *again*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo turns the ringing phone toward the driver; the driver's hand quickly shields its screen.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I angle it toward him; he hides the *screen*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, detailed close-up of a cracked phone case with a tiny faded star sticker, beside a softly blurred old photograph corner.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "A tiny star sticker marks its *case*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "THAT STAR",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo pulls the old photo of himself and a smiling girl from his hoodie pocket; the star sticker and photo are visible in the same frame.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "It matches the star on my sister’s *photo*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The driver leans toward Leo through the open car window, explaining with a rehearsed shrug; the phones remain on the table.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "“Found them in a storage unit,” he *claims*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE DRIVER",
+          "value": "",
+          "color": "white",
+          "sender": "THE DRIVER",
+          "text": "They came from a storage unit.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo asks a question while the driver avoids his eyes and looks toward the street; café lights glow behind them.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "I ask who owns it; he looks *away*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A café worker steps outside and gestures toward a wall notice for the local lost-property desk; Leo stands nearby, relieved but wary.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "A café worker offers the lost-property *desk*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "CAFÉ WORKER",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        },
+        {
+          "type": "say",
+          "label": "CAFÉ WORKER",
+          "value": "",
+          "color": "white",
+          "sender": "CAFÉ WORKER",
+          "text": "We can log these with lost property.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The black car pulls away into the dusk while the case of phones stays on the café table; Leo watches from the sidewalk.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "The driver leaves, taking his list but not *phones*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 19,
+      "framing": "closeup_hands",
+      "narration": "I don't touch them; we log everything *carefully*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NEXT STEP",
+          "value": "LOST-PROPERTY DESK",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 1,
+      "framing": "closeup_hands",
+      "narration": "My $71 stays; the deal costs me a *lead*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$71",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 2,
+      "framing": "medium",
+      "narration": "Send this to the friend who chooses *truth*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO A FRIEND",
+          "value": "WHO CHOOSES TRUTH",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 15,
+      "framing": "closeup_face",
+      "narration": "Report him, or wait for him *tomorrow*?",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHAT SHOULD I DO WITH THE DRIVER'S CLUE?",
+    "options": [
+      {
+        "label": "REPORT",
+        "sub": "Tell the desk what happened; risk losing my only lead."
+      },
+      {
+        "label": "WAIT",
+        "sub": "Look for him tomorrow; risk walking into another trap."
+      }
+    ],
+    "narration": "Comment REPORT or WAIT. The most liked comment decides Part 3."
+  },
+  "instagram_caption": "A black car offered me $500. The vote tied, so I chose the risky deal—and found a strange clue.\nCASH NOW: $71\nRules: every follower = $10; every like on the latest episode = $1.\nWhat should I do: REPORT or WAIT?\nThe most liked comment decides Part 3.\nTag your friends: the top fans appear in the next episode.\n#fromzero #underdog #interactiveStory #storytime #choosewithme"
+}

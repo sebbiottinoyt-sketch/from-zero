@@ -1,0 +1,1 @@
+["At dusk, I meet him by a caf\u00e9.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

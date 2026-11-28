@@ -1,0 +1,1 @@
+["A caf\u00e9 worker offers the lost-property desk.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

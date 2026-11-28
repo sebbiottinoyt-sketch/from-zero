@@ -1,0 +1,1 @@
+["I ask for receipts and proof of ownership.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

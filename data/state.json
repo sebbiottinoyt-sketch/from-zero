@@ -22,18 +22,48 @@
         "title": "The Black Car",
         "part": 1,
         "finale": false
-      }
+      },
+      "followers_counted": 4
+    },
+    {
+      "episode": 2,
+      "folder": "ep02",
+      "day_label": "DAY 2",
+      "title": "The Black Car: No Questions",
+      "summary": "The vote tied, so I chose the risky deal, but refused to unlock phones without proof of ownership. The driver left the phones behind after claiming they came from a storage unit; a tiny star sticker matched the star on my sister’s old photo. Audience support added $43, bringing my cash to $71, and I earned nothing from the deal. The phones are being logged with a café worker, and I still don’t know who owned them—or why that star matters.",
+      "vote_options": [
+        "REPORT",
+        "WAIT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Black Car",
+        "part": 2,
+        "finale": false
+      },
+      "final_net_worth": 114,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
   "featured": {
     "iamkeyrene": [
+      2,
       2
     ],
     "caterinainsorrento": [
+      2,
       2
     ],
     "silvioinsigne": [
+      2,
       2
     ]
   },

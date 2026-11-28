@@ -1,0 +1,1 @@
+["I angle it toward him; he hides the screen.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]
