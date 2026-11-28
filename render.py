@@ -1687,10 +1687,12 @@ def render_episode(ep_dir, preview=None):
                     "-map", "0:v", "-map", "[a]"]
         else:
             cmd += ["-filter_complex", "[1:a]loudnorm=I=-15:TP=-1.5:LRA=11[a]", "-map", "0:v", "-map", "[a]"]
-        # video finale sotto i 25 MB (limite del caricamento da browser su GitHub), qualita' adatta a Instagram
+        # video finale sotto i 25 MB (limite del caricamento da browser su GitHub) e nelle specifiche dei Reel
+        # pubblicati via API: audio AAC al massimo 128 kbps e 48 kHz, niente "edit list", moov all'inizio.
+        # (con audio a 192 kbps e le edit list Instagram rifiutava la pubblicazione con "Fatal 2207085")
         cmd += ["-c:v", "libx264", "-preset", "slow", "-b:v", "2700k", "-maxrate", "3200k", "-bufsize", "6000k",
-                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2", "-shortest",
-                "-movflags", "+faststart", final_tmp]
+                "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-shortest",
+                "-use_editlist", "0", "-movflags", "+faststart", final_tmp]
         run(cmd)
         final = os.path.join(OUT_DIR, f"{name}.mp4")
         os.replace(final_tmp, final)
