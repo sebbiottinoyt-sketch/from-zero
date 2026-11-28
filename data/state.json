@@ -10,8 +10,8 @@
         "HONEST"
       ],
       "final_net_worth": 28,
-      "media_id": null,
-      "permalink": null,
+      "media_id": "18134440102830250",
+      "permalink": "https://www.instagram.com/reel/DgPygiXRTLT/",
       "published_at": null,
       "followers_at_publish": null,
       "stats": {
@@ -25,8 +25,18 @@
       }
     }
   ],
-  "last_followers": null,
-  "featured": {},
+  "last_followers": 4,
+  "featured": {
+    "iamkeyrene": [
+      2
+    ],
+    "caterinainsorrento": [
+      2
+    ],
+    "silvioinsigne": [
+      2
+    ]
+  },
   "look": {
     "description": "",
     "since_episode": 1,

@@ -1,0 +1,81 @@
+{
+  "episode": 2,
+  "followers": 4,
+  "new_followers": 4,
+  "likes_last_episode": 3,
+  "comments_last_episode": 5,
+  "money_from_audience": 43,
+  "net_worth_start": 71,
+  "vote_options": [
+    "DEAL",
+    "HONEST"
+  ],
+  "votes": {
+    "DEAL": 1,
+    "HONEST": 1
+  },
+  "percentages": {
+    "DEAL": 50,
+    "HONEST": 50
+  },
+  "winner": null,
+  "comment_candidates": [],
+  "other_comments": [
+    {
+      "username": "iamkeyrene",
+      "text": "You made me think hard on this, but being honest  will bring you farther, 500 is an easy money, il take honest, live in peace",
+      "likes": 1
+    },
+    {
+      "username": "silvioinsigne",
+      "text": "Deal, you are homeless take the money",
+      "likes": 0
+    }
+  ],
+  "supporters": [
+    {
+      "username": "iamkeyrene",
+      "points": 4,
+      "tags": 1,
+      "comment_likes": 1,
+      "detail": "1 friend tagged · 1 ♥"
+    },
+    {
+      "username": "caterinainsorrento",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    },
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "iamkeyrene",
+      "points": 4,
+      "tags": 1,
+      "comment_likes": 1,
+      "detail": "1 friend tagged · 1 ♥"
+    },
+    {
+      "username": "caterinainsorrento",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    },
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ]
+}
