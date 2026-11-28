@@ -9,7 +9,7 @@
   "voice_delay": 0.08,
   "scene_pad": 0.22,
   "caption_mode": "words",
-  "net_worth": 71,
+  "net_worth": 28,
   "stats": {
     "home": "NO",
     "job": "CAR WASH"
@@ -106,7 +106,7 @@
       "money": [
         {
           "amount": 43,
-          "label": "4 FOLLOWERS + 3 LI",
+          "label": "FOLLOWERS + LIKES",
           "at": 0.8,
           "from": [
             604,
