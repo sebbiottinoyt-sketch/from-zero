@@ -56,5 +56,6 @@
     "voice_delay": 0.08,
     "scene_pad": 0.22
   },
-  "next_episode_note": ""
+  "next_episode_note": "",
+  "min_hours_between_episodes": 23
 }
