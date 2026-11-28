@@ -4,6 +4,7 @@ Funziona con il token del "login unificato" di Meta (graph.facebook.com + ID del
 token che non scade) e con il vecchio "login di Instagram" (graph.instagram.com, token da 60 giorni).
 """
 import json
+import re
 import os
 import time
 
@@ -131,57 +132,106 @@ def comments(media_id):
     return out
 
 
-def publish_reel(video_url, caption, ai_label=True):
-    """Crea il Reel da un URL pubblico del video, aspetta l'elaborazione e lo pubblica."""
-    if MOCK:
-        log(f"  [prova] pubblicherei {video_url}")
-        return {"id": "MOCK_MEDIA", "permalink": "https://instagram.com/p/mock"}
-    uid = me()["user_id"]
-    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
-    if ai_label:
-        params["is_ai_generated"] = "true"
+def _make_container(uid, params, video_path=None):
+    """Crea il contenitore: dal link pubblico, oppure caricando direttamente il file (upload "resumable")."""
+    p = dict(params)
+    if video_path:
+        p.pop("video_url", None)
+        p["upload_type"] = "resumable"
     try:
-        cont = _post(f"{uid}/media", params)
+        cont = _post(f"{uid}/media", p)
     except RuntimeError as e:
-        if ai_label and "is_ai_generated" in str(e):
-            params.pop("is_ai_generated")
-            cont = _post(f"{uid}/media", params)
+        if "is_ai_generated" in p and "is_ai_generated" in str(e):
+            p.pop("is_ai_generated")
+            cont = _post(f"{uid}/media", p)
         else:
-            raise SystemExit(str(e))
+            raise
     cid = cont["id"]
+    if video_path:
+        _, ver = _cfg()
+        size = os.path.getsize(video_path)
+        with open(video_path, "rb") as f:
+            r = requests.post(cont.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}",
+                              headers={"Authorization": f"OAuth {token()}", "offset": "0",
+                                       "file_size": str(size)}, data=f, timeout=600)
+        if r.status_code >= 400:
+            raise RuntimeError(f"caricamento del file non riuscito {r.status_code}: {hide(r.text[:300])}")
+        log(f"  file caricato direttamente su Instagram ({size // 1024 // 1024} MB)")
     log(f"  contenitore {cid}: attendo l'elaborazione del video...")
     for _ in range(60):
         st = _get(cid, {"fields": "status_code,status"})
         code = st.get("status_code")
         if code == "FINISHED":
-            break
+            return cid
         if code in ("ERROR", "EXPIRED"):
-            raise SystemExit(f"Instagram non ha accettato il video: {json.dumps(st)}")
+            raise RuntimeError(f"Instagram non ha accettato il video: {json.dumps(st)}")
         time.sleep(10)
-    else:
-        raise SystemExit("Instagram ci mette troppo a elaborare il video")
-    started = time.time()
-    last_err = None
-    for attempt in range(4):
+    raise RuntimeError("Instagram ci mette troppo a elaborare il video")
+
+
+def _try_publish(uid, cid, started, tries):
+    last = None
+    for attempt in range(tries):
         try:
             pub = _post(f"{uid}/media_publish", {"creation_id": cid})
-            return _get(pub["id"], {"fields": "id,permalink,timestamp"})
+            return _get(pub["id"], {"fields": "id,permalink,timestamp"}), None
         except RuntimeError as e:
-            last_err = e
-            log(f"  pubblicazione non riuscita (tentativo {attempt + 1}/4): {str(e)[:300]}")
+            last = e
+            log(f"    pubblicazione non riuscita ({attempt + 1}/{tries}): {str(e)[:220]}")
         # a volte Instagram risponde "errore" ma il Reel esce lo stesso: controllo prima di riprovare
         time.sleep(45)
         done = _published_since(cid, started)
         if done:
-            log("  Instagram aveva dato errore, ma il Reel risulta pubblicato.")
-            return done
-    raise SystemExit(f"Instagram non pubblica il Reel dopo 4 tentativi: {last_err}")
+            log("    Instagram aveva dato errore, ma il Reel risulta pubblicato.")
+            return done, None
+    return None, last
+
+
+def publish_reel(video_url, caption, ai_label=True, video_path=None):
+    """Pubblica il Reel. Se Instagram rifiuta, prova strade diverse e scrive nel log quale funziona:
+    1) link pubblico  2) file caricato direttamente  3) senza etichetta IA  4) descrizione senza @menzioni."""
+    if MOCK:
+        log(f"  [prova] pubblicherei {video_url}")
+        return {"id": "MOCK_MEDIA", "permalink": "https://instagram.com/p/mock"}
+    acct = me()
+    uid = acct["user_id"]
+    base = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    if ai_label:
+        base["is_ai_generated"] = "true"
+    no_ai = {k: v for k, v in base.items() if k != "is_ai_generated"}
+    plain = dict(no_ai, caption=re.sub(r"@([A-Za-z0-9._]+)", r"\1", caption))
+    has_file = bool(video_path and os.path.exists(video_path))
+    ways = [("link pubblico", base, None, 2)]
+    if has_file:
+        ways.append(("file caricato direttamente", base, video_path, 2))
+    ways.append(("senza etichetta IA", no_ai, video_path if has_file else None, 1))
+    ways.append(("descrizione senza @menzioni", plain, video_path if has_file else None, 1))
+    started = time.time()
+    errors = []
+    for i, (name, params, path, tries) in enumerate(ways, 1):
+        log(f"  Strada {i}/{len(ways)}: {name}")
+        if i > 1:
+            done = _published_since(None, started)
+            if done:
+                return done
+        try:
+            cid = _make_container(uid, params, path)
+        except RuntimeError as e:
+            log(f"    contenitore non creato: {str(e)[:220]}")
+            errors.append(f"{name}: {str(e)[:150]}")
+            continue
+        info, err = _try_publish(uid, cid, started, tries)
+        if info:
+            log(f"  PUBBLICATO con la strada: {name}")
+            return info
+        errors.append(f"{name}: {str(err)[:150]}")
+    raise SystemExit("Instagram non pubblica il Reel in nessun modo:\n" + "\n".join(errors))
 
 
 def _published_since(cid, started):
     """Il Reel di questo contenitore e' gia' online? (evita doppioni quando si riprova)"""
     try:
-        if _get(cid, {"fields": "status_code"}).get("status_code") == "PUBLISHED":
+        if cid and _get(cid, {"fields": "status_code"}).get("status_code") == "PUBLISHED":
             lr = latest_reel()
             if lr:
                 return _get(lr["id"], {"fields": "id,permalink,timestamp"})
