@@ -83,6 +83,7 @@ def build_prompt(n, cfg, st, col):
         vote_txt = "There was no vote."
     cands = "\n".join(f"[{i}] @{c['username']} (♥{c['likes']}): {c['text']}"
                       for i, c in enumerate(col.get("comment_candidates", []))) or "(none)"
+    e = cfg["episode"]
     others = "\n".join(f"- @{c['username']} (♥{c['likes']}): {c['text']}"
                        for c in col.get("other_comments", [])) or "(none)"
     arc = prev.get("arc") or {}

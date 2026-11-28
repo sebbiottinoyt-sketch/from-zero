@@ -53,12 +53,11 @@ def make():
             log(f"L'ultimo episodio è uscito {age:.0f} ore fa (minimo {gap}): aspetto ancora.")
             return None
 
-    col_path = os.path.join(DATA, f"collect_ep{n:02d}.json")
-    if not os.path.exists(col_path):
-        collect.collect(n)
-    else:
-        log(f"Dati Instagram già raccolti per l'episodio {n}")
     ep_json = os.path.join(folder, "episode.json")
+    if not os.path.exists(ep_json):
+        collect.collect(n)  # dati freschi finche' la puntata non e' scritta
+    else:
+        log(f"Copione gia' scritto: uso i dati Instagram gia' raccolti per l'episodio {n}")
     if not os.path.exists(ep_json):
         write_episode.write(n)
     else:
@@ -71,6 +70,10 @@ def make():
     ep = load_json(ep_json)
     script = load_json(os.path.join(DATA, f"script_ep{n:02d}.json")) or {}
     st = state()
+    col = load_json(os.path.join(DATA, f"collect_ep{n:02d}.json")) or {}
+    st["episodes"][-1]["followers_counted"] = col.get("followers")
+    for f in col.get("supporters", []):
+        st.setdefault("featured", {}).setdefault(f["username"], []).append(n)
     st["episodes"].append({
         "episode": n, "folder": f"ep{n:02d}", "day_label": ep.get("day_label"), "title": ep.get("title"),
         "summary": script.get("summary", ""), "vote_options": next(
