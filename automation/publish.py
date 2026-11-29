@@ -108,5 +108,30 @@ def story(n, rec, st):
         log(f"  ATTENZIONE: storia non pubblicata ({str(e)[:300]}). La puntata è comunque online.")
 
 
+def publish_story_only(n):
+    """Pubblica solo la storia di una puntata gia' uscita (workflow "Pubblica storia")."""
+    st = state()
+    rec = next((e for e in st["episodes"] if e["episode"] == n), None)
+    if rec is None:
+        raise SystemExit(f"L'episodio {n} non è nello stato")
+    if not os.path.exists(os.path.join(ROOT, "output", f"ep{n:02d}_story.mp4")):
+        raise SystemExit(f"Manca output/ep{n:02d}_story.mp4: va prima creata")
+    if rec.get("story_id"):
+        log(f"La storia dell'episodio {n} è già stata pubblicata ({rec['story_id']})")
+        return
+    story(n, rec, st)
+    if not rec.get("story_id"):
+        raise SystemExit("Storia non pubblicata: guarda il log sopra")
+
+
+def last_published():
+    eps = [e for e in state()["episodes"] if e.get("media_id")]
+    return eps[-1]["episode"] if eps else state()["episodes"][-1]["episode"]
+
+
 if __name__ == "__main__":
-    publish(int(sys.argv[1]) if len(sys.argv) > 1 else state()["episodes"][-1]["episode"])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--story" in sys.argv:
+        publish_story_only(int(args[0]) if args else last_published())
+    else:
+        publish(int(args[0]) if args else state()["episodes"][-1]["episode"])

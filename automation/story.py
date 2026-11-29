@@ -115,4 +115,12 @@ def build(n):
 
 
 if __name__ == "__main__":
-    build(int(sys.argv[1]))
+    from common import state
+    if len(sys.argv) > 1 and sys.argv[1].strip():
+        num = int(sys.argv[1])
+    else:  # l'ultima puntata pubblicata
+        eps = [e for e in state()["episodes"] if e.get("media_id")] or state()["episodes"]
+        num = eps[-1]["episode"]
+    print(f"EPISODIO={num}")
+    if not build(num):
+        raise SystemExit("Storia non creata")

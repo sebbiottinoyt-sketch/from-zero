@@ -1,0 +1,74 @@
+name: Pubblica storia
+
+# Crea e pubblica la storia (10-15 s, sponsorizzabile) di una puntata gia' uscita.
+# Le puntate nuove la pubblicano da sole subito dopo il Reel: questo serve per rifarla o per le vecchie.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Numero dell'episodio (vuoto = l'ultimo pubblicato)"
+        required: false
+        default: ""
+
+concurrency:
+  group: from-zero
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      KOKORO_DIR: ${{ github.workspace }}/kokoro
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installa ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa librerie
+        run: pip install -r requirements.txt
+
+      - name: Recupera il modello della voce
+        uses: actions/cache@v4
+        with:
+          path: kokoro
+          key: kokoro-v1.0
+
+      - name: Scarica il modello della voce se manca
+        run: |
+          mkdir -p kokoro
+          [ -f kokoro/kokoro-v1.0.onnx ] || curl -sSL -o kokoro/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Crea la storia
+        id: make
+        run: |
+          python automation/story.py "${{ github.event.inputs.episode }}" | tee story.log
+          echo "ep=$(grep -o 'EPISODIO=[0-9]*' story.log | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+
+      - name: Salva il video nel repository (serve il link pubblico)
+        run: |
+          git config user.name "from-zero-bot"
+          git config user.email "from-zero-bot@users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "Storia della puntata ${{ steps.make.outputs.ep }} [skip ci]"
+          git push
+
+      - name: Pubblica la storia su Instagram
+        run: python automation/publish.py ${{ steps.make.outputs.ep }} --story
+
+      - name: Salva lo stato
+        if: always()
+        run: |
+          git add data/
+          git diff --cached --quiet || git commit -m "Storia pubblicata [skip ci]"
+          git push
