@@ -1031,7 +1031,7 @@ def cta_sprite(title, options, t):
     vs = "or"
     vw = d.textlength(vs, font=fo2)
     d.text(((W - vw) / 2, 380), vs, font=fo2, fill=(255, 255, 255, 255), stroke_width=7, stroke_fill=(0, 0, 0, 255))
-    rule = "1 FOLLOWER = $10   ·   1 LIKE = $1"
+    rule = "1 FOLLOWER = $10   ·   1 LIKE = $1"  # (non usato nell'episodio AD-SAFE: lì c'è cta_full)
     fr = font(FONT_BOLD, 36)
     rw = d.textlength(rule, font=fr)
     d.rounded_rectangle([(W - rw) / 2 - 30, 620, (W + rw) / 2 + 30, 690], radius=35, fill=(10, 14, 20, 200))
@@ -1443,7 +1443,8 @@ def scene_job(job):
                 ov.alpha_composite(sp, (int((W - sp.width) / 2), int(cyc - sp.height / 2)))
         if sup_assets:
             sup_assets.draw(ov, t, scene.get("supporters_title", "TOP SUPPORTERS"),
-                            scene.get("supporters_note", "TAG YOUR FRIENDS TO BE HERE NEXT TIME"))
+                            scene.get("supporters_note", "THANK YOU FOR SUPPORTING LEO" if ep.get("ad_safe")
+                                      else "TAG YOUR FRIENDS TO BE HERE NEXT TIME"))
         if cta:
             x = (t - 0.1) / 0.35
             if x > 0:
