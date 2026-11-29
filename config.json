@@ -41,7 +41,9 @@
     "footer": "TOMORROW · PART {next}",
     "arc_min": 3,
     "arc_max": 5,
-    "finale_footer": "A NEW STORY STARTS TOMORROW"
+    "finale_footer": "A NEW SEASON STARTS TOMORROW",
+    "season_length": 5,
+    "ad_safe_part": 5
   },
   "character_refs": [
     "episodes/ep01/04-hand.png",
