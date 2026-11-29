@@ -88,6 +88,7 @@ def build(n):
     if not story:
         log("  Storia: nessuna scena adatta, la salto")
         return None
+    sys.path.insert(0, ROOT)
     import render
     base = tempfile.mkdtemp()
     work = os.path.join(base, f"ep{n:02d}_story")
