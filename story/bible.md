@@ -2,7 +2,8 @@
 
 ## Premise
 A young homeless guy (about 19) promises himself he will become the richest man in the world, starting from zero.
-The audience decides how fast: every follower of the page = $10, every like on the latest episode = $1.
+The audience decides how fast: every follower of the page = $10, every like on the latest episode = $1
+(never said or shown in the AD-SAFE episode, part 5 of each season: see director.md).
 At the end of every episode the audience votes in the comments between two choices, and the next episode follows the winning choice.
 
 ## The main character (always the same person)
