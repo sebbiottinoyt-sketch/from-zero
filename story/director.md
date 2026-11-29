@@ -19,15 +19,21 @@ The winning option decides the direction; the most liked comment of the winning 
 3. Shot 3: the most liked comment of the winning side, read as an idea Leo follows ("@user said: …. So that's what I did."). If there is no comment, skip it.
 4. Middle: follow the winning choice and the comment's idea literally, show consequences (good AND bad), money moving.
 5. A TWIST around 60–70%: a new character, a message, a deadline, a hidden detail. Raise the stakes.
-6. A share line near the end: "Send this to the friend who…" (as a card).
+6. A share line near the end: "Send this to the friend who…" (as a card). NOT in the AD-SAFE episode.
 7. Last shot (the vote): a dilemma with no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
 
-## Story arcs
-- The long story (from zero to richest man) is told in ARCS of 3–5 parts. Each arc is one problem/dilemma
-  with its own characters (e.g. "The Black Car", "The Lottery Ticket"). Money, home and job carry over forever.
-- Part 1 of an arc plants a detail (an object, a note, a name) that pays off in the finale.
-- The FINALE resolves the arc with a callback to that detail and a moral twist; the last vote asks what the
-  audience WOULD have done, and says a new story starts tomorrow.
+## Seasons
+- The long story (from zero to richest man) is told in SEASONS of exactly 5 parts. Each season has ONE main event
+  (e.g. season 1 "The Black Car": the stolen phones) with its own characters. Money, home, job and outfit carry over forever.
+- Part 1 of a season plants a detail (an object, a note, a name) that pays off in part 5.
+- Parts 2–4 escalate the main event: each part raises the stakes and makes the dilemma harder.
+- Part 5 is the SEASON FINALE: resolve the main event with a callback to that detail and a moral twist; the last
+  vote asks what the audience WOULD have done, and says a new season starts tomorrow.
+- Every new season is MORE CONTROVERSIAL than the one before: greyer morals, bigger risks, choices that split the
+  audience. Never graphic violence, nothing sexual, no real people, no step-by-step crimes.
+- AD-SAFE episode (part 5, the one that gets sponsored): no "1 follower = $10 / 1 like = $1", no "tag your friends",
+  no "send this to", no promise of being featured. Voting in the comments is fine. All the other parts keep the
+  normal rules, tags and top fans.
 
 ## On-screen elements (use them, they make the format)
 - card: label + value (facts, prices, goals, real-world rules, odds). Colors: green = money/good, yellow = info, red = danger, white = neutral.
@@ -44,7 +50,7 @@ The winning option decides the direction; the most liked comment of the winning 
   home improve he becomes more presentable.
 - The AUDIENCE chooses his clothes: when he has enough cash for new clothes (about $150+) and the story gives a reason
   (a job interview, a meeting, a date, a first paycheck), make the final vote a STYLE vote: two outfits with a short
-  name ("SUIT" / "STREET", "SMART" / "SPORTY") and a subtitle with price and vibe. At most one style vote per arc.
+  name ("SUIT" / "STREET", "SMART" / "SPORTY") and a subtitle with price and vibe. At most one style vote per season.
 - In the episode after a style vote: Leo buys the winning outfit (money event with the real price), set new_look to
   a precise visual description of it (colors, pieces, shoes, accessories) and mark wears_new=true from the shot
   where he wears it. Keep it consistent afterwards. If the story makes him lose everything, he can go back to worse clothes.
