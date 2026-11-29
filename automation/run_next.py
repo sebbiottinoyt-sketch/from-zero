@@ -55,6 +55,11 @@ def make():
         if age < gap:
             log(f"L'ultimo episodio è uscito {age:.0f} ore fa (minimo {gap}): aspetto ancora.")
             return None
+        hour = config().get("publish_hour_utc")
+        if hour is not None and datetime.now(timezone.utc).hour < int(hour) and age < 30:
+            # orario fisso ogni giorno (la guida: stessa ora, cosi' il pubblico la impara)
+            log(f"Il nuovo episodio esce dalle {int(hour)}:00 UTC: aspetto.")
+            return None
 
     ep_json = os.path.join(folder, "episode.json")
     if not os.path.exists(ep_json):

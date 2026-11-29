@@ -413,7 +413,7 @@ LABELS_DEFAULT = {"ep": "EP", "cash": "CASH", "home": "HOME", "job": "JOB", "no"
 
 class Hud:
     """Barra in alto: episodio, soldi (contatore a rulli), casa, lavoro + timer + elenco episodi."""
-    BAR_Y, BAR_H = 84, 96
+    BAR_Y, BAR_H = 220, 96  # sotto la barra di Instagram (zona sicura: 12% in alto)
     TIMER_Y = 194
     STRIP_H = 50
 

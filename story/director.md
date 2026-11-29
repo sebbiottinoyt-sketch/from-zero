@@ -4,8 +4,9 @@ The series is an INTERACTIVE story. We only give the spark: the audience decides
 The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
 
 ## Rhythm
-- 22–28 SHOTS, total narration about 170–200 words (about 65–75 seconds).
-- One shot = one short sentence (4–12 words), about 2–3 seconds. Never two ideas in one shot.
+- 18–22 SHOTS, total narration 130–160 words (about 55–65 seconds). If it gets longer, CUT.
+- One shot = one short sentence (about 5 words, max 7), 2–3 seconds. Never two ideas in one shot.
+- Concrete numbers ($71, 30 minutes, 20 phones). Tension is the engine: no jokes.
 - Change the picture every shot. Mix framings: wide, medium, closeup_face, closeup_hands, detail (an object: a note, a phone screen, cash, a ticket, a key).
 - Reuse pictures smartly: a closeup of an image already made is free (reuse_shot). Make at most {max_new_images} NEW pictures.
 
@@ -14,13 +15,18 @@ The winning option decides the direction; the most liked comment of the winning 
 - Mark 1–2 key words per sentence with *asterisks* (they appear highlighted on screen): money, names, twists, decisions.
 
 ## Structure (always)
-1. Shot 1: hook that recaps where we left off, in one line ("Last night you told me to…").
+1. Shot 1: the voice starts on the FIRST frame with a hook that restates the premise for a stranger
+   (who Leo is, how much cash, what the danger is): every part must stand alone, most viewers are new
+   ("I'm Leo. Homeless. Seventy-one dollars. And a black car wants me back.").
 2. Shot 2: the vote result ("82% of you said HONEST.").
 3. Shot 3: the most liked comment of the winning side, read as an idea Leo follows ("@user said: …. So that's what I did."). If there is no comment, skip it.
 4. Middle: follow the winning choice and the comment's idea literally, show consequences (good AND bad), money moving.
 5. A TWIST around 60–70%: a new character, a message, a deadline, a hidden detail. Raise the stakes.
+   Twist logic: the audience voted on what it knew; the twist must CHANGE what it knows. Respect the winning
+   choice, but give it an unexpected consequence (it worked, but at a price nobody saw coming).
 6. A share line near the end: "Send this to the friend who…" (as a card). NOT in the AD-SAFE episode.
-7. Last shot (the vote): a dilemma with no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
+7. Last shot (the vote), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
+   Part N." (A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
 
 ## Seasons
 - The long story (from zero to richest man) is told in SEASONS of exactly 5 parts. Each season has ONE main event

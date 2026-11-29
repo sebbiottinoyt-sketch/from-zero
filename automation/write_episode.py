@@ -158,9 +158,10 @@ FORMAT: {e['shots']} shots (min {e['shots'] - 4}, max {e['shots'] + 3}), about {
 at most {e['max_new_images']} new pictures (reuse_shot for the others). Shot 0 must be a new picture.
 Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
 {"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
-instagram_caption: hook line, CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
-the question with the two options, "The most liked comment decides Part {n + 1}",
-"Tag your friends: the top fans appear in the next episode", 4-6 hashtags incl. #fromzero (hashtags on the
+instagram_caption, in this order: 1) the vote result in one line (e.g. "67% chose WAIT."), 2) a tension line
+without spoilers, 3) CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
+the question with the two options in CAPS, "Your vote decides Part {n + 1}. Follow so you don't miss it.",
+"Tag your friends: the top fans appear in the next episode", 3-4 hashtags incl. #fromzero (hashtags on the
 last line). Do NOT list the fans: the top fans section is added automatically.
 """
 
@@ -169,8 +170,24 @@ AD_SAFE_NOTE = (
     " THIS IS THE AD-SAFE EPISODE (it will be sponsored, Meta rejects \"spam\"): in narration, overlays and caption "
     "NEVER state money per follower/like/share/tag, never ask to like/follow/share/tag friends, never promise money, "
     "prizes or being featured in exchange for engagement, no \"send this to a friend\". Asking to vote in the comments "
-    "is allowed. Keep the story strong and controversial but nothing graphic, illegal-how-to or sexual. Caption: hook, "
-    "CASH now, the question with the two options, \"Comment your choice: the most liked comment decides\", hashtags.")
+    "is allowed. Keep the story strong and controversial but nothing graphic, illegal-how-to or sexual. Caption: vote "
+    "result, tension line, CASH now, the question with the two options, \"Your vote decides what happens next. "
+    "Follow so you don't miss it.\", 3-4 hashtags.")
+
+
+def closing_line(narr, opts, n, finale):
+    """Chiusura fissa (come nella guida): 'What do I do? Comment A or B. Your vote decides Part N.'"""
+    if "vote decides" in narr.lower() or len(opts) < 2:
+        return narr
+    a, b = opts[0]["label"].title(), opts[1]["label"].title()
+    end = "Your vote decides the next season." if finale else f"Your vote decides Part {n + 1}."
+    tail = f"Comment *{a}*... or *{b}*. {end}"
+    if "comment" in narr.lower():  # tolgo la vecchia frase "Comment X or Y" scritta da GPT
+        narr = re.split(r"(?i)\bcomment\b", narr)[0].strip().rstrip(".,;:")
+        narr = (narr + ".") if narr else ""
+    if "what do i do" not in narr.lower() and "?" not in narr:
+        narr = (narr + " What do I do?").strip()
+    return f"{narr} {tail}".strip()
 
 
 def fans_section(caption, fans, prev_ep, ad=False):
@@ -312,7 +329,8 @@ def build_episode(n, cfg, st, col, script):
         start_cash -= aud
     scenes.append({
         "image": scenes[-1]["image"], "darken": 0.45, "blur": 3, "duration": 5.0, "timer": "hide",
-        "narration": script["vote"]["narration"].strip(), "camera": {"zoom": [1.05, 1.1]},
+        "narration": closing_line(script["vote"]["narration"].strip(), opts, n, finale),
+        "camera": {"zoom": [1.05, 1.1]},
         "cta": {"title": script["vote"]["question"].upper()[:26], "options": opts, "fans": fans,
                 "footer": footer.format(next=n + 1), "finale": finale,
                 "fans_note": "" if is_ad else
