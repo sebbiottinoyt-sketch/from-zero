@@ -85,7 +85,27 @@ def publish(n):
     rec["followers_at_publish"] = acct.get("followers_count")
     save_state(st)
     log(f"Pubblicato: {rec['permalink']}")
+    story(n, rec, st)
     return rec
+
+
+def story(n, rec, st):
+    """Storia automatica con l'invito a guardare la puntata (fatta per poter essere sponsorizzata).
+    Se non riesce, la puntata resta pubblicata lo stesso."""
+    name = f"ep{n:02d}_story"
+    path = os.path.join(ROOT, "output", f"{name}.mp4")
+    if rec.get("story_id") or not os.path.exists(path):
+        if not os.path.exists(path):
+            log("  Storia: manca output/" + name + ".mp4, la salto")
+        return
+    try:
+        url = video_url(name)
+        log(f"Pubblico la storia da {url}")
+        info = ig.publish_story(url, video_path=path)
+        rec["story_id"] = info.get("id")
+        save_state(st)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ATTENZIONE: storia non pubblicata ({str(e)[:300]}). La puntata è comunque online.")
 
 
 if __name__ == "__main__":

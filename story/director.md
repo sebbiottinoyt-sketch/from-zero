@@ -15,10 +15,13 @@ The winning option decides the direction; the most liked comment of the winning 
 - Mark 1–2 key words per sentence with *asterisks* (they appear highlighted on screen): money, names, twists, decisions.
 
 ## Structure (always)
-1. Shot 1: the voice starts on the FIRST frame with a hook that restates the premise for a stranger
-   (who Leo is, how much cash, what the danger is): every part must stand alone, most viewers are new
-   ("I'm Leo. Homeless. Seventy-one dollars. And a black car wants me back.").
-2. Shot 2: the vote result ("82% of you said HONEST.").
+1. Shot 1 is a COLD OPEN: the voice starts on the FIRST frame, jumping straight into the most tense moment of
+   THIS episode (usually the twist or the biggest risk) as a flash-forward, in one punchy line
+   ("Ten minutes later, a cop was holding my backpack."). NO introduction in shot 1 ("I'm Leo..." comes later):
+   viewers swipe away during setup. The picture is the most dramatic image of the episode. The big hook_text on
+   screen gives strangers the stakes.
+2. Shot 2: rewind. Who Leo is (homeless, how much cash, the danger) in a few words, then the vote result
+   ("Rewind. I'm Leo, homeless, $71. And 82% of you said HONEST."). Every part must stand alone, most viewers are new.
 3. Shot 3: the most liked comment of the winning side, read as an idea Leo follows ("@user said: …. So that's what I did."). If there is no comment, skip it.
 4. Middle: follow the winning choice and the comment's idea literally, show consequences (good AND bad), money moving.
 5. A TWIST around 60–70%: a new character, a message, a deadline, a hidden detail. Raise the stakes.

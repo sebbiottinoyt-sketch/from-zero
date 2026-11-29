@@ -78,6 +78,11 @@ def make():
     auto_anim.animate(n)
     os.environ.setdefault("KOKORO_DIR", os.path.join(ROOT, "kokoro"))
     render.render_episode(folder)
+    try:  # storia con l'invito a guardare la puntata: se non riesce, la puntata esce lo stesso
+        import story
+        story.build(n)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ATTENZIONE: storia non creata ({type(e).__name__}: {str(e)[:200]})")
 
     ep = load_json(ep_json)
     script = load_json(os.path.join(DATA, f"script_ep{n:02d}.json")) or {}

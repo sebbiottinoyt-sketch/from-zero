@@ -33,8 +33,8 @@ SCHEMA = {
     "required": ["hook_text", "title", "day_label", "summary", "chosen_comment_index", "arc_title", "arc_part", "is_arc_finale",
                  "new_look", "shots", "vote", "instagram_caption"],
     "properties": {
-        "hook_text": {"type": "string", "description": "big text on the FIRST frame, max 8 words, ALL CAPS: the most "
-                      "shocking fact of THIS episode, readable without sound (e.g. 'HE OFFERED ME $500 FOR STOLEN PHONES')"},
+        "hook_text": {"type": "string", "description": "big text on the FIRST frame (the cold open), max 8 words, ALL CAPS: the "
+                      "stakes of THIS episode for a stranger, readable without sound (e.g. 'HOMELESS. $500 FOR STOLEN PHONES?')"},
         "title": STR,
         "new_look": {"type": "string",
                      "description": "empty, or the FULL description of Leo's new outfit if he changes clothes in this episode"},
@@ -158,6 +158,9 @@ AUDIENCE RESULTS:
 
 FORMAT: {e['shots']} shots (min {e['shots'] - 4}, max {e['shots'] + 3}), about {e['words']} words of narration in total,
 at most {e['max_new_images']} new pictures (reuse_shot for the others). Shot 0 must be a new picture.
+Shot 0 is the COLD OPEN: a flash-forward to the most tense moment of THIS episode (one punchy line, no "I'm Leo"),
+with its most dramatic new picture (the later shot of that moment can reuse_shot 0). Shot 1 rewinds: who Leo is
+in a few words + the vote result.
 Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
 {"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
 instagram_caption, in this order: 1) the vote result in one line (e.g. "67% chose WAIT."), 2) a tension line

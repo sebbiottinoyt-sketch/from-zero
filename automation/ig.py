@@ -263,6 +263,28 @@ def publish_reel(video_url, caption, ai_label=True, video_path=None, cover_url=N
     raise SystemExit("Instagram non pubblica il Reel in nessun modo:\n" + "\n".join(errors))
 
 
+def publish_story(video_url, video_path=None):
+    """Pubblica un video come storia (24 ore). Prima dal link pubblico, poi caricando il file."""
+    if MOCK:
+        log(f"  [prova] pubblicherei la storia {video_url}")
+        return {"id": "MOCK_STORY"}
+    uid = me()["user_id"]
+    ways = [("link pubblico", None)]
+    if video_path and os.path.exists(video_path):
+        ways.append(("file caricato direttamente", video_path))
+    errors = []
+    for name, path in ways:
+        try:
+            cid = _make_container(uid, {"media_type": "STORIES", "video_url": video_url}, path)
+            pub = _post(f"{uid}/media_publish", {"creation_id": cid})
+            log(f"  Storia pubblicata ({name})")
+            return {"id": pub["id"]}
+        except (RuntimeError, SystemExit) as e:
+            log(f"    storia non riuscita ({name}): {str(e)[:220]}")
+            errors.append(f"{name}: {str(e)[:150]}")
+    raise RuntimeError("Instagram non pubblica la storia: " + " | ".join(errors))
+
+
 def _published_since(cid, started):
     """Il Reel di questo contenitore e' gia' online? (evita doppioni quando si riprova)"""
     try:

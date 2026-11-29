@@ -508,10 +508,11 @@ class Hud:
             g1 = self._glyph(str(dgt), size, color)
             g2 = self._glyph(str((dgt + 1) % 10), size, color)
             cell = Image.new("RGBA", (dw, gh), (0, 0, 0, 0))
+            # cifre centrate nella cella: l'"1" stretto non lascia piu' un buco ("$1 01")
             if off < gh:
-                cell.alpha_composite(g1, (0, 0), (0, off))
+                cell.alpha_composite(g1, (max(0, (dw - g1.width) // 2), 0), (0, off))
             if off > 0:
-                cell.alpha_composite(g2, (0, gh - off), (0, 0, g2.width, off))
+                cell.alpha_composite(g2, (max(0, (dw - g2.width) // 2), gh - off), (0, 0, g2.width, off))
             im.alpha_composite(cell, (x, 0))
             x += dw
             if p > 0 and p % 3 == 0:
@@ -761,7 +762,7 @@ def overlay_sprite(o, tl):
         return im
     if kind == "hook":
         f = font(FONT_BLACK, 84)
-        lines = wrap_text(dd, o.get("text", "").upper(), f, 980)[:3]
+        lines = [x for part in o.get("text", "").upper().split("\n") for x in wrap_text(dd, part, f, 980)][:3]
         w = max(dd.textlength(x, font=f) for x in lines) + 40
         im = Image.new("RGBA", (int(w) + 40, 100 * len(lines) + 40), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
