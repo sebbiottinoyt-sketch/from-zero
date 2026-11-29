@@ -108,6 +108,11 @@ def publish(force=False):
         return
     st = state()
     last = st["episodes"][-1]
+    if config().get("require_review") and not force and not last.get("media_id"):
+        if adopt_manual(st, last):
+            return
+        log(f"Episodio {last['episode']} pronto: aspetta il secondo controllo (revisione) prima di uscire.")
+        return
     if last.get("media_id") or not last.get("auto"):
         # gli episodi pubblicati a mano (come l'episodio 1) non vanno mai ripubblicati
         log("Niente da pubblicare.")

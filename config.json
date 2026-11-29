@@ -60,5 +60,6 @@
   },
   "next_episode_note": "",
   "min_hours_between_episodes": 20,
-  "publish_time_utc": "23:45"
+  "publish_time_utc": "23:45",
+  "require_review": true
 }

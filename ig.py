@@ -213,7 +213,7 @@ def diagnose(uid):
     log("  ---------------")
 
 
-def publish_reel(video_url, caption, ai_label=True, video_path=None):
+def publish_reel(video_url, caption, ai_label=True, video_path=None, cover_url=None):
     """Pubblica il Reel. Se Instagram rifiuta, prova strade diverse e scrive nel log quale funziona."""
     global _HOST
     if MOCK:
@@ -223,6 +223,8 @@ def publish_reel(video_url, caption, ai_label=True, video_path=None):
     uid = acct["user_id"]
     diagnose(uid)
     base = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    if cover_url:
+        base["cover_url"] = cover_url
     if ai_label:
         base["is_ai_generated"] = "true"
     no_ai = {k: v for k, v in base.items() if k != "is_ai_generated"}

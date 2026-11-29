@@ -23,6 +23,40 @@ def video_url(name):
     return f"https://raw.githubusercontent.com/{repo or 'utente/from-zero'}/{sha or 'main'}/output/{name}.mp4"
 
 
+def quality_check(name, caption):
+    """Primo controllo automatico prima di pubblicare: se qualcosa non va, NON pubblica."""
+    import json as _json
+    path = os.path.join(ROOT, "output", f"{name}.mp4")
+    problems = []
+    try:
+        pr = _json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries",
+                                         "stream=codec_type,width,height:format=duration", "-of", "json", path],
+                                        capture_output=True, text=True).stdout or "{}")
+        dur = float(pr.get("format", {}).get("duration", 0))
+        kinds = {s.get("codec_type") for s in pr.get("streams", [])}
+        vid = next((s for s in pr.get("streams", []) if s.get("codec_type") == "video"), {})
+        if not 15 <= dur <= 90:
+            problems.append(f"durata strana: {dur:.1f}s")
+        if "audio" not in kinds:
+            problems.append("manca l'audio")
+        if (vid.get("width"), vid.get("height")) != (1080, 1920):
+            problems.append(f"formato {vid.get('width')}x{vid.get('height')} invece di 1080x1920")
+        for t in (0.0, 1.2):
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path, "-frames:v", "1", "-vf",
+                                  "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+            if raw and sum(raw) / len(raw) < 12:
+                problems.append(f"fotogramma a {t}s quasi nero (copertina/gancio)")
+    except FileNotFoundError:
+        log("  (ffprobe non disponibile: salto il controllo del video)")
+    if not caption.strip():
+        problems.append("descrizione vuota")
+    if len(caption) > 2200:
+        problems.append("descrizione troppo lunga")
+    if problems:
+        raise SystemExit("Controllo qualità NON superato, non pubblico: " + "; ".join(problems))
+    log("  Controllo qualità superato (durata, audio, formato, copertina, descrizione).")
+
+
 def publish(n):
     cfg = config()
     st = state()
@@ -37,10 +71,13 @@ def publish(n):
         raise SystemExit(f"Manca output/{name}.mp4")
     ep = load_json(os.path.join(ep_folder(n), "episode.json"))
     caption = ep.get("instagram_caption", "")
+    quality_check(name, caption)
     url = video_url(name)
-    log(f"Pubblico l'episodio {n} da {url}")
+    cover = os.path.join(ROOT, "output", f"{name}_cover.jpg")
+    cover_url = url.replace(f"/output/{name}.mp4", f"/output/{name}_cover.jpg") if os.path.exists(cover) else None
+    log(f"Pubblico l'episodio {n} da {url}" + (" con copertina" if cover_url else ""))
     info = ig.publish_reel(url, caption, ai_label=cfg.get("ai_label", True),
-                           video_path=os.path.join(ROOT, "output", f"{name}.mp4"))
+                           video_path=os.path.join(ROOT, "output", f"{name}.mp4"), cover_url=cover_url)
     acct = ig.me()
     rec["media_id"] = info["id"]
     rec["permalink"] = info.get("permalink")

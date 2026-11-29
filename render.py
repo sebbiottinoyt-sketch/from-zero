@@ -1487,12 +1487,11 @@ def scene_job(job):
         a = o[..., 3:4].astype(np.float32) / 255.0
         frame = (frame.astype(np.float32) * (1 - a) + o[..., :3].astype(np.float32) * a)
         fade = 1.0
-        if i == 0:
-            fade = min(fade, t / 0.2)
+        # niente dissolvenza dal nero all'inizio: il primo fotogramma e' la copertina e il gancio
         if i == last:
             fade = min(fade, (dur - t) / 0.2)
         if not words_mode:
-            fade = min(1.0, t / 0.18, (dur - t) / 0.12 if i == last else 1.0)
+            fade = min(1.0, (dur - t) / 0.12 if i == last else 1.0)
         if fade < 1:
             frame *= max(0.0, fade)
         frame = frame.astype(np.uint8)
@@ -1710,6 +1709,9 @@ def render_episode(ep_dir, preview=None):
         run(cmd)
         final = os.path.join(OUT_DIR, f"{name}.mp4")
         os.replace(final_tmp, final)
+        # copertina del Reel: fotogramma con il testo gancio (Instagram altrimenti prende il primo, che era nero)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(min(1.2, total / 3)), "-i", final, "-frames:v", "1",
+             "-q:v", "2", os.path.join(OUT_DIR, f"{name}_cover.jpg")])
 
         cap = ep.get("instagram_caption")
         if cap:
