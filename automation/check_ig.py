@@ -129,3 +129,11 @@ if s == 200:
             print(f"  {m.get('permalink')}: {vals}")
         else:
             print(f"  {m.get('permalink')}: statistiche NO - {short(d3)}")
+
+# ultimi commenti dell'ultimo Reel
+if s == 200 and d.get("data"):
+    s4, d4 = get(host, f"{d['data'][0]['id']}/comments", fields="username,text,like_count,timestamp", limit=15)
+    if s4 == 200:
+        print("\n=== COMMENTI ULTIMO REEL ===")
+        for c in d4.get("data", []):
+            print(f"  @{c.get('username')} (♥{c.get('like_count', 0)}): {(c.get('text') or '')[:120]}")
