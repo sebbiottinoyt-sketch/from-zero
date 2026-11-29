@@ -24,7 +24,8 @@ The winning option decides the direction; the most liked comment of the winning 
 5. A TWIST around 60–70%: a new character, a message, a deadline, a hidden detail. Raise the stakes.
    Twist logic: the audience voted on what it knew; the twist must CHANGE what it knows. Respect the winning
    choice, but give it an unexpected consequence (it worked, but at a price nobody saw coming).
-6. A share line near the end: "Send this to the friend who…" (as a card). NOT in the AD-SAFE episode.
+6. A share line near the end, ALWAYS (DM shares are the #1 signal for reaching new people): "Send this to the friend
+   who…" (as a card), tied to the dilemma ("Send this to the friend who'd take the money"). NOT in the AD-SAFE episode.
 7. Last shot (the vote), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
    Part N." (A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
 

@@ -759,6 +759,19 @@ def overlay_sprite(o, tl):
             d.text((20 + w - 50 - d.textlength(pt, font=fp), y + 11), pt, font=fp, fill=(255, 255, 255, 255))
             y += 74
         return im
+    if kind == "hook":
+        f = font(FONT_BLACK, 84)
+        lines = wrap_text(dd, o.get("text", "").upper(), f, 980)[:3]
+        w = max(dd.textlength(x, font=f) for x in lines) + 40
+        im = Image.new("RGBA", (int(w) + 40, 100 * len(lines) + 40), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        y = 20
+        for k, x in enumerate(lines):
+            d.text((20 + (w - d.textlength(x, font=f)) / 2, y), x, font=f,
+                   fill=(255, 214, 64, 255) if k == len(lines) - 1 else (255, 255, 255, 255),
+                   stroke_width=10, stroke_fill=(0, 0, 0, 255))
+            y += 100
+        return im
     if kind == "alert":
         f = font(FONT_BLACK, 62)
         lines = wrap_text(dd, o.get("text", "").upper(), f, 960)
@@ -799,7 +812,7 @@ class Overlays:
                 ov.alpha_composite(sp2, (int(W / 2 - sp.width / 2), int(H * 0.5 - 30 * (1 - ease_out(tl / 0.3)))))
                 continue
             tl = t - t0
-            static = o.get("type", "card") in ("card", "alert")
+            static = o.get("type", "card") in ("card", "alert", "hook")
             if static and idx in self.cache:
                 sp = self.cache[idx]
             else:

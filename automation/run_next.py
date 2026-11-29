@@ -8,7 +8,7 @@ Se un passaggio si interrompe, rilanciando riparte da dove era arrivato.
 """
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from common import DATA, MOCK, ROOT, config, ep_folder, load_json, log, save_state, state
 
@@ -51,14 +51,18 @@ def make():
         if lr and lr.get("timestamp") and lr["id"] not in known:
             published = lr["timestamp"].replace("+0000", "+00:00")
     if published and not MOCK and not os.environ.get("FZ_NOW"):
-        age = (datetime.now(timezone.utc) - datetime.fromisoformat(published)).total_seconds() / 3600
-        if age < gap:
-            log(f"L'ultimo episodio è uscito {age:.0f} ore fa (minimo {gap}): aspetto ancora.")
-            return None
-        hour = config().get("publish_hour_utc")
-        if hour is not None and datetime.now(timezone.utc).hour < int(hour) and age < 30:
-            # orario fisso ogni giorno (la guida: stessa ora, cosi' il pubblico la impara)
-            log(f"Il nuovo episodio esce dalle {int(hour)}:00 UTC: aspetto.")
+        now = datetime.now(timezone.utc)
+        pub = datetime.fromisoformat(published)
+        earliest = pub + timedelta(hours=gap)
+        slot = config().get("publish_time_utc")  # es. "23:45" = 18:45 a New York (inverno)
+        target = earliest
+        if slot:
+            hh, mm = (int(x) for x in str(slot).split(":"))
+            target = earliest.replace(hour=hh, minute=mm, second=0, microsecond=0)
+            if target < earliest:
+                target += timedelta(days=1)
+        if now < target:
+            log(f"Prossimo episodio dalle {target:%Y-%m-%d %H:%M} UTC (ultimo uscito {pub:%Y-%m-%d %H:%M} UTC): aspetto.")
             return None
 
     ep_json = os.path.join(folder, "episode.json")

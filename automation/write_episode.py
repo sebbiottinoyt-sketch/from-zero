@@ -30,9 +30,11 @@ def season_of(n, cfg):
 STR = {"type": "string"}
 SCHEMA = {
     "type": "object", "additionalProperties": False,
-    "required": ["title", "day_label", "summary", "chosen_comment_index", "arc_title", "arc_part", "is_arc_finale",
+    "required": ["hook_text", "title", "day_label", "summary", "chosen_comment_index", "arc_title", "arc_part", "is_arc_finale",
                  "new_look", "shots", "vote", "instagram_caption"],
     "properties": {
+        "hook_text": {"type": "string", "description": "big text on the FIRST frame, max 8 words, ALL CAPS: the most "
+                      "shocking fact of THIS episode, readable without sound (e.g. 'HE OFFERED ME $500 FOR STOLEN PHONES')"},
         "title": STR,
         "new_look": {"type": "string",
                      "description": "empty, or the FULL description of Leo's new outfit if he changes clothes in this episode"},
@@ -312,6 +314,11 @@ def build_episode(n, cfg, st, col, script):
         scenes[2].setdefault("overlays", []).insert(0, {
             "type": "comment", "user": chosen["username"], "team": col["winner"], "likes": chosen["likes"],
             "text": chosen["text"][:160], "at": 0.0})
+
+    # testo gancio sul primo fotogramma (si legge anche senza audio: i primi 2 secondi decidono tutto)
+    hook = (script.get("hook_text") or "").strip().upper()[:60]
+    if hook and scenes and (not is_ad or ad_safe(hook)):
+        scenes[0].setdefault("overlays", []).insert(0, {"type": "hook", "text": hook, "at": 0.0})
 
     # voto finale
     opts = [{"label": o["label"].strip().upper()[:12], "sub": o["sub"].strip()[:60]}
