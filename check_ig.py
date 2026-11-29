@@ -112,20 +112,3 @@ if s == 200:
         print("Lettura commenti:", "OK" if s2 == 200 else "NO - " + short(d2))
 else:
     print("Lettura post: NO - " + short(d))
-
-# statistiche dei Reel (servono i permessi insights): visualizzazioni, copertura, tempo di visione, condivisioni
-if s == 200:
-    print("\n=== STATISTICHE REEL ===")
-    for m in d.get("data", []):
-        mets = "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time"
-        s3, d3 = get(host, f"{m['id']}/insights", metric=mets)
-        if s3 != 200:
-            s3, d3 = get(host, f"{m['id']}/insights", metric="reach,likes,comments,shares,saved")
-        if s3 == 200:
-            vals = {x["name"]: (x.get("values") or [{}])[0].get("value") for x in d3.get("data", [])}
-            if vals.get("ig_reels_avg_watch_time") is not None:
-                vals["avg_watch_s"] = round(vals.pop("ig_reels_avg_watch_time") / 1000, 1)
-            vals.pop("ig_reels_video_view_total_time", None)
-            print(f"  {m.get('permalink')}: {vals}")
-        else:
-            print(f"  {m.get('permalink')}: statistiche NO - {short(d3)}")
