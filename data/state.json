@@ -50,7 +50,35 @@
       "published_at": "2026-11-28T21:38:44+00:00",
       "followers_at_publish": 4,
       "auto": true,
-      "manual": true
+      "manual": true,
+      "followers_counted": 5
+    },
+    {
+      "episode": 3,
+      "folder": "ep03",
+      "day_label": "DAY 3",
+      "title": "The Name on the Receipt",
+      "summary": "The audience chose WAIT, adding $14 already included in Leo’s starting $85; he spends $2 on tea and earns $18 at the car wash, ending with $101. He leaves the phones logged and locked with Nia, but a storage manager arrives with an inventory that matches one phone. Her access record shows a fake name, and she says the star sticker is not theirs. A black car waits outside as the café is about to close; Leo must decide whether to verify her claim or hand over the phones.",
+      "vote_options": [
+        "VERIFY",
+        "RETURN"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Black Car",
+        "part": 3,
+        "season": 1,
+        "finale": false
+      },
+      "final_net_worth": 101,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -62,7 +90,11 @@
       2
     ],
     "silvioinsigne": [
-      2
+      2,
+      3
+    ],
+    "tamarakolbfunk": [
+      3
     ]
   },
   "look": {

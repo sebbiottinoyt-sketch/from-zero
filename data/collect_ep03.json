@@ -1,0 +1,56 @@
+{
+  "episode": 3,
+  "followers": 5,
+  "new_followers": 1,
+  "likes_last_episode": 4,
+  "comments_last_episode": 2,
+  "money_from_audience": 14,
+  "net_worth_start": 85,
+  "vote_options": [
+    "REPORT",
+    "WAIT"
+  ],
+  "votes": {
+    "REPORT": 0,
+    "WAIT": 2
+  },
+  "percentages": {
+    "REPORT": 0,
+    "WAIT": 100
+  },
+  "winner": "WAIT",
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    },
+    {
+      "username": "tamarakolbfunk",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    },
+    {
+      "username": "tamarakolbfunk",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ]
+}

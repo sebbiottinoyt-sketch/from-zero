@@ -1,0 +1,528 @@
+{
+  "title": "The Name on the Receipt",
+  "new_look": "",
+  "arc_title": "The Black Car",
+  "arc_part": 3,
+  "is_arc_finale": false,
+  "day_label": "DAY 3",
+  "summary": "The audience chose WAIT, adding $14 already included in Leo’s starting $85; he spends $2 on tea and earns $18 at the car wash, ending with $101. He leaves the phones logged and locked with Nia, but a storage manager arrives with an inventory that matches one phone. Her access record shows a fake name, and she says the star sticker is not theirs. A black car waits outside as the café is about to close; Leo must decide whether to verify her claim or hand over the phones.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm but tense dawn outside a small café. Leo, slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows, messy dark curls with one white front streak, burnt-orange beanie, small beige nose bandage, worn grey hoodie with star patch, ripped dark jeans, dirty white sneakers, olive canvas backpack with tan star patch. He stands beside a locked case of phones, worried but determined.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "I'm *Leo*, homeless, with *$85*—and twenty phones nobody can prove are theirs.",
+      "money": [],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH NOW",
+          "value": "$85",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "medium",
+      "narration": "*100%* chose *WAIT*; one follower and four likes added $14.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "VOTE RESULT",
+          "value": "100% WAIT",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE SUPPORT",
+          "value": "+$14 already added",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look inside a modest café. Leo in his consistent worn street outfit carefully records a row of unbranded phones on a paper log while Nia, a kind café worker in a plain apron, watches from behind the counter. Warm window light, wary expressions, no visible text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "I leave the phones *logged* with Nia.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "NIA · CAFÉ WORKER",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close view of Nia locking a small drawer behind the café counter while Leo watches, backpack strap over his worn grey hoodie. Several unbranded phones are safely inside; warm light, tense quiet.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "She locks them away, not in *my bag*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a plain paper cup and a two-dollar café receipt on a wooden counter, warm light and shallow depth of field, no logos or readable brand names.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Tea costs *two dollars*; my cash drops.",
+      "money": [
+        {
+          "amount": -2,
+          "label": "TEA",
+          "at": 0.6
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look at a small neighborhood car wash. Leo, consistent face, hair, beanie and worn street clothes, scrubs a dusty car window with a squeegee; bright water reflections, hopeful but focused, no brands.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Then I clock in at the *car wash*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a few small bills and coins in Leo's hands beside a simple work timecard, wet car-wash reflections blurred behind, no logos.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "Six hours earns me *eighteen dollars*.",
+      "money": [
+        {
+          "amount": 18,
+          "label": "CAR WASH SHIFT",
+          "at": 0.7
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look outside the café at dusk. Leo arrives, tired from work, as a wall clock shows the café is nearly closing; the street behind him is dim and quiet.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "I return as the café *closes*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "CAFÉ CLOSES IN",
+        "seconds": 1200
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Nia behind the café counter looks worried while Leo leans in to listen; the locked drawer is visible between them, warm lamps against deep evening shadows.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Nia says nobody has *claimed* them.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, extreme close-up of an unbranded phone case with a tiny silver star sticker on its corner, behind café glass; warm reflections, mysterious and still.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "That tiny *star* still bothers me.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, a serious woman in a plain dark coat steps through the café door holding a folded receipt, evening light behind her, no logos or readable text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "A woman arrives holding a *storage receipt*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "STORAGE MANAGER",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, the storage manager presents a clipboard across the café counter while Leo and Nia study her; tense faces, warm overhead light, no readable brand names.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "She says *twenty phones* vanished today.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "STORAGE MANAGER",
+          "text": "Twenty phones were reported missing today.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a handwritten inventory beside a phone with a scratched identification label; one line appears to match, but keep all writing indistinct and unreadable.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Her inventory matches one *scratched label*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "ONE PHONE",
+          "value": "MATCHES HER LIST",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of the storage manager's paper access record in her hands; a single entry is circled, her fingers tense, all names and writing blurred and unreadable.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "Then she points to the *access record*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "CAFÉ CLOSES IN",
+        "seconds": 900
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "detail",
+      "narration": "The name used to enter was *fake*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "FAKE ACCESS NAME",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 9,
+      "framing": "detail",
+      "narration": "And that *star* isn't their storage mark.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "STORAGE MANAGER",
+          "text": "That star isn't our mark.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo turns toward the café window, his freckled face reflected in the glass; outside, a black car idles under a streetlamp, its occupants obscured, suspenseful evening shadows.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Outside, the *black car* waits again.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "IT'S BACK",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 11,
+      "framing": "medium",
+      "narration": "The woman wants the phones *immediately*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "CAFÉ CLOSES IN",
+        "seconds": 300
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "STORAGE MANAGER",
+          "text": "Please hand them over now.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 2,
+      "framing": "medium",
+      "narration": "Nia won't release them without *proof*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 16,
+      "framing": "medium",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 4.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHO GETS THE PHONES?",
+    "options": [
+      {
+        "label": "VERIFY",
+        "sub": "Confirm her claim; the café closes soon."
+      },
+      {
+        "label": "RETURN",
+        "sub": "Hand them over; she may be lying."
+      }
+    ],
+    "narration": "Comment VERIFY for A or RETURN for B."
+  },
+  "instagram_caption": "100% chose WAIT.\nA stranger brings proof—but one detail doesn't fit.\nCASH: $101. Followers = $10; each like = $1.\nWHO GETS THE PHONES? VERIFY or RETURN.\nYour vote decides Part 4. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n#FromZero #TheBlackCar #InteractiveStory"
+}

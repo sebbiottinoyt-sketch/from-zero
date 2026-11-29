@@ -1,0 +1,1485 @@
+{
+  "episode": 3,
+  "day_label": "DAY 3",
+  "title": "The Name on the Receipt",
+  "tts": "kokoro",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 71,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "I'm *Leo*, homeless, with *$85*—and twenty phones nobody can prove are theirs.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.56,
+          0.383
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm but tense dawn outside a small café. Leo, slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows, messy dark curls with one white front streak, burnt-orange beanie, small beige nose bandage, worn grey hoodie with star patch, ripped dark jeans, dirty white sneakers, olive canvas backpack with tan star patch. He stands beside a locked case of phones, worried but determined.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH NOW",
+          "value": "$85",
+          "color": "green",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              520,
+              829
+            ],
+            "r": [
+              356,
+              307
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            114,
+            580,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            780,
+            245,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "*100%* chose *WAIT*; one follower and four likes added $14.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.56,
+          0.383
+        ]
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "REPORT",
+              0
+            ],
+            [
+              "WAIT",
+              100
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "VOTE RESULT",
+          "value": "100% WAIT",
+          "color": "yellow",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE SUPPORT",
+          "value": "+$14 already added",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "money": [
+        {
+          "amount": 14,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            783,
+            775
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              520,
+              829
+            ],
+            "r": [
+              356,
+              307
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            114,
+            580,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            780,
+            245,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "I leave the phones *logged* with Nia.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look inside a modest café. Leo in his consistent worn street outfit carefully records a row of unbranded phones on a paper log while Nia, a kind café worker in a plain apron, watches from behind the counter. Warm window light, wary expressions, no visible text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              396,
+              869
+            ],
+            "r": [
+              503,
+              203
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            81,
+            245,
+            106,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            798,
+            66,
+            69,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "She locks them away, not in *my bag*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.344,
+          0.546
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close view of Nia locking a small drawer behind the café counter while Leo watches, backpack strap over his worn grey hoodie. Several unbranded phones are safely inside; warm light, tense quiet.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              490,
+              774
+            ],
+            "r": [
+              384,
+              237
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            126,
+            201,
+            72,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            551,
+            153,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Tea costs *two dollars*; my cash drops.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.625,
+          0.884
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a plain paper cup and a two-dollar café receipt on a wooden counter, warm light and shallow depth of field, no logos or readable brand names.",
+      "wears_new": false,
+      "character": false,
+      "money": [
+        {
+          "amount": -2,
+          "label": "TEA",
+          "at": 0.6,
+          "from": [
+            640,
+            1357
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              445,
+              936
+            ],
+            "r": [
+              522,
+              288
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            669,
+            72,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            834,
+            192,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "Then I clock in at the *car wash*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look at a small neighborhood car wash. Leo, consistent face, hair, beanie and worn street clothes, scrubs a dusty car window with a squeegee; bright water reflections, hopeful but focused, no brands.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              365,
+              820
+            ],
+            "r": [
+              347,
+              307
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "bubbles"
+        ],
+        "fx_point": [
+          849,
+          1121
+        ],
+        "glow": [
+          [
+            996,
+            302,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "Six hours earns me *eighteen dollars*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.385,
+          0.776
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a few small bills and coins in Leo's hands beside a simple work timecard, wet car-wash reflections blurred behind, no logos.",
+      "wears_new": false,
+      "character": false,
+      "money": [
+        {
+          "amount": 18,
+          "label": "CAR WASH SHIFT",
+          "at": 0.7,
+          "from": [
+            539,
+            1199
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              462,
+              1087
+            ],
+            "r": [
+              503,
+              340
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            799,
+            354,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            928,
+            132,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "I return as the café *closes*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look outside the café at dusk. Leo arrives, tired from work, as a wall clock shows the café is nearly closing; the street behind him is dim and quiet.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "set": 1200,
+        "label": "CAFÉ CLOSES IN"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              480,
+              872
+            ],
+            "r": [
+              414,
+              315
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            83,
+            399,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            998,
+            69,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "Nia says nobody has *claimed* them.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.355,
+          0.43499999999999994
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Nia behind the café counter looks worried while Leo leans in to listen; the locked drawer is visible between them, warm lamps against deep evening shadows.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              387,
+              769
+            ],
+            "r": [
+              360,
+              167
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            918,
+            86,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            643,
+            411,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "That tiny *star* still bothers me.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.675,
+          0.72
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, extreme close-up of an unbranded phone case with a tiny silver star sticker on its corner, behind café glass; warm reflections, mysterious and still.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              501,
+              1044
+            ],
+            "r": [
+              509,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            199,
+            164,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            917,
+            1124,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "A woman arrives holding a *storage receipt*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, a serious woman in a plain dark coat steps through the café door holding a folded receipt, evening light behind her, no logos or readable text.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              448,
+              826
+            ],
+            "r": [
+              318,
+              229
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            57,
+            116,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            849,
+            230,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "She says *twenty phones* vanished today.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.512,
+          0.471
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, the storage manager presents a clipboard across the café counter while Leo and Nia study her; tense faces, warm overhead light, no readable brand names.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "STORAGE MANAGER",
+          "text": "Twenty phones were reported missing today.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              540,
+              872
+            ],
+            "r": [
+              393,
+              196
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            690,
+            110,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            885,
+            196,
+            63,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "Her inventory matches one *scratched label*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.9,
+          0.69
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of a handwritten inventory beside a phone with a scratched identification label; one line appears to match, but keep all writing indistinct and unreadable.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "ONE PHONE",
+          "value": "MATCHES HER LIST",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              430,
+              875
+            ],
+            "r": [
+              473,
+              350
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            983,
+            410,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            30,
+            153,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "Then she points to the *access record*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.386,
+          0.697
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, close-up of the storage manager's paper access record in her hands; a single entry is circled, her fingers tense, all names and writing blurred and unreadable.",
+      "wears_new": false,
+      "character": false,
+      "timer": {
+        "jump": 900
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              430,
+              952
+            ],
+            "r": [
+              522,
+              288
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            41,
+            147,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            984,
+            325,
+            106,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "The name used to enter was *fake*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.738,
+          0.57
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              430,
+              952
+            ],
+            "r": [
+              522,
+              288
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            41,
+            147,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            984,
+            325,
+            106,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "And that *star* isn't their storage mark.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.675,
+          0.72
+        ]
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "STORAGE MANAGER",
+          "text": "That star isn't our mark.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              501,
+              1044
+            ],
+            "r": [
+              509,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            199,
+            164,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            917,
+            1124,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "Outside, the *black car* waits again.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.527,
+          0.44499999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo turns toward the café window, his freckled face reflected in the glass; outside, a black car idles under a streetlamp, its occupants obscured, suspenseful evening shadows.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              440,
+              1006
+            ],
+            "r": [
+              288,
+              264
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            204,
+            296,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            995,
+            880,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "The woman wants the phones *immediately*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.512,
+          0.471
+        ]
+      },
+      "timer": {
+        "red": true
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "STORAGE MANAGER",
+          "text": "Please hand them over now.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              540,
+              872
+            ],
+            "r": [
+              393,
+              196
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            690,
+            110,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            885,
+            196,
+            63,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Nia won't release them without *proof*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.447,
+          0.45299999999999996
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              396,
+              869
+            ],
+            "r": [
+              503,
+              203
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            81,
+            245,
+            106,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            798,
+            66,
+            69,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 4.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.527,
+          0.44499999999999995
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              440,
+              1006
+            ],
+            "r": [
+              288,
+              264
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            204,
+            296,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            995,
+            880,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment *Verify*... or *Return*. Your vote decides Part 4.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHO GETS THE PHONES?",
+        "options": [
+          {
+            "label": "VERIFY",
+            "sub": "Confirm her claim; the café closes soon."
+          },
+          {
+            "label": "RETURN",
+            "sub": "Hand them over; she may be lying."
+          }
+        ],
+        "fans": [
+          "silvioinsigne",
+          "tamarakolbfunk"
+        ],
+        "footer": "TOMORROW · PART 4",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 4"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              440,
+              1006
+            ],
+            "r": [
+              288,
+              264
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            204,
+            296,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            995,
+            880,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "100% chose WAIT.\nA stranger brings proof—but one detail doesn't fit.\nCASH: $101. Followers = $10; each like = $1.\nWHO GETS THE PHONES? VERIFY or RETURN.\nYour vote decides Part 4. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n#FromZero #TheBlackCar #InteractiveStory\n\n🏆 TOP FANS · EPISODE 2\n🥇 @silvioinsigne · voted\n🥈 @tamarakolbfunk · voted",
+  "new_look": "",
+  "arc": {
+    "title": "The Black Car",
+    "part": 3,
+    "season": 1,
+    "finale": false
+  },
+  "ad_safe": false
+}
