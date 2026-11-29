@@ -50,7 +50,7 @@ def make():
         known = {e.get("media_id") for e in st["episodes"][:-1] if e.get("media_id")}
         if lr and lr.get("timestamp") and lr["id"] not in known:
             published = lr["timestamp"].replace("+0000", "+00:00")
-    if published and not MOCK:
+    if published and not MOCK and not os.environ.get("FZ_NOW"):
         age = (datetime.now(timezone.utc) - datetime.fromisoformat(published)).total_seconds() / 3600
         if age < gap:
             log(f"L'ultimo episodio è uscito {age:.0f} ore fa (minimo {gap}): aspetto ancora.")

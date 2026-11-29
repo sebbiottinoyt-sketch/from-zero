@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      now:
+        description: "Crea la puntata subito, senza aspettare l'orario fisso"
+        type: boolean
+        default: false
 
 concurrency:
   group: from-zero
@@ -50,6 +55,8 @@ jobs:
 
       - name: Crea l'episodio
         run: python automation/run_next.py make
+        env:
+          FZ_NOW: ${{ inputs.now && '1' || '' }}
 
       - name: Salva il token Instagram rinnovato
         if: always()
