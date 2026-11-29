@@ -1,10 +1,31 @@
 """Scrive il copione del nuovo episodio con GPT (formato a inquadrature veloci) e crea episodes/epNN/episode.json."""
 import os
+import re
 import sys
 
 from common import DATA, MOCK, ROOT, ask_json, config, ep_folder, load_json, log, save_json, state
 
-AUDIENCE_WORDS = ("FOLLOWER", "LIKES", "AUDIENCE")
+AUDIENCE_WORDS = ("FOLLOWER", "LIKES", "AUDIENCE", "FAN SUPPORT")
+
+# Frasi che fanno rifiutare le inserzioni Meta come "spam" (soldi/premi in cambio di like, follow, tag, condivisioni).
+# Valgono solo per l'episodio "AD-SAFE" della stagione (di solito il finale), quello da sponsorizzare.
+AD_UNSAFE = re.compile(
+    r"(\b(follow(er)?s?|likes?|shares?|tags?)\b[^\n]{0,12}=\s*\$)|(\$\s*\d+[^\n]{0,20}\b(per|every|each|a)\s+"
+    r"(follow(er)?|like|share|tag)\b)|(\b(every|each|1|one)\s+(new\s+)?(follow(er)?|like|share)\b[^\n]{0,25}\$)|"
+    r"(\btag\s+(your|a|3|three|two|2)?\s*friends?\b)|(\bsend\s+this\s+to\b)|(\bshare\s+this\b)|"
+    r"(\b(top|best)\s+fans?\s+(will\s+)?(appear|be\s+featured|get)\b)", re.I)
+
+
+def ad_safe(text):
+    return not AD_UNSAFE.search(text or "")
+
+
+def season_of(n, cfg):
+    """Stagione e puntata: ogni stagione ha N episodi (5) e un evento principale."""
+    per = int(cfg["episode"].get("season_length", 5))
+    season, part = (n - 1) // per + 1, (n - 1) % per + 1
+    ad_part = int(cfg["episode"].get("ad_safe_part", per))
+    return season, part, per, part == ad_part
 
 STR = {"type": "string"}
 SCHEMA = {
@@ -89,13 +110,22 @@ def build_prompt(n, cfg, st, col):
     others = "\n".join(f"- @{c['username']} (♥{c['likes']}): {c['text']}"
                        for c in col.get("other_comments", [])) or "(none)"
     arc = prev.get("arc") or {}
-    if arc.get("finale") or not arc:
-        arc_txt = "The previous arc is CLOSED (or this is the first): start a NEW arc (arc_part 1) with a new dilemma."
+    season, part, per, is_ad = season_of(n, cfg)
+    if part == 1:
+        arc_txt = (f"SEASON {season}, PART 1 of {per}: start a NEW season with a NEW main event (a new problem/"
+                   "dilemma with its own characters); give it a title (arc_title). Plant a detail that pays off "
+                   f"in part {per}. Money, home, job and outfit carry over.")
     else:
-        arc_txt = (f"Current arc: \"{arc.get('title')}\", this is part {arc.get('part', 1) + 1}. "
-                   f"Arcs last {e.get('arc_min', 3)}-{e.get('arc_max', 5)} parts: if this is part {e.get('arc_max', 5)}, "
-                   "it MUST be the finale (resolve the arc with a callback to its first part, then the vote asks "
-                   "what the audience would have done, and the next arc starts tomorrow).")
+        arc_txt = (f"SEASON {season} \"{arc.get('title')}\", PART {part} of {per}. Keep the same main event "
+                   "and escalate it.")
+    if part == per:
+        arc_txt += (" This is the SEASON FINALE: resolve the main event with a callback to part 1 and a moral "
+                    "twist; the vote asks what the audience would have done; a new season starts tomorrow.")
+    if season > 1:
+        arc_txt += (f" Season {season} must be MORE CONTROVERSIAL than season {season - 1}: greyer morals, "
+                    "higher stakes, harder ethical dilemmas that split the audience.")
+    if is_ad:
+        arc_txt += AD_SAFE_NOTE
     stats = prev.get("stats") or {"home": "NO", "job": "NO"}
     e = cfg["episode"]
     look = (st.get("look") or {}).get("description") or "the original street look (beanie, worn grey hoodie, ripped jeans, backpack)"
@@ -127,6 +157,7 @@ AUDIENCE RESULTS:
 FORMAT: {e['shots']} shots (min {e['shots'] - 4}, max {e['shots'] + 3}), about {e['words']} words of narration in total,
 at most {e['max_new_images']} new pictures (reuse_shot for the others). Shot 0 must be a new picture.
 Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
+{"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
 instagram_caption: hook line, CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
 the question with the two options, "The most liked comment decides Part {n + 1}",
 "Tag your friends: the top fans appear in the next episode", 4-6 hashtags incl. #fromzero (hashtags on the
@@ -134,14 +165,25 @@ last line). Do NOT list the fans: the top fans section is added automatically.
 """
 
 
-def fans_section(caption, fans, prev_ep):
+AD_SAFE_NOTE = (
+    " THIS IS THE AD-SAFE EPISODE (it will be sponsored, Meta rejects \"spam\"): in narration, overlays and caption "
+    "NEVER state money per follower/like/share/tag, never ask to like/follow/share/tag friends, never promise money, "
+    "prizes or being featured in exchange for engagement, no \"send this to a friend\". Asking to vote in the comments "
+    "is allowed. Keep the story strong and controversial but nothing graphic, illegal-how-to or sexual. Caption: hook, "
+    "CASH now, the question with the two options, \"Comment your choice: the most liked comment decides\", hashtags.")
+
+
+def fans_section(caption, fans, prev_ep, ad=False):
     """Aggiunge alla descrizione la classifica dei fan della puntata precedente, con i tag."""
     if not fans:
         return caption[:2200]
     medals = ["🥇", "🥈", "🥉", "4.", "5."]
     lines = [f"🏆 TOP FANS · EPISODE {prev_ep}"]
     for i, f in enumerate(fans[:5]):
-        lines.append(f"{medals[i]} @{f['username'].lstrip('@')} · {f.get('detail', '')}".rstrip(" ·"))
+        det = f.get("detail", "")
+        if ad:  # nell'episodio da sponsorizzare niente "friends tagged"
+            det = " · ".join(x for x in det.split(" · ") if "tag" not in x.lower())
+        lines.append(f"{medals[i]} @{f['username'].lstrip('@')} · {det}".rstrip(" ·"))
     block = "\n".join(lines)
     # la sezione va prima degli hashtag, se ci sono
     parts = caption.rsplit("\n\n", 1)
@@ -157,6 +199,7 @@ def fans_section(caption, fans, prev_ep):
 def build_episode(n, cfg, st, col, script):
     e = cfg["episode"]
     prev = st["episodes"][-1]
+    season, part, per, is_ad = season_of(n, cfg)
     shots = script["shots"][: e["shots"] + 3]
     # immagini: nuove o riusate, con un limite di immagini nuove
     img_of, new_count, last_new = [], 0, None
@@ -218,6 +261,8 @@ def build_episode(n, cfg, st, col, script):
             sc["timer"] = "hide"
         ovs = []
         for o in s.get("overlays", []):
+            if is_ad and not ad_safe(" ".join(str(v) for v in o.values())):
+                continue  # episodio da sponsorizzare: niente cartelli "1 follower = $10" o "tag your friends"
             at = min(0.6, max(0.0, float(o.get("at", 0.1))))
             if o["type"] == "card" and (o.get("value") or "").strip():
                 ovs.append({"type": "card", "label": o.get("label", "")[:40], "value": o["value"][:60],
@@ -255,31 +300,38 @@ def build_episode(n, cfg, st, col, script):
     opts = [{"label": o["label"].strip().upper()[:12], "sub": o["sub"].strip()[:60]}
             for o in script["vote"]["options"][:2]]
     fans = [x["username"] for x in col.get("supporters", [])]
-    finale = bool(script.get("is_arc_finale"))
+    finale = part == per
     footer = cfg["episode"].get("finale_footer" if finale else "footer",
                                 "A NEW STORY STARTS TOMORROW" if finale else "TOMORROW 6PM · PART {next}")
     start_cash = col["net_worth_start"]
     if aud > 0 and scenes:
         # il contatore parte da quanto aveva alla fine della puntata prima e sale con i soldi del pubblico
         tgt = scenes[1] if len(scenes) > 1 else scenes[0]
-        tgt.setdefault("money", []).insert(0, {"amount": aud, "label": "FOLLOWERS + LIKES", "at": 0.5})
+        tgt.setdefault("money", []).insert(0, {"amount": aud, "label": "FAN SUPPORT" if is_ad else "FOLLOWERS + LIKES",
+                                                   "at": 0.5})
         start_cash -= aud
     scenes.append({
         "image": scenes[-1]["image"], "darken": 0.45, "blur": 3, "duration": 5.0, "timer": "hide",
         "narration": script["vote"]["narration"].strip(), "camera": {"zoom": [1.05, 1.1]},
         "cta": {"title": script["vote"]["question"].upper()[:26], "options": opts, "fans": fans,
                 "footer": footer.format(next=n + 1), "finale": finale,
-                "fans_note": cfg["episode"].get("fans_note", "tag friends in the comments → top fans in part {next}")
+                "fans_note": "" if is_ad else
+                cfg["episode"].get("fans_note", "tag friends in the comments → top fans in part {next}")
                 .format(next=n + 2 if finale else n + 1)},
     })
-    caption = fans_section(script["instagram_caption"].strip(), col.get("supporters") or [], n - 1)
+    cap = script["instagram_caption"].strip()
+    if is_ad:
+        cap = "\n".join(l for l in cap.splitlines() if ad_safe(l))
+    caption = fans_section(cap, col.get("supporters") or [], n - 1, ad=is_ad)
     ep = {"episode": n, "day_label": script["day_label"].upper()[:10], "title": script["title"],
           **cfg["voice"], "caption_mode": "words", "net_worth": start_cash,
           "stats": prev.get("stats") or {"home": "NO", "job": "NO"}, "scenes": scenes,
           "instagram_caption": caption,
           "new_look": (script.get("new_look") or "").strip()[:400],
-          "arc": {"title": script.get("arc_title", "")[:40], "part": max(1, int(script.get("arc_part", 1))),
-                  "finale": finale}}
+          "arc": {"title": (script.get("arc_title") or (prev.get("arc") or {}).get("title") or "")[:40]
+                  if part == 1 else (prev.get("arc") or {}).get("title") or script.get("arc_title", "")[:40],
+                  "part": part, "season": season, "finale": finale},
+          "ad_safe": is_ad}
     if cfg.get("hud_labels"):
         ep["hud_labels"] = cfg["hud_labels"]
     return ep, chosen
