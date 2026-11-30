@@ -1,0 +1,1556 @@
+{
+  "episode": 4,
+  "day_label": "DAY 4",
+  "title": "The Record Says Returned",
+  "tts": "kokoro",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 101,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "She blocks my *exit*; the black *car* waits.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm café light against a dark street. Leo blocks the café exit, tense, with a black car waiting outside.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "HOMELESS. $300 FOR ONE PHONE?",
+          "at": 0.0
+        },
+        {
+          "type": "alert",
+          "text": "NO WAY OUT",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              491,
+              792
+            ],
+            "r": [
+              264,
+              457
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            131,
+            238,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            907,
+            373,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind. I’m *homeless*, Leo, $343; 100% chose *VERIFY*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.462,
+          0.44299999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Rewind to Leo at Nia’s café counter, worn street clothes and backpack beside him, phone bag on the counter.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "timer": {
+        "set": 720,
+        "label": "CAFE CLOSES IN"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "VERIFY",
+              100
+            ],
+            [
+              "RETURN",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "VOTE RESULT",
+          "value": "100% VERIFY",
+          "color": "yellow",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$343",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "money": [
+        {
+          "amount": 242,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            614,
+            998
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              495,
+              854
+            ],
+            "r": [
+              491,
+              215
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            750,
+            95,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            727,
+            278,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "No winning comment; I check every *record*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.524,
+          0.632
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo studies a stack of storage papers beside the sealed phone bag.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              423,
+              867
+            ],
+            "r": [
+              374,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            901,
+            138,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            972,
+            591,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Nia keeps every phone *sealed* behind her counter.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.37,
+          0.42300000000000004
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Nia slides the sealed bag of phones behind her café counter while Leo watches.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              410,
+              749
+            ],
+            "r": [
+              399,
+              208
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            174,
+            322,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            723,
+            387,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "I call the storage *office’s* posted number.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.688,
+          0.378
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo makes a careful call on a basic phone, storage papers and sealed bag nearby.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NUMBER",
+          "value": "OFFICIAL OFFICE LISTING",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              542,
+              844
+            ],
+            "r": [
+              380,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            60,
+            439,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            789,
+            365,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "The clerk asks for *serials*, never passwords.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.76,
+          0.59
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Close detail of a handwritten serial number beside a phone sealed in a clear evidence sleeve; no readable brand marks.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              1044
+            ],
+            "r": [
+              602,
+              399
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            931,
+            207,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "One phone *matches* the manager’s inventory.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.459,
+          0.542
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo compares one phone’s serial with the manager’s inventory under warm counter light.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "MATCH",
+          "value": "1 OF 20 PHONES",
+          "color": "yellow",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              348,
+              912
+            ],
+            "r": [
+              362,
+              285
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            952,
+            110,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            665,
+            362,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "The clerk checks its archived *return record*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.918,
+          0.694
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Close detail of the clerk’s archived return record on a plain screen, with a phone serial beside it.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              389,
+              906
+            ],
+            "r": [
+              430,
+              282
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            740,
+            36,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            46,
+            502,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "It says that phone was *returned* months ago.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.485,
+          0.31
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo’s worried face reflected in a phone sleeve as he listens to the call.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "jump": 480
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "RECORD STATUS",
+          "value": "RETURNED MONTHS AGO",
+          "color": "red",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              1090
+            ],
+            "r": [
+              537,
+              301
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            56,
+            353,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1003,
+            345,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "Her *employee code* authorized it; she says *forged*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.414,
+          0.45199999999999996
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo holds the record close, brows tight, as Nia looks on in the background.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "red": true
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "CODE USED",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              417,
+              998
+            ],
+            "r": [
+              466,
+              362
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            671,
+            193,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            921,
+            12,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Then the manager arrives, pale, asking us to *stop*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.488,
+          0.388
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The storage manager enters the café, pale and anxious, while Leo turns toward her.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "STORAGE MANAGER",
+          "text": "Please. Don’t report this yet.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              391,
+              929
+            ],
+            "r": [
+              299,
+              339
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            94,
+            115,
+            118,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            221,
+            210,
+            83,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "She says a report could cost her *job*.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.515,
+          0.284
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The manager speaks quietly to Leo beside the counter; Nia stands near the sealed bag.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              496,
+              978
+            ],
+            "r": [
+              282,
+              279
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            372,
+            190,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            822,
+            190,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "She wants the sealed bag before *morning*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.391,
+          0.40800000000000003
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The manager points toward the sealed bag while Leo keeps his hands away from it.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              369,
+              867
+            ],
+            "r": [
+              390,
+              219
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            641,
+            474,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            64,
+            594,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "I ask for *proof*, not promises.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.402,
+          0.238
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo meets the manager’s eyes, steady but uneasy, with the sealed bag between them.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "LEO",
+          "text": "Show me something official.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              432,
+              940
+            ],
+            "r": [
+              417,
+              337
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            896,
+            683,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            117,
+            391,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "Her new inventory repeats the same *fake name*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.68,
+          0.745
+        ]
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "SAME FAKE NAME",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              348,
+              912
+            ],
+            "r": [
+              362,
+              285
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            952,
+            110,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            665,
+            362,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "Outside, the driver offers *three hundred dollars*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "BLACK-CAR DRIVER",
+          "text": "One phone. No questions.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              491,
+              792
+            ],
+            "r": [
+              264,
+              457
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            131,
+            238,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            907,
+            373,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "One phone, no questions. I *refuse* again.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.402,
+          0.238
+        ]
+      },
+      "timer": "hide",
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              432,
+              940
+            ],
+            "r": [
+              417,
+              337
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            896,
+            683,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            117,
+            391,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "*Send this* to the friend who trusts paperwork.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.37,
+          0.42300000000000004
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SHARE",
+          "value": "Send this to the friend who trusts paperwork.",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              410,
+              749
+            ],
+            "r": [
+              399,
+              208
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            174,
+            322,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            723,
+            387,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "She blocks my *exit*, says she’ll name me *thief*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "SHE'LL NAME ME",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              491,
+              792
+            ],
+            "r": [
+              264,
+              457
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            131,
+            238,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            907,
+            373,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "What do I do? Comment A or B. *Your vote* decides Part 5.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.402,
+          0.388
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              432,
+              940
+            ],
+            "r": [
+              417,
+              337
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            896,
+            683,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            117,
+            391,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment *Report*... or *Hand Over*. Your vote decides Part 5.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHO GETS THE PHONES?",
+        "options": [
+          {
+            "label": "REPORT",
+            "sub": "Official record; I could be blamed too."
+          },
+          {
+            "label": "HAND OVER",
+            "sub": "Protect her job; the return may be wrong."
+          }
+        ],
+        "fans": [
+          "silvioinsigne"
+        ],
+        "footer": "TOMORROW · PART 5",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 5"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              432,
+              940
+            ],
+            "r": [
+              417,
+              337
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            896,
+            683,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            117,
+            391,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "100% chose VERIFY.\nA matching record may still be wrong.\nCASH: $343. Every follower = $10; every like = $1.\nREPORT or HAND OVER?\nYour vote decides Part 5. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#fromzero #streetstory #choices #underdog\n\n🏆 TOP FANS · EPISODE 3\n🥇 @silvioinsigne · voted",
+  "new_look": "",
+  "arc": {
+    "title": "The Black Car",
+    "part": 4,
+    "season": 1,
+    "finale": false
+  },
+  "ad_safe": false
+}

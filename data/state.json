@@ -79,7 +79,35 @@
       "published_at": "2026-11-29T16:23:20+00:00",
       "followers_at_publish": 5,
       "auto": true,
-      "story_id": "18027174506927896"
+      "story_id": "18027174506927896",
+      "followers_counted": 29
+    },
+    {
+      "episode": 4,
+      "folder": "ep04",
+      "day_label": "DAY 4",
+      "title": "The Record Says Returned",
+      "summary": "I follow VERIFY, checking the phones against the storage office’s records while Nia keeps them sealed. One phone’s file says it was returned months ago using the manager’s employee code, but she says the record was forged; the black-car driver offers me $300 for one phone. I end with $343 and must choose whether to report the manager or hand over the phones.",
+      "vote_options": [
+        "REPORT",
+        "HAND OVER"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Black Car",
+        "part": 4,
+        "season": 1,
+        "finale": false
+      },
+      "final_net_worth": 343,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -92,7 +120,8 @@
     ],
     "silvioinsigne": [
       2,
-      3
+      3,
+      4
     ],
     "tamarakolbfunk": [
       3

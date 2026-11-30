@@ -1,0 +1,42 @@
+{
+  "episode": 4,
+  "followers": 29,
+  "new_followers": 24,
+  "likes_last_episode": 2,
+  "comments_last_episode": 1,
+  "money_from_audience": 242,
+  "net_worth_start": 343,
+  "vote_options": [
+    "VERIFY",
+    "RETURN"
+  ],
+  "votes": {
+    "VERIFY": 1,
+    "RETURN": 0
+  },
+  "percentages": {
+    "VERIFY": 100,
+    "RETURN": 0
+  },
+  "winner": "VERIFY",
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ]
+}

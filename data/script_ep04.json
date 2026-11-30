@@ -1,0 +1,537 @@
+{
+  "hook_text": "HOMELESS. $300 FOR ONE PHONE?",
+  "title": "The Record Says Returned",
+  "new_look": "",
+  "arc_title": "The Black Car",
+  "arc_part": 4,
+  "is_arc_finale": false,
+  "day_label": "DAY 4",
+  "summary": "I follow VERIFY, checking the phones against the storage office’s records while Nia keeps them sealed. One phone’s file says it was returned months ago using the manager’s employee code, but she says the record was forged; the black-car driver offers me $300 for one phone. I end with $343 and must choose whether to report the manager or hand over the phones.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm café light against a dark street. Leo blocks the café exit, tense, with a black car waiting outside.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "She blocks my *exit*; the black *car* waits.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "NO WAY OUT",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Rewind to Leo at Nia’s café counter, worn street clothes and backpack beside him, phone bag on the counter.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Rewind. I’m *homeless*, Leo, $343; 100% chose *VERIFY*.",
+      "money": [],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "timer": {
+        "action": "set",
+        "label": "CAFE CLOSES IN",
+        "seconds": 720
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "VOTE RESULT",
+          "value": "100% VERIFY",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$343",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo studies a stack of storage papers beside the sealed phone bag.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "No winning comment; I check every *record*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Nia slides the sealed bag of phones behind her café counter while Leo watches.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Nia keeps every phone *sealed* behind her counter.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo makes a careful call on a basic phone, storage papers and sealed bag nearby.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I call the storage *office’s* posted number.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NUMBER",
+          "value": "OFFICIAL OFFICE LISTING",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Close detail of a handwritten serial number beside a phone sealed in a clear evidence sleeve; no readable brand marks.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "The clerk asks for *serials*, never passwords.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo compares one phone’s serial with the manager’s inventory under warm counter light.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "One phone *matches* the manager’s inventory.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "MATCH",
+          "value": "1 OF 20 PHONES",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Close detail of the clerk’s archived return record on a plain screen, with a phone serial beside it.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "The clerk checks its archived *return record*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo’s worried face reflected in a phone sleeve as he listens to the call.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "It says that phone was *returned* months ago.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "CAFE CLOSES IN",
+        "seconds": 480
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "RECORD STATUS",
+          "value": "RETURNED MONTHS AGO",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo holds the record close, brows tight, as Nia looks on in the background.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Her *employee code* authorized it; she says *forged*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "CAFE CLOSES IN",
+        "seconds": 240
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "CODE USED",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The storage manager enters the café, pale and anxious, while Leo turns toward her.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Then the manager arrives, pale, asking us to *stop*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "STORAGE MANAGER",
+          "text": "Please. Don’t report this yet.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The manager speaks quietly to Leo beside the counter; Nia stands near the sealed bag.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "She says a report could cost her *job*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. The manager points toward the sealed bag while Leo keeps his hands away from it.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "She wants the sealed bag before *morning*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo meets the manager’s eyes, steady but uneasy, with the sealed bag between them.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "I ask for *proof*, not promises.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "LEO",
+          "text": "Show me something official.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 6,
+      "framing": "detail",
+      "narration": "Her new inventory repeats the same *fake name*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "SAME FAKE NAME",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "wide",
+      "narration": "Outside, the driver offers *three hundred dollars*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "yellow",
+          "sender": "BLACK-CAR DRIVER",
+          "text": "One phone. No questions.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "closeup_face",
+      "narration": "One phone, no questions. I *refuse* again.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 3,
+      "framing": "medium",
+      "narration": "*Send this* to the friend who trusts paperwork.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SHARE",
+          "value": "Send this to the friend who trusts paperwork.",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "wide",
+      "narration": "She blocks my *exit*, says she’ll name me *thief*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "SHE'LL NAME ME",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "medium",
+      "narration": "What do I do? Comment A or B. *Your vote* decides Part 5.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHO GETS THE PHONES?",
+    "options": [
+      {
+        "label": "REPORT",
+        "sub": "Official record; I could be blamed too."
+      },
+      {
+        "label": "HAND OVER",
+        "sub": "Protect her job; the return may be wrong."
+      }
+    ],
+    "narration": "Comment REPORT or HAND OVER."
+  },
+  "instagram_caption": "100% chose VERIFY.\nA matching record may still be wrong.\nCASH: $343. Every follower = $10; every like = $1.\nREPORT or HAND OVER?\nYour vote decides Part 5. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#fromzero #streetstory #choices #underdog"
+}

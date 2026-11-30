@@ -1,0 +1,1 @@
+["She blocks my exit, says she\u2019ll name me thief.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]
