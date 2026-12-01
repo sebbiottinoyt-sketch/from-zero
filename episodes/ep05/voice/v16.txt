@@ -1,0 +1,1 @@
+["He offers me $300 again.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

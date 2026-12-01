@@ -1,0 +1,42 @@
+{
+  "episode": 5,
+  "followers": 35,
+  "new_followers": 4,
+  "likes_last_episode": 2,
+  "comments_last_episode": 1,
+  "money_from_audience": 42,
+  "net_worth_start": 385,
+  "vote_options": [
+    "REPORT",
+    "HAND OVER"
+  ],
+  "votes": {
+    "REPORT": 1,
+    "HAND OVER": 0
+  },
+  "percentages": {
+    "REPORT": 100,
+    "HAND OVER": 0
+  },
+  "winner": "REPORT",
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "silvioinsigne",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "silvioinsigne",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    }
+  ]
+}

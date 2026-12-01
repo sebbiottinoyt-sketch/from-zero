@@ -1,0 +1,536 @@
+{
+  "hook_text": "ONE REPORT COULD COST HER JOB",
+  "title": "The Black Car: The Report",
+  "new_look": "",
+  "arc_title": "The Black Car",
+  "arc_part": 5,
+  "is_arc_finale": true,
+  "day_label": "DAY 5",
+  "summary": "Leo reports the false return entry, and an auditor verifies all 20 phones. The manager admits she hid one phone to protect it, not to sell it; the owner's brother proves his claim, and the phone is returned sealed. Leo refuses the driver's $300 offer, so his cash stays $385. The manager's review and the star's connection to Leo's sister remain open as a new season begins tomorrow.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm dramatic light. Leo in his burnt-orange beanie, worn grey hoodie with star patch, ripped dark jeans, dirty white sneakers and olive backpack stands at a property desk as the storage manager faces an auditor and a report lies open between them. Tense, dramatic flash-forward.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "This *report* could cost her *everything*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "HER JOB IS AT RISK",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, warm dawn outside a modest café. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows and messy dark curls with one white streak, wears his burnt-orange beanie, worn grey star-patch hoodie, ripped jeans, dirty white sneakers and olive backpack with tan star patch. He grips a folder, looking toward an office.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "*Rewind.* I'm Leo. *Homeless.* $385. You chose REPORT.",
+      "money": [],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$343 → $385",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 1,
+      "framing": "closeup_face",
+      "narration": "No winning comment, so I act *alone*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm office light. Leo in his established street clothes lays a neat folder of phone records on a plain public property desk. His olive backpack rests against his leg; his expression is tense but steady.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "I bring records to the property *desk*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, warm cinematic 3D animation. Nia carefully keeps several phones sealed in clear evidence bags on a café counter while Leo watches beside her. No logos, calm but tense faces.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "Nia keeps the phones *sealed* beside me.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. A careful auditor in a plain coat studies the sealed phones and their serial labels while Leo stands nearby, backpack on. Soft office light, focused expressions.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "The auditor checks each *serial number*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "PROPERTY AUDITOR",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "PHONES VERIFIED",
+          "value": "20 / 20",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 5,
+      "framing": "detail",
+      "narration": "One return entry has no *signature*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "NO SIGNATURE",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, muted warm tones. The storage manager steps into the office, pale and visibly worried. Leo and the auditor turn toward her; sealed phones remain in the foreground.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "The manager arrives, pale and *shaking*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "closeup_face",
+      "narration": "She admits using her own *code*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE MANAGER",
+          "value": "",
+          "color": "white",
+          "sender": "THE MANAGER",
+          "text": "I was scared they'd blame me.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, close cinematic detail in a warm-lit back office. The manager opens a small locked drawer; inside is one phone still sealed in a clear bag. Leo watches, surprised, without touching it.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "She hid one phone, never *sold it*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "closeup_face",
+      "narration": "She feared losing her *job*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Outside the office window, a black car has stopped at the curb. Its driver door opens in the late afternoon light; suspenseful reflection on the glass, no logos.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Then the black car pulls *up*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, warm cinematic 3D animation. The familiar black-car driver stands across the desk, showing an official family document to the auditor. Leo watches, guarded; the document has no readable real-world names.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "The driver proves he's the owner's *brother*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CLAIM VERIFIED",
+          "value": "OWNER'S BROTHER",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, intimate 3D animated movie close-up. Leo holds his old photo of himself with a smiling girl near the sealed phone; a small star sticker on the phone echoes the star in the photo. The brother is softly out of focus behind him.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "He needed their mother's last voice *message*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE BROTHER",
+          "value": "",
+          "color": "white",
+          "sender": "THE BROTHER",
+          "text": "It's my mother's last voice.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "closeup_hands",
+      "narration": "His daughter drew that same *star*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "THE STAR",
+          "value": "A CHILD'S MARK",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 12,
+      "framing": "closeup_face",
+      "narration": "He offers me *$300* again.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "THE BROTHER",
+          "value": "",
+          "color": "yellow",
+          "sender": "THE BROTHER",
+          "text": "Take it. Keep her name out.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo steps back as the auditor hands the still-sealed phone to the verified owner’s brother. The manager watches anxiously; other sealed phones sit safely on the desk.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "I refuse; the auditor returns it *sealed*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "OTHER PHONES",
+          "value": "SECURED FOR CLAIMANTS",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "medium",
+      "narration": "The manager still faces a full *review*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo stands alone outside the office, his worn clothes and backpack unchanged, watching the black car leave. Warm sunset, thoughtful expression, no triumphant pose.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Would you report her or take *$300*?",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$385",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "SEASON 2",
+          "value": "STARTS TOMORROW",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Close-up of a sealed report beside an untouched cash envelope on a plain desk, both under a pool of warm light. No logos or readable names; balanced, unresolved choice.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "What do I do? Comment *A or B*. Your vote decides Part 6.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHAT WOULD YOU HAVE DONE?",
+    "options": [
+      {
+        "label": "REPORT",
+        "sub": "$0, but the truth gets reviewed"
+      },
+      {
+        "label": "TAKE CASH",
+        "sub": "$300, but keep her name quiet"
+      }
+    ],
+    "narration": "What do I do? Comment A or B. Your vote decides Part 6."
+  },
+  "instagram_caption": "100% chose REPORT.\nOne report could change two lives.\nCASH: $385.\nWhat would you have done: REPORT or TAKE CASH?\nYour vote decides what happens next. Follow so you don't miss it.\n#FromZero #SeasonFinale #Honesty"
+}

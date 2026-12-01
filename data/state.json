@@ -108,7 +108,35 @@
       "published_at": "2026-11-30T13:14:38+00:00",
       "followers_at_publish": 31,
       "auto": true,
-      "story_id": "18136815331829092"
+      "story_id": "18136815331829092",
+      "followers_counted": 35
+    },
+    {
+      "episode": 5,
+      "folder": "ep05",
+      "day_label": "DAY 5",
+      "title": "The Black Car: The Report",
+      "summary": "Leo reports the false return entry, and an auditor verifies all 20 phones. The manager admits she hid one phone to protect it, not to sell it; the owner's brother proves his claim, and the phone is returned sealed. Leo refuses the driver's $300 offer, so his cash stays $385. The manager's review and the star's connection to Leo's sister remain open as a new season begins tomorrow.",
+      "vote_options": [
+        "REPORT",
+        "TAKE CASH"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Black Car",
+        "part": 5,
+        "season": 1,
+        "finale": true
+      },
+      "final_net_worth": 385,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -122,7 +150,8 @@
     "silvioinsigne": [
       2,
       3,
-      4
+      4,
+      5
     ],
     "tamarakolbfunk": [
       3
