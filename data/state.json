@@ -137,7 +137,35 @@
       "published_at": "2026-12-01T14:20:26+00:00",
       "followers_at_publish": 35,
       "auto": true,
-      "story_id": "18096285815495958"
+      "story_id": "18096285815495958",
+      "followers_counted": 35
+    },
+    {
+      "episode": 6,
+      "folder": "ep06",
+      "day_label": "DAY 6",
+      "title": "The Last Fridge",
+      "summary": "I file the report about the storage manager, then earn $15 unloading vegetables at a neighborhood pantry. Its director, Eda, admits she used $500 meant for freezer repairs to feed 40 families after the freezer failed. A grant officer now wants a signed report saying the money bought parts, and the pantry could lose $900 in future support if Leo tells the truth. Cash: $402; the yellow receipt may matter later.",
+      "vote_options": [
+        "DISCLOSE",
+        "PROTECT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Last Fridge",
+        "part": 1,
+        "season": 2,
+        "finale": false
+      },
+      "final_net_worth": 402,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -146,13 +174,15 @@
       2
     ],
     "caterinainsorrento": [
-      2
+      2,
+      6
     ],
     "silvioinsigne": [
       2,
       3,
       4,
-      5
+      5,
+      6
     ],
     "tamarakolbfunk": [
       3

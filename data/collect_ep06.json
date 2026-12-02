@@ -1,0 +1,56 @@
+{
+  "episode": 6,
+  "followers": 35,
+  "new_followers": 0,
+  "likes_last_episode": 2,
+  "comments_last_episode": 2,
+  "money_from_audience": 2,
+  "net_worth_start": 387,
+  "vote_options": [
+    "REPORT",
+    "TAKE CASH"
+  ],
+  "votes": {
+    "REPORT": 2,
+    "TAKE CASH": 0
+  },
+  "percentages": {
+    "REPORT": 100,
+    "TAKE CASH": 0
+  },
+  "winner": "REPORT",
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "caterinainsorrento",
+      "points": 3,
+      "tags": 0,
+      "comment_likes": 2,
+      "detail": "2 ♥"
+    },
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "caterinainsorrento",
+      "points": 3,
+      "tags": 0,
+      "comment_likes": 2,
+      "detail": "2 ♥"
+    },
+    {
+      "username": "silvioinsigne",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ]
+}
