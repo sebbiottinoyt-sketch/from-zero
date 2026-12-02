@@ -59,7 +59,7 @@
     "scene_pad": 0.22
   },
   "next_episode_note": "",
-  "min_hours_between_episodes": 20,
-  "publish_time_utc": "23:45",
+  "min_hours_between_episodes": 16,
+  "publish_time_utc": "12:00",
   "require_review": true
 }
