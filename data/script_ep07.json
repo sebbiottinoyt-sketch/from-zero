@@ -1,0 +1,556 @@
+{
+  "hook_text": "TRUTH COULD FREEZE $900",
+  "title": "The Receipt Says Otherwise",
+  "new_look": "",
+  "arc_title": "The Last Fridge",
+  "arc_part": 2,
+  "is_arc_finale": false,
+  "day_label": "DAY 7",
+  "summary": "I follow the unanimous DISCLOSE vote and submit an honest report: the $500 went to feed 40 families, not buy freezer parts. The grant officer freezes the pantry’s next $900 in support while the last working fridge struggles. My cash stays at $403, and the yellow receipt remains with Eda as we face a new choice: publish it or keep it private.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm but tense pantry office. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, thick brows, messy dark curls with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with star sleeve patch, ripped dark jeans, dirty white sneakers, olive backpack with tan star patch, stares at a grant suspension notice held across a desk. A yellow receipt is caught beneath it; an older woman watches anxiously.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "My truth could freeze the next *$900*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "SUPPORT ON HOLD",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, morning outside a modest neighborhood pantry. Leo stands beside his olive backpack, counting a few small bills under a faded awning, the pantry door behind him.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Rewind. I'm homeless, holding *$403*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$403",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo in the pantry doorway as volunteers pause behind him, a wall clock and stacked food boxes visible.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "All of you chose *DISCLOSE*—one hundred percent.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "VOTE",
+          "value": "100% DISCLOSE",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Eda, a tired pantry director in a plain cardigan, slides a folded yellow receipt across a scuffed table toward Leo.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "Eda slides the yellow *receipt* toward me.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "REPORT WINDOW CLOSES IN",
+        "seconds": 1800
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "EDA · PANTRY DIRECTOR",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, extreme close-up of the yellow receipt on the table, clear handwritten line showing emergency food purchases totaling $500, no logos or brands.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "It lists food, not freezer *parts*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "RECEIPT",
+          "value": "FOOD · $500",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo sits with a blank report form, pen hovering above the signature line, receipt beside his hand.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I write exactly what *happened*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo looks through the pantry doorway toward a struggling old freezer, a few families waiting quietly in the background.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "The freezer failed; forty families needed *food*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Eda explains with weary eyes while Leo listens, plain grocery bags and pantry boxes behind them.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Eda used the five hundred for *groceries*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "EDA",
+          "text": "People needed dinner that night.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo firmly crosses out a false claim on the form while keeping his expression calm, Eda watches.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "No parts. No false signature from *me*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, a grant officer arrives carrying a folder, Leo and Eda face her across the pantry table.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "The officer gives us thirty *minutes*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "GRANT OFFICER",
+          "at": 0.1
+        },
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "yellow",
+          "sender": "GRANT OFFICER",
+          "text": "I need the signed report today.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Eda leans close to Leo, speaking quietly while the grant officer reviews papers in soft focus.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "Eda asks me not to *name* her.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "REPORT WINDOW CLOSES IN",
+        "seconds": 1200
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "EDA",
+          "text": "Please don't put this all on me.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo fills in the report with Eda's name and his own witness statement, both visible in the frame.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I include her choice and my *witness*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "closeup_hands",
+      "narration": "Then she confirms the next *$900* is frozen.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "REPORT WINDOW CLOSES IN",
+        "seconds": 600
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "GRANT ON HOLD",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "FUTURE SUPPORT",
+          "value": "$900 · PAUSED",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, Leo peers into the pantry's only working refrigerator, sparse shelves and a weak flickering light reflecting in his worried eyes.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "The pantry's last fridge still works, *barely*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 6,
+      "framing": "detail",
+      "narration": "Without deliveries, families lose *fresh food*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NEXT DELIVERY",
+          "value": "AT RISK",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "closeup_face",
+      "narration": "Eda won't blame me for telling *truth*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 3,
+      "framing": "closeup_hands",
+      "narration": "But she wants the receipt kept *private*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 1,
+      "framing": "medium",
+      "narration": "Send this to the friend who'd *publish it*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO THE FRIEND",
+          "value": "WHO'D PUBLISH IT",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 4,
+      "framing": "detail",
+      "narration": "The report is filed; the receipt stays *here*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$403",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "closeup_face",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 8.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "yellow",
+          "sender": "EDA",
+          "text": "If everyone sees it, the pantry could suffer.",
+          "at": 0.1
+        }
+      ]
+    }
+  ],
+  "vote": {
+    "question": "WHAT SHOULD I DO WITH THE RECEIPT?",
+    "options": [
+      {
+        "label": "PUBLISH",
+        "sub": "Share it publicly; Eda and the pantry may face backlash."
+      },
+      {
+        "label": "PRIVATE",
+        "sub": "Keep it within the review; silence could hide the truth."
+      }
+    ],
+    "narration": "Comment PUBLISH or PRIVATE."
+  },
+  "instagram_caption": "100% chose DISCLOSE.\nThe truth could cost the pantry its next delivery.\nCASH: $403. Followers = $10 each. Likes on the latest episode = $1 each.\nPUBLISH or PRIVATE? Your vote decides Part 8. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n#FromZero #TheLastFridge #Pantry #InteractiveStory"
+}

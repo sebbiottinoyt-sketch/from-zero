@@ -1,0 +1,1 @@
+["Then she confirms the next $900 is frozen.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

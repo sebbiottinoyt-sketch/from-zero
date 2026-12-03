@@ -166,13 +166,42 @@
       "published_at": "2026-12-02T17:56:43+00:00",
       "followers_at_publish": 35,
       "auto": true,
-      "story_id": "18070622180619605"
+      "story_id": "18070622180619605",
+      "followers_counted": 35
+    },
+    {
+      "episode": 7,
+      "folder": "ep07",
+      "day_label": "DAY 7",
+      "title": "The Receipt Says Otherwise",
+      "summary": "I follow the unanimous DISCLOSE vote and submit an honest report: the $500 went to feed 40 families, not buy freezer parts. The grant officer freezes the pantry’s next $900 in support while the last working fridge struggles. My cash stays at $403, and the yellow receipt remains with Eda as we face a new choice: publish it or keep it private.",
+      "vote_options": [
+        "PUBLISH",
+        "PRIVATE"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Last Fridge",
+        "part": 2,
+        "season": 2,
+        "finale": false
+      },
+      "final_net_worth": 403,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
   "featured": {
     "iamkeyrene": [
-      2
+      2,
+      7
     ],
     "caterinainsorrento": [
       2,
@@ -183,7 +212,8 @@
       3,
       4,
       5,
-      6
+      6,
+      7
     ],
     "tamarakolbfunk": [
       3

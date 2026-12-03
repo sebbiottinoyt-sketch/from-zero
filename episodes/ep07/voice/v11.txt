@@ -1,0 +1,1 @@
+["Eda asks me not to name her.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

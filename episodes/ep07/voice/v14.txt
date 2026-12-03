@@ -1,0 +1,1 @@
+["The pantry's last fridge still works, barely.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]
