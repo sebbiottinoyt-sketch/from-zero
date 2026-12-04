@@ -195,7 +195,35 @@
       "published_at": "2026-12-03T12:20:10+00:00",
       "followers_at_publish": 35,
       "auto": true,
-      "story_id": "17927304675442578"
+      "story_id": "17927304675442578",
+      "followers_counted": 37
+    },
+    {
+      "episode": 8,
+      "folder": "ep08",
+      "day_label": "DAY 8",
+      "title": "The Receipt Went Public",
+      "summary": "The vote tied, so I chose PUBLISH and shared the yellow receipt with names covered. It proved the $500 bought food, but the grant officer paused the pantry’s $900 review after seeing the post. Now the last fridge may fail by midnight, and an emergency repair costs $260. My cash remains $425; I have to choose between risking it to save the fridge or keeping it for my own safety.",
+      "vote_options": [
+        "PAY",
+        "HOLD"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Last Fridge",
+        "part": 3,
+        "season": 2,
+        "finale": false
+      },
+      "final_net_worth": 425,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,

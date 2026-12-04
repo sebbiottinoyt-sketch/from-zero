@@ -1,0 +1,1508 @@
+{
+  "episode": 8,
+  "day_label": "DAY 8",
+  "title": "The Receipt Went Public",
+  "tts": "kokoro",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 403,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "By midnight, forty families may lose dinner.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Dramatic flash-forward inside a dark neighborhood pantry: Leo in his original burnt-orange beanie, worn grey hoodie, ripped jeans and olive backpack grips a repair quote beside a dead refrigerator. Families watch anxiously behind him; cold light, warm faces, high tension.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "ONE FRIDGE. $900 AT RISK.",
+          "at": 0.0
+        },
+        {
+          "type": "alert",
+          "text": "FRIDGE FAILING",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              435,
+              875
+            ],
+            "r": [
+              362,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            50,
+            195,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            989,
+            265,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind. I'm Leo, homeless, with $425. The vote tied; I chose PUBLISH.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.561,
+          0.521
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo sits at a pantry table, same original street clothes and backpack, holding his cracked phone; a yellow receipt rests nearby. Warm but uneasy lighting, intimate medium shot.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "PUBLISH",
+              0
+            ],
+            [
+              "PRIVATE",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$425",
+          "color": "green",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE SUPPORT",
+          "value": "+$22",
+          "color": "green",
+          "at": 0.3
+        },
+        {
+          "type": "card",
+          "label": "VOTE",
+          "value": "TIE · PUBLISH",
+          "color": "yellow",
+          "at": 0.4
+        }
+      ],
+      "money": [
+        {
+          "amount": 22,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            727,
+            1159
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              489,
+              906
+            ],
+            "r": [
+              423,
+              224
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            30,
+            422,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "I publish the yellow receipt, names covered.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.42,
+          0.548
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Close view over Leo's shoulder as he posts a carefully redacted yellow receipt from his phone; his freckled face and white hair streak reflect in the screen, pantry lights behind.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "POSTED",
+          "value": "NAMES COVERED",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              404,
+              1105
+            ],
+            "r": [
+              479,
+              319
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            857,
+            119,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            962,
+            296,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "It proves $500 bought food, not parts.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.53,
+          0.768
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Extreme close-up of the yellow paper receipt on a worn pantry table, clear total of $500 and food purchases, identifying details covered with opaque paper strips, dramatic side lighting.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "RECEIPT",
+          "value": "$500 · FOOD",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              480,
+              864
+            ],
+            "r": [
+              552,
+              325
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            1003,
+            119,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            43,
+            410,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "Families see the post before Eda does.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.652,
+          0.642
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A plain phone screen shows the receipt post spreading through a local community feed, no brand logos or readable usernames; pantry shelves blur in the background, tense warm light.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "SHARED LOCALLY",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              1139
+            ],
+            "r": [
+              522,
+              294
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            986,
+            261,
+            69,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "One mother stops beside the fridge.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.362,
+          0.537
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A tired mother pauses near the pantry's old refrigerator while Leo watches from the table; families quietly collect food in the background, no melodrama, restrained emotional lighting.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              401,
+              898
+            ],
+            "r": [
+              371,
+              162
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            392,
+            644,
+            25,
+            20
+          ],
+          [
+            480,
+            618,
+            19,
+            17
+          ]
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            163,
+            322,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            659,
+            423,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "“We needed food, not a public story.”",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.33,
+          0.355
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Close-up of the mother's worried face as she speaks to Leo; the old refrigerator sits softly out of focus behind her.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "A PANTRY MOTHER",
+          "text": "We needed food, not a public story.",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              307,
+              1167
+            ],
+            "r": [
+              393,
+              362
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            8,
+            138,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "Eda accepts the hurt without defending herself.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.381,
+          0.41400000000000003
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Eda, the pantry director, stands beside the table with the receipt, eyes lowered; Leo listens, still in his original worn clothes, warm light falling across the room.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              385,
+              832
+            ],
+            "r": [
+              299,
+              267
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            772,
+            127,
+            94,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            32,
+            144,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "Then the grant officer messages me.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.548,
+          0.55
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo's cracked phone glows in his hands as an incoming message appears; his freckled face tightens in the reflection, dim pantry behind.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "dm",
+          "from": "GRANT OFFICER",
+          "text": "I saw the post. Call me now.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              399,
+              863
+            ],
+            "r": [
+              430,
+              208
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            44,
+            350,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            634,
+            700,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "“Your post pauses the $900 review.”",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.733,
+          0.542
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A phone message fills the frame, the grant officer's formal text visible on a plain screen beside the yellow receipt; moody reflections, no logos.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "dm",
+          "from": "GRANT OFFICER",
+          "text": "The $900 review is paused pending audit.",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              520,
+              998
+            ],
+            "r": [
+              393,
+              232
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            959,
+            145,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            175,
+            15,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Tomorrow's audit may cut every future meal.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.65,
+          0.812
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The receipt lies beside an empty pantry shelf; a red audit notice is reflected across the paper, cinematic shallow focus.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NEXT SUPPORT",
+          "value": "$900 PAUSED",
+          "color": "red",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              394,
+              737
+            ],
+            "r": [
+              331,
+              196
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            148,
+            291,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            718,
+            276,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "The fridge clicks; its light flickers out.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.873,
+          0.55
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The pantry refrigerator shudders subtly; its interior light flickers over a few cartons and food containers, dramatic cold-blue glow against warm pantry colors.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "TEMP RISING",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              486,
+              998
+            ],
+            "r": [
+              279,
+              313
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            250,
+            543,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            901,
+            419,
+            81,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "A repair tech checks the warm milk.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.435,
+          0.42000000000000004
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A practical repair tech in plain work clothes checks a thermometer near the pantry fridge while Leo watches closely; no tools branded, warm cinematic lighting.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "MARA · REPAIR TECH",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              327,
+              814
+            ],
+            "r": [
+              374,
+              270
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            79,
+            73,
+            110,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            957,
+            291,
+            98,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "“$260 tonight, or it fails by midnight.”",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.904,
+          0.486
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The repair tech holds up a handwritten quote beside Leo; the dark refrigerator looms behind them, families blurred in the distance.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "set": 14400,
+        "label": "FRIDGE FAILS IN"
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "MARA · REPAIR TECH",
+          "text": "$260 tonight, or it fails by midnight.",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "EMERGENCY REPAIR",
+          "value": "$260 TONIGHT",
+          "color": "red",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              765,
+              998
+            ],
+            "r": [
+              301,
+              350
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            219,
+            136,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            706,
+            10,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "Eda has no money left to offer.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.381,
+          0.41400000000000003
+        ]
+      },
+      "timer": {
+        "jump": 3600
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              385,
+              832
+            ],
+            "r": [
+              299,
+              267
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            772,
+            127,
+            94,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            32,
+            144,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "I have $425, but nowhere safe to sleep.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.561,
+          0.371
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$425",
+          "color": "green",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              489,
+              906
+            ],
+            "r": [
+              423,
+              224
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            30,
+            422,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "Forty families wait, watching the broken fridge.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "timer": {
+        "red": true
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              401,
+              898
+            ],
+            "r": [
+              371,
+              162
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            392,
+            644,
+            25,
+            20
+          ],
+          [
+            480,
+            618,
+            19,
+            17
+          ]
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            163,
+            322,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            659,
+            423,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "Send this to the friend who'd risk rent.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.904,
+          0.486
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO",
+          "value": "THE FRIEND WHO'D RISK RENT",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              765,
+              998
+            ],
+            "r": [
+              301,
+              350
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            219,
+            136,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            706,
+            10,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "My cash sits beside the repair quote.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "MY CHOICE",
+          "value": "$260 OR $425",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              435,
+              875
+            ],
+            "r": [
+              362,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            50,
+            195,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            989,
+            265,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 9.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              435,
+              875
+            ],
+            "r": [
+              362,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            50,
+            195,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            989,
+            265,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment *Pay*... or *Hold*. Your vote decides Part 9.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "SHOULD I USE MY CASH?",
+        "options": [
+          {
+            "label": "PAY",
+            "sub": "$260 repairs the fridge; I keep only $165."
+          },
+          {
+            "label": "HOLD",
+            "sub": "Keep my cash; the fridge may fail tonight."
+          }
+        ],
+        "fans": [],
+        "footer": "TOMORROW · PART 9",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 9"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              435,
+              875
+            ],
+            "r": [
+              362,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            50,
+            195,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            989,
+            265,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "The vote tied; I chose PUBLISH.\nThe truth is public, but the fridge is failing fast.\nCash: $425. Followers = $10; each like = $1.\nShould I PAY or HOLD? Your vote decides Part 9. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n#FromZero #TheLastFridge #YourVoteMatters",
+  "new_look": "",
+  "arc": {
+    "title": "The Last Fridge",
+    "part": 3,
+    "season": 2,
+    "finale": false
+  },
+  "ad_safe": false
+}
