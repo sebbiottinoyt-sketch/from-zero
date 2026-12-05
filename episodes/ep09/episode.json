@@ -1,0 +1,1540 @@
+{
+  "episode": 9,
+  "day_label": "DAY 9",
+  "title": "The Price of Saving the Fridge",
+  "tts": "kokoro",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 425,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "One signature could expose *forty families*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.323,
+          0.714
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm dramatic lighting. Leo, a slim 19-year-old with warm brown freckled skin, large brown eyes, thick brows, messy dark curls with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with star patch, ripped dark jeans and olive backpack, holds a pen above a form listing many names. A repaired pantry fridge looms behind him. His hand trembles; tense flash-forward, no readable text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "SAVE THE FRIDGE. EXPOSE 40 FAMILIES?",
+          "at": 0.0
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              478,
+              867
+            ],
+            "r": [
+              537,
+              359
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            68,
+            210,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            219,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind. I'm homeless Leo, with $427. You all chose *PAY*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.482,
+          0.38
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, early morning outside a modest neighborhood pantry. Leo in his established street clothes stands beside his olive backpack, looking tired but focused; warm light, hopeful yet tense.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "PAY",
+              100
+            ],
+            [
+              "HOLD",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE",
+          "value": "+$2 · CASH $427",
+          "color": "green",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "VOTE RESULT",
+          "value": "PAY · 100%",
+          "color": "green",
+          "at": 0.35
+        }
+      ],
+      "money": [
+        {
+          "amount": 2,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            614,
+            1024
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              496,
+              821
+            ],
+            "r": [
+              423,
+              319
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            53,
+            583,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            285,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "@iamkeyrene said, “Pay now; keep some.” I do.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.79,
+          0.535
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic close view of a battered phone in Leo's hands, a simple comment visible on screen, his worn sleeve and star patch at the edge; warm pantry light, 3D animated movie style.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "comment",
+          "user": "iamkeyrene",
+          "team": "PAY",
+          "likes": 1,
+          "text": "Pay now still have few lefts anyway",
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "TOP PAY COMMENT",
+          "value": "@iamkeyrene · 1 LIKE",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              499,
+              1001
+            ],
+            "r": [
+              540,
+              280
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            972,
+            560,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            993,
+            798,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "I promise Eda I won't spend *everything*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.371,
+          0.41700000000000004
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look inside the pantry. Leo speaks quietly with Eda, a kind middle-aged pantry director in a plain apron; a silent old fridge and food crates frame them.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              369,
+              924
+            ],
+            "r": [
+              377,
+              458
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "The repair quote says *$260*, exact.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.42,
+          0.85
+        ]
+      },
+      "image_prompt": "Vertical 9:16, close detail of a handwritten repair quote on a pantry counter beside a fridge key and a few coins; warm cinematic lighting, 3D animated movie look, no legible brand names.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "EMERGENCY REPAIR",
+          "value": "$260",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              960
+            ],
+            "r": [
+              540,
+              248
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            855,
+            268,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "The technician needs payment before opening it.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, a careful repair technician in plain work clothes kneels to open the old pantry fridge while Leo watches anxiously; cinematic 3D animated movie look, no logos.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              270,
+              642
+            ],
+            "r": [
+              276,
+              178
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            40,
+            178,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            963,
+            377,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "I count bills beside the silent fridge.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.548,
+          0.619
+        ]
+      },
+      "image_prompt": "Vertical 9:16, close-up of Leo's hands counting a small stack of bills beside the unplugged fridge; his worn hoodie cuffs and star patch visible, cinematic warm 3D animation.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              390,
+              929
+            ],
+            "r": [
+              371,
+              256
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            832,
+            12,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            31,
+            365,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "I pay *$260*; $167 stays mine.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.445,
+          0.689
+        ]
+      },
+      "image_prompt": "Vertical 9:16, tight cinematic shot of Leo handing cash to the technician beside the open fridge, Leo's worried face partly visible; warm 3D animated movie style.",
+      "wears_new": false,
+      "character": true,
+      "money": [
+        {
+          "amount": -260,
+          "label": "FRIDGE REPAIR",
+          "at": 0.7,
+          "from": [
+            600,
+            1062
+          ]
+        }
+      ],
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH LEFT",
+          "value": "$167",
+          "color": "yellow",
+          "at": 0.35
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              397,
+              990
+            ],
+            "r": [
+              362,
+              380
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            799,
+            276,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            34,
+            465,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "The compressor starts, then coughs again.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.742,
+          0.729
+        ]
+      },
+      "image_prompt": "Vertical 9:16, close detail of the old fridge compressor stuttering, a tiny indicator light flickering; dramatic but family-friendly 3D animated movie look.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "STILL FAILING",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              300,
+              720
+            ],
+            "r": [
+              353,
+              368
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            499,
+            0,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            790,
+            1105,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "He swaps a burned relay; cold returns.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.537,
+          0.507
+        ]
+      },
+      "image_prompt": "Vertical 9:16, the repair technician replaces a small burned relay while Leo watches closely; Eda waits behind him, hopeful but tense, cinematic warm 3D animation.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "FRIDGE",
+          "value": "RUNNING",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              589,
+              950
+            ],
+            "r": [
+              371,
+              219
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "sparks"
+        ],
+        "fx_point": [
+          249,
+          1050
+        ],
+        "glow": [
+          [
+            30,
+            245,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            561,
+            139,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Eda moves food away from melting ice.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, Eda and Leo quickly move covered food containers away from a cooler toward the newly working fridge; pantry shelves, warm light, cinematic 3D animation.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              552,
+              783
+            ],
+            "r": [
+              270,
+              245
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            66,
+            314,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1003,
+            437,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "Then the grant officer arrives with a folder.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, a serious grant officer enters the pantry carrying a plain folder; Leo and Eda turn toward her, fridge humming in the background, cinematic 3D animated movie style.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              455,
+              789
+            ],
+            "r": [
+              234,
+              256
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            819,
+            81,
+            147,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            896,
+            721,
+            172,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "She says the *$900* review can reopen.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.65,
+          0.42
+        ]
+      },
+      "image_prompt": "Vertical 9:16, close-up of the grant officer's folder opened to a review form and a funding figure; a finger points at the page, cinematic 3D animated movie look.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "GRANT OFFICER",
+          "text": "I can reopen the $900 review.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              455,
+              960
+            ],
+            "r": [
+              522,
+              251
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            921,
+            276,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            25,
+            1397,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "But auditors need names of all *forty families*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.522,
+          0.39
+        ]
+      },
+      "image_prompt": "Vertical 9:16, over the grant officer's shoulder, a form with a long list of recipient names; Leo stares at it, face tense, warm but uneasy cinematic 3D animation. Avoid legible names.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "40 NAMES REQUIRED",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              578,
+              881
+            ],
+            "r": [
+              509,
+              288
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            456,
+            486,
+            31,
+            20
+          ],
+          [
+            605,
+            452,
+            29,
+            19
+          ]
+        ],
+        "glow": [
+          [
+            204,
+            603,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            901,
+            53,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Eda says nobody agreed to be named.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.371,
+          0.267
+        ]
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "EDA",
+          "text": "They trusted us with food, not names.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              369,
+              924
+            ],
+            "r": [
+              377,
+              458
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "The officer gives us until *nine tomorrow*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.434,
+          0.376
+        ]
+      },
+      "timer": {
+        "set": 28800,
+        "label": "OFFICE DEADLINE"
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "LIST DUE",
+          "value": "9:00 AM TOMORROW",
+          "color": "red",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              455,
+              789
+            ],
+            "r": [
+              234,
+              256
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            819,
+            81,
+            147,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            896,
+            721,
+            172,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "One list could restore aid, or expose neighbors.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.522,
+          0.24
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "THE CHOICE",
+          "value": "AID OR PRIVACY?",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              578,
+              881
+            ],
+            "r": [
+              509,
+              288
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            456,
+            486,
+            31,
+            20
+          ],
+          [
+            605,
+            452,
+            29,
+            19
+          ]
+        ],
+        "glow": [
+          [
+            204,
+            603,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            901,
+            53,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "I stare at each name, unable to decide.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.323,
+          0.714
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              478,
+              867
+            ],
+            "r": [
+              537,
+              359
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            68,
+            210,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            219,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Send this to the friend who'd share names.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "A HARD CHOICE",
+          "value": "WHO WOULD YOU TRUST?",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              496,
+              821
+            ],
+            "r": [
+              423,
+              319
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            53,
+            583,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            285,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 10.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.323,
+          0.714
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "A · NAMES",
+          "value": "$900 review may reopen; families lose privacy.",
+          "color": "yellow",
+          "at": 0.15
+        },
+        {
+          "type": "card",
+          "label": "B · REDACT",
+          "value": "Protect privacy; aid may stay frozen.",
+          "color": "red",
+          "at": 0.35
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              478,
+              867
+            ],
+            "r": [
+              537,
+              359
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            68,
+            210,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            219,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment *Names*... or *Redact*. Your vote decides Part 10.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "DO I SUBMIT THE FAMILIES' ",
+        "options": [
+          {
+            "label": "NAMES",
+            "sub": "The $900 review may reopen, but families lose privacy."
+          },
+          {
+            "label": "REDACT",
+            "sub": "Protect their privacy, but the aid may stay frozen."
+          }
+        ],
+        "fans": [
+          "caterinainsorrento",
+          "iamkeyrene"
+        ],
+        "footer": "TOMORROW · PART 10",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 10"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              478,
+              867
+            ],
+            "r": [
+              537,
+              359
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            68,
+            210,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            894,
+            219,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "100% chose PAY.\nThe fridge is cold again—but a new choice could expose the people it serves.\nCASH: $167. Followers = $10 each; likes = $1 each.\nNAMES or REDACT?\nYour vote decides Part 10. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode.\n#FromZero #TheLastFridge #ChooseWisely\n\n🏆 TOP FANS · EPISODE 8\n🥇 @caterinainsorrento · 1 ♥\n🥈 @iamkeyrene · 1 ♥",
+  "new_look": "",
+  "arc": {
+    "title": "The Last Fridge",
+    "part": 4,
+    "season": 2,
+    "finale": false
+  },
+  "ad_safe": false
+}

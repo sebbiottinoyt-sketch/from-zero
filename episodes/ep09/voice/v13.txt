@@ -1,0 +1,1 @@
+["She says the $900 review can reopen.", "kokoro", "am_fenrir", 1.08, null, null, "rubberband=pitch=1.06:formant=preserved"]

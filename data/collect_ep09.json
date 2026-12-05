@@ -1,0 +1,67 @@
+{
+  "episode": 9,
+  "followers": 37,
+  "new_followers": 0,
+  "likes_last_episode": 2,
+  "comments_last_episode": 2,
+  "money_from_audience": 2,
+  "net_worth_start": 427,
+  "vote_options": [
+    "PAY",
+    "HOLD"
+  ],
+  "votes": {
+    "PAY": 2,
+    "HOLD": 0
+  },
+  "percentages": {
+    "PAY": 100,
+    "HOLD": 0
+  },
+  "winner": "PAY",
+  "comment_candidates": [
+    {
+      "username": "iamkeyrene",
+      "text": "Pay now still have few lefts anyway",
+      "likes": 1
+    },
+    {
+      "username": "caterinainsorrento",
+      "text": "You can still keep some so, pay now",
+      "likes": 1
+    }
+  ],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "caterinainsorrento",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    },
+    {
+      "username": "iamkeyrene",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "caterinainsorrento",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    },
+    {
+      "username": "iamkeyrene",
+      "points": 2,
+      "tags": 0,
+      "comment_likes": 1,
+      "detail": "1 ♥"
+    }
+  ]
+}

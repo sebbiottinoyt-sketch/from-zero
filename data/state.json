@@ -224,18 +224,48 @@
       "published_at": "2026-12-04T14:09:04+00:00",
       "followers_at_publish": 37,
       "auto": true,
-      "story_id": "18653584699048905"
+      "story_id": "18653584699048905",
+      "followers_counted": 37
+    },
+    {
+      "episode": 9,
+      "folder": "ep09",
+      "day_label": "DAY 9",
+      "title": "The Price of Saving the Fridge",
+      "summary": "I follow the unanimous PAY vote and spend $260 of my $427 on the fridge repair, leaving $167. A burned relay is replaced, and the pantry’s last fridge is cold again. Then the grant officer says she can reopen the $900 review if the pantry provides names of all forty families who received food. Eda says they never agreed to be named, and I have until tomorrow morning to decide what to do.",
+      "vote_options": [
+        "NAMES",
+        "REDACT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Last Fridge",
+        "part": 4,
+        "season": 2,
+        "finale": false
+      },
+      "final_net_worth": 167,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
   "featured": {
     "iamkeyrene": [
       2,
-      7
+      7,
+      9
     ],
     "caterinainsorrento": [
       2,
-      6
+      6,
+      9
     ],
     "silvioinsigne": [
       2,
