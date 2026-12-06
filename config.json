@@ -35,8 +35,8 @@
     ]
   },
   "episode": {
-    "shots": 20,
-    "words": 150,
+    "shots": 16,
+    "words": 120,
     "max_new_images": 14,
     "footer": "TOMORROW · PART {next}",
     "arc_min": 3,
@@ -51,10 +51,14 @@
     "episodes/ep01/01-station-night.png"
   ],
   "voice": {
-    "tts": "kokoro",
+    "tts": "openai",
+    "openai_voice": "ash",
+    "openai_tts_model": "gpt-4o-mini-tts",
+    "openai_tts_speed": 1.05,
+    "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
     "kokoro_voice": "am_fenrir",
     "kokoro_speed": 1.08,
-    "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+    "voice_fx": "",
     "voice_delay": 0.08,
     "scene_pad": 0.22
   },

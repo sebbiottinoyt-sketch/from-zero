@@ -27,6 +27,7 @@ from multiprocessing import Pool
 
 import cv2
 import numpy as np
+import requests
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -114,6 +115,32 @@ def _edge(text, ep, path_base):
     return mp3
 
 
+def _openai(text, ep, path_base):
+    """Voce via OpenAI TTS: piu' naturale di Kokoro/edge-tts e capace di seguire
+    istruzioni di stile (ritmo, enfasi, tensione) invece di leggere tutto piatto."""
+    key = os.environ.get("OPENAI_API_KEY")
+    if not key:
+        raise RuntimeError("manca OPENAI_API_KEY")
+    mp3 = path_base + ".mp3"
+    payload = {
+        "model": ep.get("openai_tts_model", "gpt-4o-mini-tts"),
+        "voice": ep.get("openai_voice", "ash"),
+        "input": text,
+        "response_format": "mp3",
+        "speed": ep.get("openai_tts_speed", 1.05),
+    }
+    instructions = ep.get("openai_tts_instructions")
+    if instructions:
+        payload["instructions"] = instructions
+    r = requests.post("https://api.openai.com/v1/audio/speech",
+                       headers={"Authorization": f"Bearer {key}"}, json=payload, timeout=120)
+    if r.status_code >= 400:
+        raise RuntimeError(f"OpenAI TTS errore {r.status_code}: {r.text[:200]}")
+    with open(mp3, "wb") as f:
+        f.write(r.content)
+    return mp3
+
+
 def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     """Voce narrante. Le voci gia' generate restano in episodes/epXX/voice/ e vengono riusate
     finche' il testo e le impostazioni non cambiano (cosi' il video esce sempre uguale)."""
@@ -122,14 +149,16 @@ def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     tts = ep.get("tts", "edge")
     fx = ep.get("voice_fx", "")
     key = json.dumps([text, tts, ep.get("kokoro_voice"), ep.get("kokoro_speed"), ep.get("voice"),
-                      ep.get("voice_rate"), fx])
+                      ep.get("voice_rate"), ep.get("openai_voice"), ep.get("openai_tts_model"),
+                      ep.get("openai_tts_speed"), ep.get("openai_tts_instructions"), fx])
     cache_wav = cache_key = None
     if ep_dir:
         vd = os.path.join(ep_dir, "voice")
         cache_wav, cache_key = os.path.join(vd, f"v{idx + 1:02d}.wav"), os.path.join(vd, f"v{idx + 1:02d}.txt")
         if os.path.exists(cache_wav) and os.path.exists(cache_key) and open(cache_key).read() == key:
             return load_audio(cache_wav)
-    order = [_kokoro, _edge] if tts == "kokoro" else [_edge, _kokoro]
+    orders = {"kokoro": [_kokoro, _edge], "openai": [_openai, _kokoro]}
+    order = orders.get(tts, [_edge, _kokoro])
     for fn in order:
         try:
             path = fn(text, ep, path_base)
