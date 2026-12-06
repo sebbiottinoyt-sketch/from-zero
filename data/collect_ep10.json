@@ -1,0 +1,26 @@
+{
+  "episode": 10,
+  "followers": 37,
+  "new_followers": 0,
+  "likes_last_episode": 2,
+  "comments_last_episode": 0,
+  "money_from_audience": 2,
+  "net_worth_start": 169,
+  "vote_options": [
+    "NAMES",
+    "REDACT"
+  ],
+  "votes": {
+    "NAMES": 0,
+    "REDACT": 0
+  },
+  "percentages": {
+    "NAMES": 0,
+    "REDACT": 0
+  },
+  "winner": null,
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [],
+  "ranking": []
+}

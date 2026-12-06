@@ -253,7 +253,35 @@
       "published_at": "2026-12-05T12:18:46+00:00",
       "followers_at_publish": 37,
       "auto": true,
-      "story_id": "18487329307118745"
+      "story_id": "18487329307118745",
+      "followers_counted": 37
+    },
+    {
+      "episode": 10,
+      "folder": "ep10",
+      "day_label": "DAY 10",
+      "title": "The Names on the Receipt",
+      "summary": "The vote ties, so I take the riskier NAMES path: I seek consent, but only two families agree before the deadline. A note on the yellow receipt reminds us to count meals, not people, and the grant officer agrees to reopen the $900 review through an independent audit instead of requiring names. My cash remains $169, the fridge is running, and the audit—and the next season—are still ahead.",
+      "vote_options": [
+        "NAMES",
+        "REDACT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Last Fridge",
+        "part": 5,
+        "season": 2,
+        "finale": true
+      },
+      "final_net_worth": 169,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,

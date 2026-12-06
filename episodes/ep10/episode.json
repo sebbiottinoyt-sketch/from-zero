@@ -1,0 +1,1316 @@
+{
+  "episode": 10,
+  "day_label": "DAY 10",
+  "title": "The Names on the Receipt",
+  "tts": "openai",
+  "openai_voice": "ash",
+  "openai_tts_model": "gpt-4o-mini-tts",
+  "openai_tts_speed": 1.05,
+  "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 167,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "My pen stops above forty families’ *names*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.373,
+          0.715
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, warm tense office light. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, messy dark curls with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with star patch, ripped dark jeans, holds a pen above a page of family names across a desk from a waiting grant officer. Dramatic close framing, no readable text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "FORTY FAMILIES. $900 AT RISK.",
+          "at": 0.0
+        },
+        {
+          "type": "alert",
+          "text": "FORTY NAMES",
+          "at": 0.1
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              436,
+              849
+            ],
+            "r": [
+              463,
+              253
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            700,
+            59,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            833,
+            282,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind. I’m homeless, cash *$169*; your vote tied.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.445,
+          0.402
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look, cool dawn light at a modest pantry office. Leo in his established street clothes stands beside a table with a worn backpack; a cash counter graphic is visible. Warm brown skin, freckles, white hair streak, burnt-orange beanie and nose bandage clearly consistent.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "NAMES",
+              0
+            ],
+            [
+              "REDACT",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$169",
+          "color": "green",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "VOTE",
+          "value": "TIE: NAMES / REDACT",
+          "color": "yellow",
+          "at": 0.3
+        }
+      ],
+      "money": [
+        {
+          "amount": 2,
+          "label": "FAN SUPPORT",
+          "at": 0.5,
+          "from": [
+            650,
+            1105
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              409,
+              867
+            ],
+            "r": [
+              310,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            456,
+            414,
+            23,
+            15
+          ],
+          [
+            549,
+            398,
+            21,
+            12
+          ]
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            763,
+            560,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "NAMES or REDACT tied. I choose *NAMES*—with consent.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.397,
+          0.44099999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo faces Eda in the pantry office, choosing a difficult path; his expression is determined but uneasy. His original beanie, hoodie, backpack, and nose bandage remain unchanged.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "LEO",
+          "text": "Only if they agree.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              379,
+              999
+            ],
+            "r": [
+              350,
+              312
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            51,
+            161,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            38,
+            491,
+            73,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Eda calls forty families before the office opens.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Eda, a kind middle-aged pantry director, calls families from a simple office phone while Leo waits beside a yellow receipt and a handwritten roster. No brands, warm but anxious morning light.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "EDA · PANTRY DIRECTOR",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              304,
+              821
+            ],
+            "r": [
+              313,
+              196
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            907,
+            116,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            129,
+            291,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Eleven answer; only two consent to be named.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.474,
+          0.414
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CONSENT",
+          "value": "2 OF 40",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              304,
+              821
+            ],
+            "r": [
+              313,
+              196
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            907,
+            116,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            129,
+            291,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "I bring two names, not *forty*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.31,
+          0.59
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Close view of Leo carefully placing a small consent note into an envelope while Eda watches, worried. The long roster remains face down; no readable names. Warm light, tense mood.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              384,
+              915
+            ],
+            "r": [
+              491,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            45,
+            494,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "The grant officer sets the deadline: nine minutes.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.453,
+          0.45699999999999996
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The grant officer sits across the desk, pointing to a clock and a blank report form; Leo and Eda listen. Restrained suspense, family-friendly, no real logos.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "set": 540,
+        "label": "OFFICE CLOSES IN"
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "GRANT OFFICER",
+          "text": "I need all forty names to review the $900.",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "SUPPORT AT STAKE",
+          "value": "$900",
+          "color": "yellow",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              527,
+              784
+            ],
+            "r": [
+              316,
+              207
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            56,
+            84,
+            147,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "She says full names unlock the *$900* review.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.4,
+          0.314
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo glances from the sealed envelope to the deadline clock, fingers tense on the desk; the officer waits in soft focus.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "jump": 420
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              444,
+              958
+            ],
+            "r": [
+              491,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            56,
+            316,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            690,
+            685,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "Then the yellow receipt slips from Eda’s folder.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.955,
+          0.6
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. A yellow receipt slides from Eda’s folder onto the desk beside the sealed envelope. Leo notices it; dramatic focus on the paper, no readable text yet.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "red": true
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "THE OLD RECEIPT",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              368,
+              860
+            ],
+            "r": [
+              417,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            969,
+            202,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            883,
+            689,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "On its back: “Count meals, not *people*.”",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.955,
+          0.6
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "NOTE ON RECEIPT",
+          "value": "COUNT MEALS, NOT PEOPLE",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              368,
+              860
+            ],
+            "r": [
+              417,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            969,
+            202,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            883,
+            689,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "A recipient wrote it after receiving dinner.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.454,
+          0.263
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo reads the handwritten note while Eda looks down, remembering; a family meal box sits softly blurred in the background. Tender, restrained emotion.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              329,
+              881
+            ],
+            "r": [
+              414,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            891,
+            188,
+            94,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            870,
+            774,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "I stop; no names leave this *room*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.369,
+          0.698
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo slides the sealed envelope back from the grant officer and places the yellow receipt beside the tally sheet. The officer pauses; Eda watches closely.",
+      "wears_new": false,
+      "character": true,
+      "timer": "hide",
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              433,
+              794
+            ],
+            "r": [
+              313,
+              337
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            408,
+            379,
+            25,
+            20
+          ],
+          [
+            518,
+            362,
+            23,
+            17
+          ]
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            808,
+            122,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            56,
+            222,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "The officer checks the tally and repair invoice.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.522,
+          0.44599999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The grant officer studies the meal tally and fridge repair invoice, comparing the totals while Leo and Eda wait. Clear documents, no legible personal information.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "AUDIT",
+          "value": "INDEPENDENT COUNT",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              542,
+              814
+            ],
+            "r": [
+              390,
+              167
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            71,
+            153,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            865,
+            414,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "She reopens review through an *independent audit*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.526,
+          0.45399999999999996
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. The grant officer turns the report toward Eda, offering a new audit plan; Leo watches carefully. The mood softens, but uncertainty remains.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "GRANT OFFICER",
+          "text": "I can verify the count without naming families.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              453,
+              823
+            ],
+            "r": [
+              430,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            1001,
+            87,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            240,
+            407,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Eda accepts; the fridge stays cold, funding uncertain.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.522,
+          0.296
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$169",
+          "color": "green",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "FRIDGE",
+          "value": "RUNNING",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              542,
+              814
+            ],
+            "r": [
+              390,
+              167
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            71,
+            153,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            865,
+            414,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "New season tomorrow. What would *you* have done? Comment *NAMES* or *REDACT*.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.44,
+          0.28
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "WHAT WOULD YOU HAVE DONE?",
+          "value": "NAMES  /  REDACT",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              436,
+              849
+            ],
+            "r": [
+              463,
+              253
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            700,
+            59,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            833,
+            282,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment *Names*... or *Redact*. Your vote decides the next season.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHAT WOULD YOU HAVE DONE?",
+        "options": [
+          {
+            "label": "NAMES",
+            "sub": "Risk families’ privacy for a faster review."
+          },
+          {
+            "label": "REDACT",
+            "sub": "Protect privacy; the $900 review may stall."
+          }
+        ],
+        "fans": [],
+        "footer": "A NEW SEASON STARTS TOMORROW",
+        "finale": true,
+        "fans_note": ""
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              436,
+              849
+            ],
+            "r": [
+              463,
+              253
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            700,
+            59,
+            98,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            833,
+            282,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "The vote tied: NAMES 0, REDACT 0.\nForty families’ privacy—or the pantry’s future support?\nCASH: $169. What would you have done: NAMES or REDACT?\nYour vote decides Part 11. Follow so you don't miss it.\n#fromzero #ethicalchoice #storytime",
+  "new_look": "",
+  "arc": {
+    "title": "The Last Fridge",
+    "part": 5,
+    "season": 2,
+    "finale": true
+  },
+  "ad_safe": true
+}
