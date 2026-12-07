@@ -282,7 +282,35 @@
       "published_at": "2026-12-06T13:50:33+00:00",
       "followers_at_publish": 37,
       "auto": true,
-      "story_id": "18111131171357658"
+      "story_id": "18111131171357658",
+      "followers_counted": 38
+    },
+    {
+      "episode": 11,
+      "folder": "ep11",
+      "day_label": "DAY 11",
+      "title": "The Key Between Us",
+      "summary": "The previous vote tied, and Leo’s NAMES choice leaves the pantry audit open. At a boarding house, Mara offers him a $30 night shift and Room Four, but Jo says she already reserved that room; her receipt is marked pending, and Mara’s text makes the promise unclear. Leo earns and spends nothing, so he still has $179. A blue-thread key tag is planted as the room dispute begins, and he must choose whether to take the room or wait for proof.",
+      "vote_options": [
+        "TAKE KEY",
+        "WAIT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "THE LAST ROOM",
+        "part": 1,
+        "season": 3,
+        "finale": false
+      },
+      "final_net_worth": 179,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,

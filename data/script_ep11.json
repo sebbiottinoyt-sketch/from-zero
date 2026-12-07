@@ -1,0 +1,402 @@
+{
+  "hook_text": "ONE ROOM. TWO CLAIMS. MY CHANCE?",
+  "title": "The Key Between Us",
+  "new_look": "",
+  "arc_title": "THE LAST ROOM",
+  "arc_part": 1,
+  "is_arc_finale": false,
+  "day_label": "DAY 11",
+  "summary": "The previous vote tied, and Leo’s NAMES choice leaves the pantry audit open. At a boarding house, Mara offers him a $30 night shift and Room Four, but Jo says she already reserved that room; her receipt is marked pending, and Mara’s text makes the promise unclear. Leo earns and spends nothing, so he still has $179. A blue-thread key tag is planted as the room dispute begins, and he must choose whether to take the room or wait for proof.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, dramatic nighttime boarding-house doorway. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, messy dark curls with one white front streak, burnt-orange beanie, nose bandage, worn grey star-patch hoodie, ripped dark jeans, dirty white sneakers, olive backpack with tan star patch, holds a brass key while Jo stands outside in rain, both tense, warm light inside, no text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "This key could leave someone outside *tonight*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo in his original street clothes stands outside a modest neighborhood car wash at dawn, looking toward a small boarding-house sign across the street; olive backpack at his feet, warm hopeful light, no readable brands or text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Rewind: I'm homeless, $179; the vote *tied*.",
+      "money": [],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$179",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close view of the pantry audit folder on a plain desk, a yellow receipt tucked inside and a note reading only 'REVIEW OPEN'; soft morning light, no logos.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "I chose *NAMES*; the audit remains open.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo meets Mara, a practical middle-aged boarding-house owner with kind but worried eyes, in a narrow front hall; he wears his original beanie, hoodie, jeans and backpack, warm lamp light, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Mara offers me a live-in night shift.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "MARA · OWNER",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, modest empty Room Four: narrow bed, small window, clean folded blanket, single key hook on the wall, inviting but plainly furnished, warm light.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "A $30 shift includes Room *Four*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "TRIAL OFFER",
+          "value": "$30 + ROOM FOUR",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo peers through the open room doorway, shoulders relaxing just slightly; his worn original clothes and backpack contrast with the tidy bed, warm light, close emotional framing.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "I could sleep behind a locked *door*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Jo, a tired young adult in a raincoat, steps into the boarding-house hall holding a small paper receipt; Leo watches from beside the front desk, original outfit, rain glistening on the window.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Then Jo arrives, gripping a deposit *receipt*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "JO · APPLICANT",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close-up of Jo's paper deposit receipt on the front desk, modest deposit amount visible as $60, status stamp reads PENDING, her damp fingers holding its edge, no brand names.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "She says Mara promised her Room *Four*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara speaks across the front desk, her ledger open; Leo and Jo listen from opposite sides, strained but calm, no aggression, warm interior lighting.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Mara says Jo missed the check-in *deadline*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "MARA",
+          "text": "Check-in closed at ten.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Jo shows Leo a saved message on her phone while Mara watches from behind the desk; Leo's face shifts from hope to uncertainty, original outfit, no logos.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "But Jo's saved text changes *everything*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close-up of a plain phone screen showing an old message thread, readable text: 'If the bus is late, come anyway—until midnight. If your deposit clears.' Simple interface, no brand marks.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Mara approved late arrival, if payment *cleared*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "dm",
+          "label": "",
+          "value": "",
+          "color": "yellow",
+          "sender": "MARA",
+          "text": "Come by midnight if your deposit clears.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara turns her ledger toward Leo, showing an empty payment line; Jo holds the receipt close, both look worried, Leo caught between them, respectful family-friendly tension.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Her receipt says pending; nobody can *verify*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara gestures toward other closed bedroom doors while explaining, Leo listens silently; Jo waits in the background, subdued, narrow hall and warm practical lighting.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Mara says other tenants need certainty *too*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, macro shot of a brass key on the front desk, blue thread tied through a small blank receipt tag, shallow focus, warm light, clear planted detail.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Blue thread marks a blank key *receipt*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "medium",
+      "narration": "She gives me until *midnight*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SHARE",
+          "value": "Send this to the friend who'd take the room.",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "detail",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 12.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHO GETS ROOM FOUR?",
+    "options": [
+      {
+        "label": "TAKE KEY",
+        "sub": "Room and paid shift tonight; Jo may lose her claim."
+      },
+      {
+        "label": "WAIT",
+        "sub": "Seek proof first; I may lose both the room and job."
+      }
+    ],
+    "narration": "What do I do? Comment A or B. Your vote decides Part 12."
+  },
+  "instagram_caption": "The vote tied: NAMES and REDACT.\nOne key. Two people who need a place to sleep.\nCash: $179. Every follower = $10; every like = $1.\nTAKE KEY or WAIT? Your vote decides Part 12. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#FromZero #TheLastRoom #ChooseFairly"
+}

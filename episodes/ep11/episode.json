@@ -1,0 +1,1181 @@
+{
+  "episode": 11,
+  "day_label": "DAY 11",
+  "title": "The Key Between Us",
+  "tts": "openai",
+  "openai_voice": "ash",
+  "openai_tts_model": "gpt-4o-mini-tts",
+  "openai_tts_speed": 1.05,
+  "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 169,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "This key could leave someone outside *tonight*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, dramatic nighttime boarding-house doorway. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, messy dark curls with one white front streak, burnt-orange beanie, nose bandage, worn grey star-patch hoodie, ripped dark jeans, dirty white sneakers, olive backpack with tan star patch, holds a brass key while Jo stands outside in rain, both tense, warm light inside, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "ONE ROOM. TWO CLAIMS. MY CHANCE?",
+          "at": 0.0
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              369,
+              940
+            ],
+            "r": [
+              360,
+              321
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            130,
+            314,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            663,
+            250,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind: I'm homeless, $179; the vote *tied*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.359,
+          0.396
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo in his original street clothes stands outside a modest neighborhood car wash at dawn, looking toward a small boarding-house sign across the street; olive backpack at his feet, warm hopeful light, no readable brands or text.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "NAMES",
+              0
+            ],
+            [
+              "REDACT",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$179",
+          "color": "green",
+          "at": 0.2
+        }
+      ],
+      "money": [
+        {
+          "amount": 10,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            400,
+            884
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              363,
+              721
+            ],
+            "r": [
+              227,
+              184
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            655,
+            536,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            81,
+            291,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "I chose *NAMES*; the audit remains open.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.566,
+          0.651
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close view of the pantry audit folder on a plain desk, a yellow receipt tucked inside and a note reading only 'REVIEW OPEN'; soft morning light, no logos.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              450,
+              824
+            ],
+            "r": [
+              540,
+              239
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            951,
+            150,
+            114,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Mara offers me a live-in night shift.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.381,
+          0.384
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo meets Mara, a practical middle-aged boarding-house owner with kind but worried eyes, in a narrow front hall; he wears his original beanie, hoodie, jeans and backpack, warm lamp light, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              359,
+              940
+            ],
+            "r": [
+              362,
+              347
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            735,
+            529,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "A $30 shift includes Room *Four*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, modest empty Room Four: narrow bed, small window, clean folded blanket, single key hook on the wall, inviting but plainly furnished, warm light.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "TRIAL OFFER",
+          "value": "$30 + ROOM FOUR",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              970
+            ],
+            "r": [
+              299,
+              323
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            990,
+            230,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "I could sleep behind a locked *door*.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.475,
+          0.25
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Leo peers through the open room doorway, shoulders relaxing just slightly; his worn original clothes and backpack contrast with the tidy bed, warm light, close emotional framing.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              537,
+              1013
+            ],
+            "r": [
+              285,
+              307
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            104,
+            718,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            266,
+            480,
+            90,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "Then Jo arrives, gripping a deposit *receipt*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Jo, a tired young adult in a raincoat, steps into the boarding-house hall holding a small paper receipt; Leo watches from beside the front desk, original outfit, rain glistening on the window.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              312,
+              872
+            ],
+            "r": [
+              218,
+              208
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            419,
+            334,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            43,
+            660,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "She says Mara promised her Room *Four*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.39,
+          0.71
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close-up of Jo's paper deposit receipt on the front desk, modest deposit amount visible as $60, status stamp reads PENDING, her damp fingers holding its edge, no brand names.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              455,
+              990
+            ],
+            "r": [
+              479,
+              301
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            18,
+            299,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            798,
+            284,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "Mara says Jo missed the check-in *deadline*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.522,
+          0.44699999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara speaks across the front desk, her ledger open; Leo and Jo listen from opposite sides, strained but calm, no aggression, warm interior lighting.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "MARA",
+          "text": "Check-in closed at ten.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              524,
+              889
+            ],
+            "r": [
+              366,
+              188
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            453,
+            498,
+            24,
+            24
+          ],
+          [
+            563,
+            526,
+            29,
+            25
+          ]
+        ],
+        "glow": [
+          [
+            860,
+            67,
+            144,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            260,
+            572,
+            72,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "But Jo's saved text changes *everything*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.536,
+          0.522
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Jo shows Leo a saved message on her phone while Mara watches from behind the desk; Leo's face shifts from hope to uncertainty, original outfit, no logos.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              598,
+              1013
+            ],
+            "r": [
+              401,
+              241
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            419,
+            413,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            46,
+            265,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Mara approved late arrival, if payment *cleared*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.74,
+          0.625
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, close-up of a plain phone screen showing an old message thread, readable text: 'If the bus is late, come anyway—until midnight. If your deposit clears.' Simple interface, no brand marks.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "dm",
+          "from": "MARA",
+          "text": "Come by midnight if your deposit clears.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              490,
+              1090
+            ],
+            "r": [
+              571,
+              399
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            135,
+            399,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1005,
+            677,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "Her receipt says pending; nobody can *verify*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.52,
+          0.472
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara turns her ledger toward Leo, showing an empty payment line; Jo holds the receipt close, both look worried, Leo caught between them, respectful family-friendly tension.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              538,
+              936
+            ],
+            "r": [
+              393,
+              362
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            518,
+            553,
+            30,
+            26
+          ],
+          [
+            619,
+            534,
+            22,
+            22
+          ]
+        ],
+        "glow": [
+          [
+            735,
+            319,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "Mara says other tenants need certainty *too*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look. Mara gestures toward other closed bedroom doors while explaining, Leo listens silently; Jo waits in the background, subdued, narrow hall and warm practical lighting.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              485,
+              820
+            ],
+            "r": [
+              390,
+              272
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            457,
+            386,
+            20,
+            15
+          ],
+          [
+            546,
+            408,
+            21,
+            16
+          ]
+        ],
+        "glow": [
+          [
+            432,
+            78,
+            102,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            745,
+            310,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "Blue thread marks a blank key *receipt*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.352,
+          0.651
+        ]
+      },
+      "image_prompt": "Vertical 9:16, cinematic 3D animated family-film look, macro shot of a brass key on the front desk, blue thread tied through a small blank receipt tag, shallow focus, warm light, clear planted detail.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              875
+            ],
+            "r": [
+              492,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            925,
+            385,
+            119,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "She gives me until *midnight*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.391,
+          0.378
+        ]
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SHARE",
+          "value": "Send this to the friend who'd take the room.",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              369,
+              940
+            ],
+            "r": [
+              360,
+              321
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            130,
+            314,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            663,
+            250,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 12.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.352,
+          0.651
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              875
+            ],
+            "r": [
+              492,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            925,
+            385,
+            119,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "What do I do? Comment A or B. Your vote decides Part 12.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHO GETS ROOM FOUR?",
+        "options": [
+          {
+            "label": "TAKE KEY",
+            "sub": "Room and paid shift tonight; Jo may lose her claim."
+          },
+          {
+            "label": "WAIT",
+            "sub": "Seek proof first; I may lose both the room and job."
+          }
+        ],
+        "fans": [],
+        "footer": "TOMORROW · PART 12",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 12"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              875
+            ],
+            "r": [
+              492,
+              227
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            925,
+            385,
+            119,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "The vote tied: NAMES and REDACT.\nOne key. Two people who need a place to sleep.\nCash: $179. Every follower = $10; every like = $1.\nTAKE KEY or WAIT? Your vote decides Part 12. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#FromZero #TheLastRoom #ChooseFairly",
+  "new_look": "",
+  "arc": {
+    "title": "THE LAST ROOM",
+    "part": 1,
+    "season": 3,
+    "finale": false
+  },
+  "ad_safe": false
+}
