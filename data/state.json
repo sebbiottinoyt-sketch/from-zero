@@ -311,7 +311,35 @@
       "published_at": "2026-12-07T12:19:23+00:00",
       "followers_at_publish": 38,
       "auto": true,
-      "story_id": "18141459133639061"
+      "story_id": "18141459133639061",
+      "followers_counted": 39
+    },
+    {
+      "episode": 12,
+      "folder": "ep12",
+      "day_label": "DAY 12",
+      "title": "The Receipt Still Says Pending",
+      "summary": "Leo follows WAIT and leaves the key untouched while he and Mara check Jo’s pending receipt. The clerk counted Jo’s $30, but the ledger has no signature, so neither claim is confirmed; Mara offers Leo the room for tonight if he pays a $60 hold. Leo still has $191, and the room deadline leaves both fairness and shelter at risk.",
+      "vote_options": [
+        "CLAIM",
+        "WAIT"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "THE LAST ROOM",
+        "part": 2,
+        "season": 3,
+        "finale": false
+      },
+      "final_net_worth": 191,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -336,6 +364,9 @@
     ],
     "tamarakolbfunk": [
       3
+    ],
+    "iamsnow_bear": [
+      12
     ]
   },
   "look": {

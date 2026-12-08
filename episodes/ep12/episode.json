@@ -1,0 +1,1246 @@
+{
+  "episode": 12,
+  "day_label": "DAY 12",
+  "title": "The Receipt Still Says Pending",
+  "tts": "openai",
+  "openai_voice": "ash",
+  "openai_tts_model": "gpt-4o-mini-tts",
+  "openai_tts_speed": 1.05,
+  "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 179,
+  "stats": {
+    "home": "NO",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "At closing, Mara puts *Jo’s key* in my hand.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.445,
+          0.401
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, warm boarding-house hallway at closing, Leo in burnt-orange beanie and worn gray hoodie frozen with a brass room key in his palm, Jo reaching toward it, Mara holding a ledger behind them, tense faces, dramatic warm light, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "ONE ROOM. TWO CLAIMS. $60 TO HOLD.",
+          "at": 0.0
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              461,
+              963
+            ],
+            "r": [
+              288,
+              326
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            720,
+            199,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            629,
+            508,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind: I’m homeless, with *$191*. You chose *WAIT*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.48,
+          0.4
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Leo standing outside a modest boarding house with his olive-green star-patch backpack, counting a few bills, evening light, hopeful but wary expression, warm colors, no text.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "TAKE KEY",
+              0
+            ],
+            [
+              "WAIT",
+              100
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$191",
+          "color": "green",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE SUPPORT",
+          "value": "+$12 · INCLUDED",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "money": [
+        {
+          "amount": 12,
+          "label": "FOLLOWERS + LIKES",
+          "at": 0.5,
+          "from": [
+            680,
+            960
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              454,
+              929
+            ],
+            "r": [
+              396,
+              339
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            648,
+            173,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            947,
+            247,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "I leave the key *untouched*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.342,
+          0.779
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Leo's hand deliberately resting away from a brass key on Mara's desk, boarding-house lobby in soft evening light, his face visible in the background, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              867
+            ],
+            "r": [
+              315,
+              283
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            459,
+            409,
+            23,
+            17
+          ],
+          [
+            558,
+            390,
+            15,
+            14
+          ]
+        ],
+        "glow": [
+          [
+            164,
+            470,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            819,
+            59,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "Mara lets me inspect the *pending receipt*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.425,
+          0.43999999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Mara sliding a small receipt across a wooden counter toward Leo, both watching it carefully, warm practical light, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              419,
+              898
+            ],
+            "r": [
+              497,
+              248
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            721,
+            141,
+            77,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            34,
+            407,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "Jo’s name is there; payment *isn’t*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.35,
+          0.74
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of a handwritten boarding-house receipt with Jo's name and a clearly stamped PENDING status, no other readable writing, warm light, no logos.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "card",
+          "label": "ROOM FOUR",
+          "value": "PENDING",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              1044
+            ],
+            "r": [
+              552,
+              319
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            979,
+            430,
+            122,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "The blue thread matches Room Four’s *tag*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.77,
+          0.435
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of a simple brass key with blue thread tied through its ring, matching a blue-thread tag on a wooden key board, warm shadows, no text.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              399,
+              1099
+            ],
+            "r": [
+              399,
+              348
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            18,
+            622,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            831,
+            445,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "Mara says the clerk counted *thirty dollars*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.398,
+          0.43799999999999994
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Mara speaking quietly across the desk, one finger marking a ledger while Leo listens, boarding-house lobby, warm cinematic lighting, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "MARA",
+          "text": "The clerk said Jo paid.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              415,
+              820
+            ],
+            "r": [
+              393,
+              199
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            174,
+            254,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            35,
+            537,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "But the ledger has no *signature*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.217,
+          0.706
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, close-up of an open handwritten room ledger with a blank signature line beside Room Four, a pencil lying across the page, warm light, no readable brand or extra text.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              829
+            ],
+            "r": [
+              455,
+              203
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            931,
+            211,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1013,
+            591,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "Jo arrives before the office *closes*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Jo entering the boarding-house lobby just before closing, damp jacket, anxious but composed, Leo and Mara turn toward her, warm hallway light, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              488,
+              857
+            ],
+            "r": [
+              288,
+              264
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            440,
+            90,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1001,
+            737,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "She says she paid, then waited *outside*.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.44,
+          0.29
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Jo facing Leo across the counter, one hand on her pending receipt, tired determined eyes, lobby behind her, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "JO",
+          "text": "I was told to wait.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              532,
+              952
+            ],
+            "r": [
+              337,
+              221
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            102,
+            147,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            808,
+            580,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Mara admits she promised us the same *room*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.25,
+          1.33
+        ],
+        "focus": [
+          0.526,
+          0.44899999999999995
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Mara looking between Leo and Jo with the ledger open, shoulders tense, both waiting for her answer, warm dim lobby, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "ONE ROOM",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              881
+            ],
+            "r": [
+              390,
+              242
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "blink": [
+          [
+            472,
+            484,
+            23,
+            22
+          ],
+          [
+            579,
+            509,
+            25,
+            22
+          ]
+        ],
+        "glow": [
+          [
+            161,
+            198,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            589,
+            233,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "One room; neither story proves who came *first*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, wide shot of Leo, Jo, and Mara separated by a counter with one key between them, uneasy silence, warm but shadowed boarding-house lobby, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              462,
+              734
+            ],
+            "r": [
+              286,
+              216
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            768,
+            79,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            804,
+            634,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "She offers me it for tonight, if I *pay*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.374,
+          0.716
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Mara placing the brass key beside a small stack of bills, Leo staring at it while Jo watches, tense close lobby scene, no text.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "set": 300,
+        "label": "ROOM HELD UNTIL CLOSING"
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "HOLD",
+          "value": "$60",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              450,
+              820
+            ],
+            "r": [
+              323,
+              240
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            670,
+            635,
+            63,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            958,
+            279,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "01.png",
+      "narration": "A *sixty-dollar hold* could settle this tonight.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.445,
+          0.401
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              461,
+              963
+            ],
+            "r": [
+              288,
+              326
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            720,
+            199,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            629,
+            508,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "Send this to someone weighing shelter against *fairness*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.217,
+          0.706
+        ]
+      },
+      "timer": {
+        "jump": 240
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO",
+          "value": "THE FRIEND WHO'D CLAIM THE ROOM",
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              470,
+              829
+            ],
+            "r": [
+              455,
+              203
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            931,
+            211,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1013,
+            591,
+            73,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "What do I do? Comment *A* or *B*. Your vote decides Part *13*.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.505,
+          0.43199999999999994
+        ]
+      },
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, Leo caught between the brass key and Jo's receipt on the counter, Jo and Mara watching him, urgent closing-time shadows, warm dramatic lighting, no text.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "red": true
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              465,
+              866
+            ],
+            "r": [
+              455,
+              261
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            933,
+            184,
+            114,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            830,
+            307,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "darken": 0.45,
+      "blur": 3,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "Comment A or B. Your vote decides Part 13.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHAT SHOULD I DO?",
+        "options": [
+          {
+            "label": "CLAIM",
+            "sub": "$60 holds the room; Jo may lose her claim."
+          },
+          {
+            "label": "WAIT",
+            "sub": "Protect fairness; we could both lose the room."
+          }
+        ],
+        "fans": [
+          "iamsnow_bear"
+        ],
+        "footer": "TOMORROW · PART 13",
+        "finale": false,
+        "fans_note": "tag friends in the comments → top fans in part 13"
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              465,
+              866
+            ],
+            "r": [
+              455,
+              261
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            933,
+            184,
+            114,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            830,
+            307,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "100% chose WAIT.\nOne room, two claims, and a receipt that proves neither.\nCASH now: $191. 1 follower = $10; 1 like = $1.\nCLAIM or WAIT? Your vote decides Part 13. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#FromZero #TheLastRoom #ChooseFairness\n\n🏆 TOP FANS · EPISODE 11\n🥇 @iamsnow_bear · voted",
+  "new_look": "",
+  "arc": {
+    "title": "THE LAST ROOM",
+    "part": 2,
+    "season": 3,
+    "finale": false
+  },
+  "ad_safe": false
+}

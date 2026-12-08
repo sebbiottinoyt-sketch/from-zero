@@ -1,0 +1,42 @@
+{
+  "episode": 12,
+  "followers": 39,
+  "new_followers": 1,
+  "likes_last_episode": 2,
+  "comments_last_episode": 1,
+  "money_from_audience": 12,
+  "net_worth_start": 191,
+  "vote_options": [
+    "TAKE KEY",
+    "WAIT"
+  ],
+  "votes": {
+    "TAKE KEY": 0,
+    "WAIT": 1
+  },
+  "percentages": {
+    "TAKE KEY": 0,
+    "WAIT": 100
+  },
+  "winner": "WAIT",
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [
+    {
+      "username": "iamsnow_bear",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ],
+  "ranking": [
+    {
+      "username": "iamsnow_bear",
+      "points": 1,
+      "tags": 0,
+      "comment_likes": 0,
+      "detail": "voted"
+    }
+  ]
+}
