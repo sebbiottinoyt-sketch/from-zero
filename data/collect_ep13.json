@@ -1,0 +1,26 @@
+{
+  "episode": 13,
+  "followers": 39,
+  "new_followers": 0,
+  "likes_last_episode": 0,
+  "comments_last_episode": 0,
+  "money_from_audience": 0,
+  "net_worth_start": 191,
+  "vote_options": [
+    "CLAIM",
+    "WAIT"
+  ],
+  "votes": {
+    "CLAIM": 0,
+    "WAIT": 0
+  },
+  "percentages": {
+    "CLAIM": 0,
+    "WAIT": 0
+  },
+  "winner": null,
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [],
+  "ranking": []
+}

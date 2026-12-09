@@ -1,0 +1,485 @@
+{
+  "hook_text": "ONE KEY. TWO CLAIMS. $60.",
+  "title": "The Key Has Two Claims",
+  "new_look": "",
+  "arc_title": "THE LAST ROOM",
+  "arc_part": 3,
+  "is_arc_finale": false,
+  "day_label": "DAY 13",
+  "summary": "The vote tied, so Leo chose CLAIM and paid Mara $60 for Room Four, leaving him with $131. Jo arrives with her unsigned receipt, and Mara admits Jo’s $30 went toward fixing the room’s lock. The owner says he’ll decide by dawn, leaving Leo with the key and a choice between shelter and fairness.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, warm hallway light. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows, messy dark curls with one white front streak, burnt-orange beanie, nose bandage, worn grey hoodie with star sleeve patch, ripped dark jeans, dirty white sneakers, olive backpack with tan star patch, faces Jo in a boarding-house doorway. A key hangs between them; Jo stands just inside, holding a receipt. Tense expressions, dramatic framing.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Jo's inside, but the *key* is mine.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "TWO CLAIMS",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo stands outside a modest boarding house at dusk, backpack on, one hand checking his worn wallet. Original street clothes and face details consistent. Warm streetlamp, anxious but determined expression, shallow depth of field.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Rewind. I'm Leo, homeless, *$191*; the vote tied, so I chose *CLAIM*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "AUDIENCE SUPPORT",
+          "value": "+$0",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "VOTE",
+          "value": "TIED",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Close detail of a boarding-house ledger beside a brass key and a small handwritten note: ROOM FOUR, OFFER ENDS TONIGHT. Warm light, uneasy shadows, no logos.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "No comment won; Mara's offer expires *tonight*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "ROOM OFFER ENDS",
+        "seconds": 1200
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, closeup hands. A young woman’s fingers hold a small paper receipt marked '$30 counted' and 'signature pending'; the paper is creased from being carried. Warm indoor light, tense stillness.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "Jo's receipt shows *thirty dollars*, still unsigned.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "JO'S RECEIPT",
+          "value": "$30 · PENDING",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Mara, a tired boarding-house manager in her 40s, speaks with Leo at a narrow counter. Leo listens, one hand on his wallet. A key ledger sits between them, warm practical lighting, restrained tension.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Mara offers me *Room Four* for sixty.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "MARA",
+          "text": "Pay the hold, and it's yours tonight.",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "ROOM HOLD",
+          "value": "$60",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, closeup hands. Leo lays three small stacks of bills on the counter while Mara reaches for them; his backpack strap and star-patched sleeve are visible. Warm light, careful realistic cash details.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I pay; my last safe cash *shrinks*.",
+      "money": [
+        {
+          "amount": -60,
+          "label": "ROOM HOLD",
+          "at": 0.7
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH LEFT",
+          "value": "$131",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Mara hands Leo a brass key with blue thread knotted through its ring. Leo studies it, wary; the small star patch on his sleeve is clear. Quiet boarding-house hallway, amber light.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "She knots *blue thread* onto my key.",
+      "money": [],
+      "stats": {
+        "home": "ROOM 4",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "MARA · MANAGER",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo climbs a narrow boarding-house stairwell, key in hand, backpack on his shoulder. The stairs rise into shadow; a single warm bulb glows above. His expression holds cautious hope.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Upstairs, one narrow bed waits *alone*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "",
+        "seconds": 600
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Leo stands inside a small plain room with one narrow bed, a chair, and a single window. His olive backpack rests near the bed; he holds the blue-thread key and scans the empty space. Muted warm lighting.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "I almost believe this room is *mine*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "",
+        "seconds": 540
+      },
+      "overlays": []
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Jo, a young woman with a canvas tote, appears in the open doorway holding a folded receipt. Leo turns from the bed, startled. The narrow room leaves little space between them; warm hallway light frames her.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Jo arrives, holding her *original receipt*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "JO · ROOM CLAIM",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look, closeup detail of Jo’s worn receipt in her hands. The date is yesterday; '$30 received' is visible, while the signature line remains blank. A faint blue thread from the key lies beside it. Low, suspenseful light.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "She paid yesterday; Mara never *signed*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "NO SIGNATURE",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. Mara stands in the room doorway, shoulders lowered, admitting the truth to Leo and Jo. Jo clutches her receipt; Leo grips the blue-thread key. A single bare bulb makes the small room feel tense and exposed.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Mara admits Jo's money fixed the *lock*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "MARA",
+          "text": "I used it for the broken lock.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16 cinematic 3D animated movie look. An older boarding-house owner steps into the hallway carrying a ledger, looking from Leo's key to Jo's receipt. Leo and Jo stand on opposite sides of the small doorway. Dramatic shadows, no threatening gestures.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Then the owner arrives before *midnight*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "ROOM OFFER ENDS",
+        "seconds": 60
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "MR. VALE · OWNER",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "wide",
+      "narration": "He says he'll decide by *dawn*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "MR. VALE",
+          "text": "One room. I decide in the morning.",
+          "at": 0.2
+        },
+        {
+          "type": "card",
+          "label": "TWO RECEIPTS",
+          "value": "ONE BED",
+          "color": "red",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 0,
+      "framing": "medium",
+      "narration": "Send this to the friend who'd keep the *key*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO",
+          "value": "THE FRIEND WHO'D KEEP THE KEY",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 8,
+      "framing": "medium",
+      "narration": "What do I do? Comment A or B. Your *vote* decides Part 14.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "question": "WHAT SHOULD I DO?",
+    "options": [
+      {
+        "label": "KEEP KEY",
+        "sub": "Sleep inside; Jo may lose her claim."
+      },
+      {
+        "label": "RETURN KEY",
+        "sub": "Give up shelter; the hold may not return."
+      }
+    ],
+    "narration": "Comment KEEP KEY or RETURN KEY."
+  },
+  "instagram_caption": "The vote tied; I chose CLAIM.\nOne key could cost someone their only bed.\nCASH: $131. Followers = $10; each like = $1.\nKEEP KEY or RETURN KEY?\nYour vote decides Part 14. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#fromzero #TheLastRoom #ChooseFairly #InteractiveStory"
+}

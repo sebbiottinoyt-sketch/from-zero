@@ -340,7 +340,35 @@
       "published_at": "2026-12-08T12:17:57+00:00",
       "followers_at_publish": 39,
       "auto": true,
-      "story_id": "17920919748471521"
+      "story_id": "17920919748471521",
+      "followers_counted": 39
+    },
+    {
+      "episode": 13,
+      "folder": "ep13",
+      "day_label": "DAY 13",
+      "title": "The Key Has Two Claims",
+      "summary": "The vote tied, so Leo chose CLAIM and paid Mara $60 for Room Four, leaving him with $131. Jo arrives with her unsigned receipt, and Mara admits Jo’s $30 went toward fixing the room’s lock. The owner says he’ll decide by dawn, leaving Leo with the key and a choice between shelter and fairness.",
+      "vote_options": [
+        "KEEP KEY",
+        "RETURN KEY"
+      ],
+      "stats": {
+        "home": "ROOM 4",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "THE LAST ROOM",
+        "part": 3,
+        "season": 3,
+        "finale": false
+      },
+      "final_net_worth": 131,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
