@@ -369,7 +369,35 @@
       "published_at": "2026-12-09T12:18:36+00:00",
       "followers_at_publish": 39,
       "auto": true,
-      "story_id": "18080703752767550"
+      "story_id": "18080703752767550",
+      "followers_counted": 40
+    },
+    {
+      "episode": 14,
+      "folder": "ep14",
+      "day_label": "DAY 14",
+      "title": "The Signature",
+      "summary": "The vote tied, so I kept Room Four’s key, and the audience added $10; my cash is now $141. The owner offers to secure my room only if I sign a form falsely saying Jo gave up her earlier claim. The blue-thread key tag backs up Jo’s claim, and I must decide before the owner seals the room.",
+      "vote_options": [
+        "SIGN",
+        "REFUSE"
+      ],
+      "stats": {
+        "home": "ROOM 4",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "THE LAST ROOM",
+        "part": 4,
+        "season": 3,
+        "finale": false
+      },
+      "final_net_worth": 141,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,

@@ -1,0 +1,26 @@
+{
+  "episode": 14,
+  "followers": 40,
+  "new_followers": 1,
+  "likes_last_episode": 0,
+  "comments_last_episode": 0,
+  "money_from_audience": 10,
+  "net_worth_start": 141,
+  "vote_options": [
+    "KEEP KEY",
+    "RETURN KEY"
+  ],
+  "votes": {
+    "KEEP KEY": 0,
+    "RETURN KEY": 0
+  },
+  "percentages": {
+    "KEEP KEY": 0,
+    "RETURN KEY": 0
+  },
+  "winner": null,
+  "comment_candidates": [],
+  "other_comments": [],
+  "supporters": [],
+  "ranking": []
+}
