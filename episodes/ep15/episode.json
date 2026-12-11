@@ -1,0 +1,1242 @@
+{
+  "episode": 15,
+  "day_label": "DAY 15",
+  "title": "The Last Room: No Signature",
+  "tts": "elevenlabs",
+  "el_voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+  "el_model": "eleven_multilingual_v2",
+  "el_stability": 0.45,
+  "el_similarity": 0.75,
+  "el_style": 0.3,
+  "el_speed": 1.05,
+  "openai_voice": "ash",
+  "openai_tts_model": "gpt-4o-mini-tts",
+  "openai_tts_speed": 1.05,
+  "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
+  "kokoro_voice": "am_fenrir",
+  "kokoro_speed": 1.08,
+  "voice_fx": "",
+  "voice_delay": 0.08,
+  "scene_pad": 0.22,
+  "caption_mode": "words",
+  "net_worth": 141,
+  "stats": {
+    "home": "ROOM 4",
+    "job": "CAR WASH"
+  },
+  "scenes": [
+    {
+      "image": "01.png",
+      "narration": "My refusal gives Jo my bed—and leaves me without a room tonight.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.469,
+          0.619
+        ]
+      },
+      "sfx": "hit",
+      "image_prompt": "Bright, high-contrast cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows, messy curly dark-brown hair with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with a small star patch, ripped dark jeans, dirty white sneakers, olive backpack with a tan star patch, stands frozen as an owner takes a single brass key from his hand; one centered key, tense faces, bright hallway light, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "hook",
+          "text": "MY REFUSAL LEAVES ME WITHOUT A ROOM",
+          "at": 0.0
+        },
+        {
+          "type": "alert",
+          "text": "ROOM FOUR IS GONE",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              350,
+              864
+            ],
+            "r": [
+              323,
+              339
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            549,
+            75,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            565,
+            489,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "02.png",
+      "narration": "Rewind: homeless Leo, *$142*. The vote tied; I choose *REFUSE*, and you decide.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.518,
+          0.384
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo in his original street clothes stands in Room Four beside a scuffed desk, looking toward a paper form; his backpack and the brass key are visible, warm light across his freckled face, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "votes",
+          "title": "THE VOTES ARE IN",
+          "results": [
+            [
+              "SIGN",
+              0
+            ],
+            [
+              "REFUSE",
+              0
+            ]
+          ],
+          "at": 0.0
+        },
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$142",
+          "color": "green",
+          "at": 0.2
+        }
+      ],
+      "money": [
+        {
+          "amount": 1,
+          "label": "FAN SUPPORT",
+          "at": 0.5,
+          "from": [
+            866,
+            916
+          ]
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              422,
+              850
+            ],
+            "r": [
+              371,
+              283
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            988,
+            282,
+            90,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            996,
+            904,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "03.png",
+      "narration": "I leave the *false form* unsigned.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.255,
+          0.78
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Close view of Leo's hands sliding a blank signature form away from a pen on the desk; worn hoodie cuffs and the star patch edge visible, no readable text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              501,
+              983
+            ],
+            "r": [
+              522,
+              270
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            148,
+            324,
+            81,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            35,
+            410,
+            61,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "The owner gives me ten minutes to vacate Room Four.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.586,
+          0.801
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. A large brass room key beside a ticking wall clock and an unsigned form, sharp bright light on the key, quiet boarding-house hallway blurred behind, no text.",
+      "wears_new": false,
+      "character": false,
+      "timer": {
+        "set": 600,
+        "label": "ROOM FOUR CLOSES IN"
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "THE OWNER",
+          "text": "Ten minutes. Then I seal it.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              405,
+              829
+            ],
+            "r": [
+              342,
+              280
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            230,
+            310,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            958,
+            129,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "Jo's blue-thread tag matches the *key ledger*.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.461,
+          0.694
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. A small key tag wrapped in blue thread rests beside an open handwritten key ledger; matching marks are visible but no legible words, crisp close detail, no people.",
+      "wears_new": false,
+      "character": false,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              445,
+              841
+            ],
+            "r": [
+              540,
+              251
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            972,
+            632,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            910,
+            291,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "06.png",
+      "narration": "Her receipt says *pending*—never surrendered.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.412,
+          0.40900000000000003
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo, a young woman in a plain dark jacket, holds up a worn receipt to Leo in the boarding-house hallway; Leo listens, guarded but kind, no readable text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "tag",
+          "text": "JO · ROOM CLAIMANT",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              379,
+              952
+            ],
+            "r": [
+              417,
+              503
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            180,
+            162,
+            69,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            811,
+            322,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "05.png",
+      "narration": "The owner points to one hidden *ledger line*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.699,
+          0.421
+        ]
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              445,
+              841
+            ],
+            "r": [
+              540,
+              251
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            972,
+            632,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            910,
+            291,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "07.png",
+      "narration": "Jo's $30 paid for the lock, without her consent.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.5,
+          0.41600000000000004
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. The boarding-house owner points at an open ledger while Jo watches, her hands clenched around the old receipt; Leo stands between them, listening, no readable text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "THE OWNER",
+          "text": "Her payment went to the lock.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              443,
+              844
+            ],
+            "r": [
+              334,
+              282
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            219,
+            540,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            59,
+            1098,
+            81,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "08.png",
+      "narration": "He wants my signature to erase her claim—and his fault.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.469,
+          0.306
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Tight portrait of Leo, freckles and nose bandage visible, staring at the form as the owner’s hand points toward the signature line; tense, bright hallway, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              460,
+              958
+            ],
+            "r": [
+              540,
+              251
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            104,
+            408,
+            126,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            890,
+            324,
+            90,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "04.png",
+      "narration": "I refuse; *two minutes* remain.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          2.0,
+          1.9
+        ],
+        "focus": [
+          0.586,
+          0.801
+        ]
+      },
+      "timer": {
+        "jump": 120
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              405,
+              829
+            ],
+            "r": [
+              342,
+              280
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            230,
+            310,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            958,
+            129,
+            65,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "09.png",
+      "narration": "Jo admits she delayed claiming it so I could sleep indoors.",
+      "framing": "closeup_face",
+      "camera": {
+        "zoom": [
+          1.75,
+          1.85
+        ],
+        "focus": [
+          0.35,
+          0.25
+        ]
+      },
+      "sfx": "hit",
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo looks directly at Leo, receipt in one hand and blue-thread key tag in the other; her expression is tired but gentle, Leo absorbs the revelation, bright hallway, no text.",
+      "wears_new": false,
+      "character": true,
+      "timer": {
+        "red": true
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "from": "JO",
+          "text": "I didn't want you outside.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              394,
+              1075
+            ],
+            "r": [
+              380,
+              430
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "dust"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            44,
+            370,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            680,
+            192,
+            81,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "10.png",
+      "narration": "He records her claim, then returns my *$60 hold*.",
+      "framing": "closeup_hands",
+      "camera": {
+        "zoom": [
+          1.85,
+          1.75
+        ],
+        "focus": [
+          0.489,
+          0.972
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo receives a small envelope from the owner beside the ledger; Jo stands near the open doorway with the blue-thread tag, relief and uncertainty mixed, no text.",
+      "wears_new": false,
+      "character": true,
+      "money": [
+        {
+          "amount": 60,
+          "label": "HOLD REFUND",
+          "at": 0.6,
+          "from": [
+            592,
+            1477
+          ]
+        }
+      ],
+      "timer": "hide",
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$202",
+          "color": "green",
+          "at": 0.3
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              468,
+              1462
+            ],
+            "r": [
+              328,
+              436
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            940,
+            161,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            173,
+            281,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "11.png",
+      "narration": "Jo gets Room Four; I leave with *$202*.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.04,
+          1.11
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "sfx": "hit",
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo steps out of Room Four with his olive backpack as Jo holds the brass key inside the doorway; the room glows behind her, Leo’s face caught between relief and worry, no text.",
+      "wears_new": false,
+      "character": true,
+      "stats": {
+        "home": "NO"
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "HOME",
+          "value": "NO ROOM",
+          "color": "yellow",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              575,
+              829
+            ],
+            "r": [
+              426,
+              312
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "fx": [
+          "rain"
+        ],
+        "fx_point": [
+          512,
+          768
+        ],
+        "glow": [
+          [
+            190,
+            327,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            1004,
+            248,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "12.png",
+      "narration": "She offers me her floor mat for tonight.",
+      "framing": "medium",
+      "camera": {
+        "zoom": [
+          1.33,
+          1.25
+        ],
+        "focus": [
+          0.343,
+          0.354
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo gestures toward a folded floor mat inside her modest room while Leo pauses at the threshold with his backpack; a single narrow bed and key visible, no text.",
+      "wears_new": false,
+      "character": true,
+      "overlays": [
+        {
+          "type": "say",
+          "from": "JO",
+          "text": "Just tonight, if you want.",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              300,
+              649
+            ],
+            "r": [
+              232,
+              189
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            600,
+            681,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            348,
+            276,
+            65,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "13.png",
+      "narration": "Her lease warns: one guest could cost her room.",
+      "framing": "detail",
+      "camera": {
+        "zoom": [
+          1.9,
+          2.0
+        ],
+        "focus": [
+          0.847,
+          0.781
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Close-up of an open lease page beside the blue-thread key tag; one small rule is underlined, Jo’s hand holds the page steady, no legible text, no people visible.",
+      "wears_new": false,
+      "character": false,
+      "overlays": [
+        {
+          "type": "alert",
+          "text": "GUESTS NOT ALLOWED",
+          "at": 0.2
+        }
+      ],
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              512,
+              960
+            ],
+            "r": [
+              430,
+              245
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            984,
+            757,
+            61,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            955,
+            219,
+            81,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "14.png",
+      "narration": "Would you have shared or left? Comment *SHARE* or *LEAVE*. Your vote decides Part 16; Season Four starts tomorrow.",
+      "framing": "wide",
+      "camera": {
+        "zoom": [
+          1.11,
+          1.04
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ]
+      },
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo seen from behind at Room Four's threshold, a folded floor mat glowing warmly inside on the left and a cold blue hallway outside on the right; the brass key between both paths, clear visual dilemma, no text.",
+      "wears_new": false,
+      "character": true,
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              389,
+              783
+            ],
+            "r": [
+              264,
+              276
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            84,
+            789,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            950,
+            262,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    },
+    {
+      "image": "vote.png",
+      "image_prompt": "Split vertical 9:16 cinematic 3D animated movie look, dominant blue season tint. Echo the Room Four doorway and brass key: left half warm amber shows a cramped room and folded floor mat beside Jo, right half cold blue shows the empty hallway outside; Leo stands centered from behind deciding, strong clear contrast, no text.",
+      "character": true,
+      "wears_new": false,
+      "darken": 0.3,
+      "blur": 1,
+      "duration": 5.0,
+      "timer": "hide",
+      "narration": "SHARE, risk Jo's room? Or LEAVE, face the night?. Comment *Share*... or *Leave*. Your vote decides the next season.",
+      "camera": {
+        "zoom": [
+          1.05,
+          1.1
+        ]
+      },
+      "cta": {
+        "title": "WHAT WOULD YOU HAVE DONE?",
+        "options": [
+          {
+            "label": "SHARE",
+            "sub": "A dry floor tonight, but Jo could lose her room."
+          },
+          {
+            "label": "LEAVE",
+            "sub": "Keep her lease safe, but sleep outside."
+          }
+        ],
+        "fans": [],
+        "footer": "A NEW SEASON STARTS TOMORROW",
+        "finale": true,
+        "fans_note": ""
+      },
+      "anim": {
+        "movers": [
+          {
+            "c": [
+              507,
+              556
+            ],
+            "r": [
+              184,
+              187
+            ],
+            "dy": -2.7,
+            "period": 3.6
+          }
+        ],
+        "glow": [
+          [
+            118,
+            371,
+            60,
+            [
+              255,
+              170,
+              60
+            ],
+            0.45,
+            2.0
+          ],
+          [
+            913,
+            176,
+            60,
+            [
+              170,
+              220,
+              255
+            ],
+            0.45,
+            2.6
+          ]
+        ]
+      }
+    }
+  ],
+  "instagram_caption": "The vote tied, so I chose REFUSE.\nOne room is settled; my night still isn't.\nCASH: $202. Would you SHARE the floor mat and risk Jo's room, or LEAVE and sleep outside? Your vote decides what happens next. Follow so you don't miss it.\n#fromzero #interactiveStory #seasonFinale",
+  "new_look": "",
+  "arc": {
+    "title": "THE LAST ROOM",
+    "part": 5,
+    "season": 3,
+    "finale": true
+  },
+  "ad_safe": true
+}

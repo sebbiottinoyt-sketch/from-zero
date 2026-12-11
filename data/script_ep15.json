@@ -1,0 +1,455 @@
+{
+  "hook_text": "MY REFUSAL LEAVES ME WITHOUT A ROOM",
+  "title": "The Last Room: No Signature",
+  "new_look": "",
+  "arc_title": "The Last Room",
+  "arc_part": 5,
+  "is_arc_finale": true,
+  "day_label": "DAY 15",
+  "summary": "The vote tied, so I chose REFUSE and left the owner’s false form unsigned. Jo’s blue-thread key tag and receipt support her claim, while a hidden ledger detail reveals her $30 paid for the lock without her consent—and that she delayed claiming the room so I could sleep indoors. The owner records Jo’s claim and returns my $60 hold; my cash is $202, but I have no room tonight. Jo offers her floor mat, but her lease warns that a guest could cost her the room; Season Four starts tomorrow.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Bright, high-contrast cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo, a slim 19-year-old with warm brown freckled skin, big brown eyes, thick eyebrows, messy curly dark-brown hair with one white streak, burnt-orange beanie, nose bandage, worn grey hoodie with a small star patch, ripped dark jeans, dirty white sneakers, olive backpack with a tan star patch, stands frozen as an owner takes a single brass key from his hand; one centered key, tense faces, bright hallway light, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "My refusal gives Jo my bed—and leaves me without a room tonight.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "ROOM FOUR IS GONE",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo in his original street clothes stands in Room Four beside a scuffed desk, looking toward a paper form; his backpack and the brass key are visible, warm light across his freckled face, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Rewind: homeless Leo, *$142*. The vote tied; I choose *REFUSE*, and you decide.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$142",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Close view of Leo's hands sliding a blank signature form away from a pen on the desk; worn hoodie cuffs and the star patch edge visible, no readable text.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "I leave the *false form* unsigned.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. A large brass room key beside a ticking wall clock and an unsigned form, sharp bright light on the key, quiet boarding-house hallway blurred behind, no text.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "The owner gives me ten minutes to vacate Room Four.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "ROOM FOUR CLOSES IN",
+        "seconds": 600
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "THE OWNER",
+          "text": "Ten minutes. Then I seal it.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. A small key tag wrapped in blue thread rests beside an open handwritten key ledger; matching marks are visible but no legible words, crisp close detail, no people.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Jo's blue-thread tag matches the *key ledger*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo, a young woman in a plain dark jacket, holds up a worn receipt to Leo in the boarding-house hallway; Leo listens, guarded but kind, no readable text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Her receipt says *pending*—never surrendered.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "",
+          "text": "JO · ROOM CLAIMANT",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 4,
+      "framing": "closeup_hands",
+      "narration": "The owner points to one hidden *ledger line*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. The boarding-house owner points at an open ledger while Jo watches, her hands clenched around the old receipt; Leo stands between them, listening, no readable text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Jo's $30 paid for the lock, without her consent.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "THE OWNER",
+          "text": "Her payment went to the lock.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Tight portrait of Leo, freckles and nose bandage visible, staring at the form as the owner’s hand points toward the signature line; tense, bright hallway, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "He wants my signature to erase her claim—and his fault.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "",
+      "reuse_shot": 3,
+      "framing": "detail",
+      "narration": "I refuse; *two minutes* remain.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "ROOM FOUR CLOSES IN",
+        "seconds": 120
+      },
+      "overlays": []
+    },
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo looks directly at Leo, receipt in one hand and blue-thread key tag in the other; her expression is tired but gentle, Leo absorbs the revelation, bright hallway, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "Jo admits she delayed claiming it so I could sleep indoors.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "DEADLINE NOW",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "JO",
+          "text": "I didn't want you outside.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo receives a small envelope from the owner beside the ledger; Jo stands near the open doorway with the blue-thread tag, relief and uncertainty mixed, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "He records her claim, then returns my *$60 hold*.",
+      "money": [
+        {
+          "amount": 60,
+          "label": "HOLD REFUND",
+          "at": 0.6
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$202",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo steps out of Room Four with his olive backpack as Jo holds the brass key inside the doorway; the room glows behind her, Leo’s face caught between relief and worry, no text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Jo gets Room Four; I leave with *$202*.",
+      "money": [],
+      "stats": {
+        "home": "NO",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "HOME",
+          "value": "NO ROOM",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Jo gestures toward a folded floor mat inside her modest room while Leo pauses at the threshold with his backpack; a single narrow bed and key visible, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "She offers me her floor mat for tonight.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "",
+          "value": "",
+          "color": "white",
+          "sender": "JO",
+          "text": "Just tonight, if you want.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": false,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Close-up of an open lease page beside the blue-thread key tag; one small rule is underlined, Jo’s hand holds the page steady, no legible text, no people visible.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "Her lease warns: one guest could cost her room.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "GUESTS NOT ALLOWED",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Cinematic 3D animated movie look, vertical 9:16, dominant blue season tint. Leo seen from behind at Room Four's threshold, a folded floor mat glowing warmly inside on the left and a cold blue hallway outside on the right; the brass key between both paths, clear visual dilemma, no text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Would you have shared or left? Comment *SHARE* or *LEAVE*. Your vote decides Part 16; Season Four starts tomorrow.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "image_prompt": "Split vertical 9:16 cinematic 3D animated movie look, dominant blue season tint. Echo the Room Four doorway and brass key: left half warm amber shows a cramped room and folded floor mat beside Jo, right half cold blue shows the empty hallway outside; Leo stands centered from behind deciding, strong clear contrast, no text.",
+    "question": "WHAT WOULD YOU HAVE DONE?",
+    "options": [
+      {
+        "label": "SHARE",
+        "sub": "A dry floor tonight, but Jo could lose her room."
+      },
+      {
+        "label": "LEAVE",
+        "sub": "Keep her lease safe, but sleep outside."
+      }
+    ],
+    "narration": "SHARE, risk Jo's room? Or LEAVE, face the night? Comment one word."
+  },
+  "instagram_caption": "The vote tied, so I chose REFUSE.\nOne room is settled; my night still isn't.\nCASH: $202. Would you SHARE the floor mat and risk Jo's room, or LEAVE and sleep outside? Your vote decides what happens next. Follow so you don't miss it.\n#fromzero #interactiveStory #seasonFinale"
+}

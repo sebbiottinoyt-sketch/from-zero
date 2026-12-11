@@ -398,7 +398,35 @@
       "published_at": "2026-12-10T12:16:57+00:00",
       "followers_at_publish": 40,
       "auto": true,
-      "story_id": "18075869741780377"
+      "story_id": "18075869741780377",
+      "followers_counted": 40
+    },
+    {
+      "episode": 15,
+      "folder": "ep15",
+      "day_label": "DAY 15",
+      "title": "The Last Room: No Signature",
+      "summary": "The vote tied, so I chose REFUSE and left the owner’s false form unsigned. Jo’s blue-thread key tag and receipt support her claim, while a hidden ledger detail reveals her $30 paid for the lock without her consent—and that she delayed claiming the room so I could sleep indoors. The owner records Jo’s claim and returns my $60 hold; my cash is $202, but I have no room tonight. Jo offers her floor mat, but her lease warns that a guest could cost her the room; Season Four starts tomorrow.",
+      "vote_options": [
+        "SHARE",
+        "LEAVE"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "THE LAST ROOM",
+        "part": 5,
+        "season": 3,
+        "finale": true
+      },
+      "final_net_worth": 202,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -432,5 +460,21 @@
     "description": "",
     "since_episode": 1,
     "refs": []
-  }
+  },
+  "hooks_used": [
+    "EP2:  | Last night, a black car offered $500.",
+    "EP3:  | I'm Leo, homeless, with $85—and twenty phones nobody can prove are theirs.",
+    "EP4: HOMELESS. $300 FOR ONE PHONE? | She blocks my exit; the black car waits.",
+    "EP5: ONE REPORT COULD COST HER JOB | This report could cost her everything.",
+    "EP6: TELL THE TRUTH. CLOSE THE PANTRY? | One signature could close this pantry.",
+    "EP7: TRUTH COULD FREEZE $900 | My truth could freeze the next $900.",
+    "EP8: ONE FRIDGE. $900 AT RISK. | By midnight, forty families may lose dinner.",
+    "EP9: SAVE THE FRIDGE. EXPOSE 40 FAMILIES? | One signature could expose forty families.",
+    "EP10: FORTY FAMILIES. $900 AT RISK. | My pen stops above forty families’ names.",
+    "EP11: ONE ROOM. TWO CLAIMS. MY CHANCE? | This key could leave someone outside tonight.",
+    "EP12: ONE ROOM. TWO CLAIMS. $60 TO HOLD. | At closing, Mara puts Jo’s key in my hand.",
+    "EP13: ONE KEY. TWO CLAIMS. $60. | Jo's inside, but the key is mine.",
+    "EP14: ONE SIGNATURE. ONE BED. WHO LOSES? | One signature could cost me Room Four.",
+    "EP15: MY REFUSAL LEAVES ME WITHOUT A ROOM | My refusal gives Jo my bed—and leaves me without a room tonight."
+  ]
 }
