@@ -59,7 +59,7 @@ def make_images(n):
             continue
         done.add(s["image"])
         wears_new = bool(new_look and s.get("wears_new"))
-        if wears_new and s.get("character", True):
+        if wears_new and s.get("character", True) and s["image"] != "vote.png":
             new_look_imgs.append(os.path.relpath(out, ROOT))
         if os.path.exists(out):
             continue

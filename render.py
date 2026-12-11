@@ -280,6 +280,36 @@ def sfx_riser(dur=1.4):
     return ((out * 0.8 + tone) * env * 0.12).astype(np.float32)
 
 
+def sfx_tick():
+    """Tic secco: il timer che salta in avanti."""
+    n = int(SR * 0.09)
+    t = np.arange(n) / SR
+    a = np.sin(2 * np.pi * 2300 * t) * np.exp(-t * 90) + 0.5 * np.sin(2 * np.pi * 1150 * t) * np.exp(-t * 60)
+    return (a * 0.22).astype(np.float32)
+
+
+def sfx_heartbeat(total):
+    """Battito cardiaco basso (lub-dub ~72 bpm) lungo `total` secondi, con entrata morbida."""
+    n = int(SR * total)
+    out = np.zeros(n, np.float32)
+    tt = np.arange(int(SR * 0.22)) / SR
+
+    def thump(f, g):
+        return (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 22) * g).astype(np.float32)
+    lub, dub = thump(55, 1.0), thump(48, 0.7)
+    beat = 60 / 72
+    k = 0.0
+    while k < total:
+        for off, c in ((0.0, lub), (0.28, dub)):
+            s0 = int((k + off) * SR)
+            e = min(n, s0 + len(c))
+            if s0 < n:
+                out[s0:e] += c[:e - s0]
+        k += beat
+    fade = np.clip(np.arange(n) / (SR * 1.5), 0, 1)
+    return out * fade * 0.5
+
+
 def synth_music(total, voice_env=None, seed=1):
     """Base musicale di tensione generata al volo (nessun copyright): bordone, battito e arpeggio minore."""
     n = int(total * SR)
@@ -1443,6 +1473,9 @@ def scene_job(job):
             frame = cv2.GaussianBlur(frame, (0, 0), blur)
         if darken:
             frame = (frame * (1 - darken)).astype(np.uint8)
+        if scene.get("sfx") == "hit" and t < 0.35:  # flash bianco sul colpo di scena (insieme al boom)
+            fl = 0.85 * (1 - t / 0.35)
+            frame = (frame * (1 - fl) + 255 * fl).astype(np.uint8)
 
         def to_out(x, y):
             return (x - cx) * scale + W / 2, (y - cy) * scale + H / 2
@@ -1707,6 +1740,18 @@ def render_episode(ep_dir, preview=None):
         audio = np.zeros(int(total * SR) + SR, np.float32)
         coin, cash, whoosh, pop, ding = sfx_coin(), sfx_cash(), sfx_whoosh(), sfx_pop(), sfx_ding()
         hit, riser = sfx_hit(), sfx_riser()
+        tick = sfx_tick()
+        # battito: da quando il tempo diventa il problema (timer rosso) o dall'ultimo colpo di scena, fino alla fine
+        hb_from = None
+        _o = 0.0
+        for i, d in enumerate(durs):
+            sc = ep["scenes"][i]
+            tm = sc.get("timer")
+            if hb_from is None and isinstance(tm, dict) and tm.get("red"):
+                hb_from = _o
+            if sc.get("sfx") == "hit" and i >= len(durs) * 0.5:
+                hb_from = _o if hb_from is None else hb_from
+            _o += d
 
         def add(clip, at, gain=1.0):
             s0 = int(at * SR)
@@ -1721,6 +1766,10 @@ def render_episode(ep_dir, preview=None):
             if sc.get("sfx") == "hit":
                 add(riser, max(off - 1.4, 0))
                 add(hit, off)
+            tm = sc.get("timer")
+            if isinstance(tm, dict) and "jump" in tm:
+                add(tick, off + 0.05)
+                add(tick, off + 0.17, 0.7)
             for o in sc.get("overlays") or []:
                 at = o.get("at", 0.0)
                 at = at * d if at <= 1 else at
@@ -1732,6 +1781,8 @@ def render_episode(ep_dir, preview=None):
                 if e["amount"] > 0:
                     add(cash if e["amount"] >= 10 else coin, off + e["t"] + e["fly"])
             off += d
+        if hb_from is not None and ep.get("heartbeat", True) and total - hb_from > 1:
+            add(sfx_heartbeat(total - hb_from), hb_from, ep.get("heartbeat_level", 1.0))
         audio = audio[:int(total * SR)]
         if not os.path.exists(MUSIC) and ep.get("music", "synth") == "synth":
             env = np.abs(audio)

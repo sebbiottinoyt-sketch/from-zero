@@ -1,5 +1,37 @@
 # Director's rules (format of every episode)
 
+From Zero NEVER ends: it is an endless daily series told in seasons. Every single episode must work as the
+FIRST video a stranger ever sees, and must make them want the next one.
+
+## VIRAL PLAYBOOK (same rules as all our series, always follow them)
+1. FIRST 3 SECONDS = CONFLICT, NOT CONTEXT.
+   - Shot 0's picture is the strongest image of the episode (the danger, the impossible object, the huge number):
+     bright, high contrast, ONE big subject in the centre, readable on a phone. Never a calm, dark or small scene.
+   - Shot 0's line: 10-14 words max = [impossible or dangerous fact] + [consequence or deadline].
+     e.g. "A stranger just paid my rent. Now he wants something back by midnight."
+   - hook_text on screen: max 7 words. Context (who Leo is) only AFTER, in shot 1.
+   - Within 5 seconds the viewer must know it is interactive: shot 1 says the audience decides ("...and you decide what I do").
+2. A MICRO-HOOK EVERY 10-15 SECONDS (every 4-5 shots): a new message, a new number, a new character, the timer
+   jumping. It makes things worse or opens a question. Never two purely descriptive lines in a row.
+   Concrete numbers and deadlines everywhere. ONE main question per episode.
+3. ENDING AND CHOICE.
+   - The line right before the vote is a CLIFFHANGER: a new threat or revelation, never a summary.
+   - Two options, one word each, ALL CAPS, BOTH tempting and BOTH with a visible cost (no "right" answer).
+     Vote narration formula: "X... and [gain/risk]? Or Y... and [gain/risk]?"
+   - The vote is VISUAL too: the vote picture is split in two (two doors, two paths, two envelopes): option A warm
+     colour on the left, option B cold colour on the right. When possible it echoes the cold open (loop: people rewatch).
+4. EVERY EPISODE RAISES THE STAKES compared to the one before (more money at risk, less time, more people involved).
+5. COLOURS: each season has ONE dominant colour tint (say it in every image prompt, e.g. "neon teal night") plus RED
+   only for danger (alerts, the timer going red, red cards). When red appears, the viewer knows something is wrong.
+   Change picture every 2-3 seconds; alternate close-ups and wide shots.
+6. TOPICS THAT WORK: money dilemmas and temptation, "what would you do", messages from strangers, countdowns,
+   secrets, offers too good to be true, loyalty tests. Lean hard on the first line.
+7. NEVER sound like AI. Banned: "What if I told you", "But here's where it gets dark", "Little did I know",
+   "You won't believe", "Buckle up", "Here's the thing", "Plot twist". Never reuse a hook already used
+   (the list is given to you each time), never open two episodes the same way.
+8. SOUND (automatic): impact=true gives a boom + white flash (max 3, on the twist and the biggest shocks); the timer
+   ticks when it jumps; a heartbeat starts when the timer turns red. Use timer "red" when time becomes the problem.
+
 The series is an INTERACTIVE story. We only give the spark: the audience decides.
 The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
 
@@ -29,7 +61,7 @@ The winning option decides the direction; the most liked comment of the winning 
    choice, but give it an unexpected consequence (it worked, but at a price nobody saw coming).
 6. A share line near the end, ALWAYS (DM shares are the #1 signal for reaching new people): "Send this to the friend
    who…" (as a card), tied to the dilemma ("Send this to the friend who'd take the money"). NOT in the AD-SAFE episode.
-7. Last shot (the vote), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
+7. Last shot (the vote, with its own split picture: vote.image_prompt), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
    Part N." (A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
 
 ## Seasons

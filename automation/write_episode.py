@@ -3,7 +3,7 @@ import os
 import re
 import sys
 
-from common import DATA, MOCK, ROOT, ask_json, config, ep_folder, load_json, log, save_json, state
+from common import DATA, MOCK, ROOT, ask_json, config, ep_folder, load_json, log, save_json, save_state, state
 
 AUDIENCE_WORDS = ("FOLLOWER", "LIKES", "AUDIENCE", "FAN SUPPORT")
 
@@ -33,7 +33,7 @@ SCHEMA = {
     "required": ["hook_text", "title", "day_label", "summary", "chosen_comment_index", "arc_title", "arc_part", "is_arc_finale",
                  "new_look", "shots", "vote", "instagram_caption"],
     "properties": {
-        "hook_text": {"type": "string", "description": "big text on the FIRST frame (the cold open), max 8 words, ALL CAPS: the "
+        "hook_text": {"type": "string", "description": "big text on the FIRST frame (the cold open), max 7 words, ALL CAPS: the "
                       "stakes of THIS episode for a stranger, readable without sound (e.g. 'HOMELESS. $500 FOR STOLEN PHONES?')"},
         "title": STR,
         "new_look": {"type": "string",
@@ -48,8 +48,10 @@ SCHEMA = {
         "shots": {"type": "array", "items": {
             "type": "object", "additionalProperties": False,
             "required": ["image_prompt", "reuse_shot", "framing", "narration", "money", "stats", "timer",
-                         "overlays", "wears_new", "character"],
+                         "overlays", "wears_new", "character", "impact"],
             "properties": {
+                "impact": {"type": "boolean", "description": "true only on the 1-3 biggest turns (the twist, the "
+                           "shock): boom + white flash on screen. Never on two shots in a row."},
                 "wears_new": {"type": "boolean", "description": "true if Leo already wears the new_look in this shot"},
                 "character": {"type": "boolean", "description": "true if Leo is visible in the picture"},
                 "image_prompt": {"type": "string", "description": "new picture description, or empty if reusing"},
@@ -81,8 +83,13 @@ SCHEMA = {
                                    "at": {"type": "number"}}}},
             }}},
         "vote": {"type": "object", "additionalProperties": False,
-                 "required": ["question", "options", "narration"],
+                 "required": ["question", "options", "narration", "image_prompt"],
                  "properties": {
+                     "image_prompt": {"type": "string", "description": "the VOTE picture: the choice made visual, split "
+                                      "in two halves (two doors, two paths, two hands, two envelopes...): left half for "
+                                      "option A in a WARM colour, right half for option B in a COLD colour, Leo in the "
+                                      "middle seen from behind or deciding. When possible it echoes the place or object "
+                                      "of the cold open (shot 0), so the end loops to the start. No text in the picture."},
                      "question": {"type": "string", "description": "e.g. WHAT WOULD YOU DO?"},
                      "options": {"type": "array", "items": {
                          "type": "object", "additionalProperties": False, "required": ["label", "sub"],
@@ -94,6 +101,19 @@ SCHEMA = {
 
 ZOOM = {"wide": (1.04, 1.11), "medium": (1.25, 1.33), "closeup_face": (1.75, 1.85),
         "closeup_hands": (1.75, 1.85), "detail": (1.9, 2.0)}
+
+
+def past_hooks():
+    """Ganci delle puntate gia' scritte (dai copioni in data/), se lo stato non li ha ancora."""
+    out = []
+    for f in sorted(os.listdir(DATA)):
+        m = re.match(r"script_ep(\d+)\.json$", f)
+        if not m:
+            continue
+        sc = load_json(os.path.join(DATA, f)) or {}
+        first = ((sc.get("shots") or [{}])[0].get("narration") or "").replace("*", "").strip()
+        out.append(f"EP{int(m.group(1))}: {(sc.get('hook_text') or '').strip().upper()} | {first}")
+    return out
 
 
 def build_prompt(n, cfg, st, col):
@@ -133,6 +153,8 @@ def build_prompt(n, cfg, st, col):
     look = (st.get("look") or {}).get("description") or "the original street look (beanie, worn grey hoodie, ripped jeans, backpack)"
     note = cfg.get("next_episode_note", "").strip()
     note = f"- NOTE FROM THE PRODUCER (follow it): {note}" if note else ""
+    used = st.get("hooks_used") or past_hooks()
+    used_txt = "\n".join(f"  - {h}" for h in used[-40:]) or "  (none yet)"
     return f"""Write EPISODE {n} (PART {n}).
 
 STORY SO FAR:
@@ -160,7 +182,14 @@ FORMAT: {e['shots']} shots (min {e['shots'] - 4}, max {e['shots'] + 3}), about {
 at most {e['max_new_images']} new pictures (reuse_shot for the others). Shot 0 must be a new picture.
 Shot 0 is the COLD OPEN: a flash-forward to the most tense moment of THIS episode (one punchy line, no "I'm Leo"),
 with its most dramatic new picture (the later shot of that moment can reuse_shot 0). Shot 1 rewinds: who Leo is
-in a few words + the vote result.
+in a few words + the vote result + that the viewers control his life ("...and you decide what I do").
+HOOK CHECK (see the VIRAL PLAYBOOK): shot 0 narration = [impossible/dangerous fact] + [consequence or deadline],
+10-14 words max; its picture is bright, high-contrast, one big centered subject. A micro-hook every 4-5 shots
+(a new message, number, character or deadline that makes things worse); never two descriptive shots in a row.
+The shot right before the vote is a CLIFFHANGER (a new threat or revelation, not a summary). Mark the twist
+(and at most 2 other shocks) with impact=true. Both vote options must be tempting AND have a visible cost.
+HOOKS ALREADY USED (never repeat them or their idea, never start the same way):
+{used_txt}
 Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
 {"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
 instagram_caption, in this order: 1) the vote result in one line (e.g. "67% chose WAIT."), 2) a tension line
@@ -250,6 +279,9 @@ def build_episode(n, cfg, st, col, script):
               "camera": {"zoom": list(ZOOM.get(s["framing"], (1.05, 1.12)))}}
         if i % 2:
             sc["camera"]["zoom"] = sc["camera"]["zoom"][::-1]
+        if s.get("impact") and sum(1 for x in scenes if x.get("sfx") == "hit") < 3 \
+                and not (scenes and scenes[-1].get("sfx") == "hit"):
+            sc["sfx"] = "hit"
         if prompt:
             sc["image_prompt"] = prompt
             sc["wears_new"] = bool(s.get("wears_new"))
@@ -337,8 +369,12 @@ def build_episode(n, cfg, st, col, script):
         tgt.setdefault("money", []).insert(0, {"amount": aud, "label": "FAN SUPPORT" if is_ad else "FOLLOWERS + LIKES",
                                                    "at": 0.5})
         start_cash -= aud
+    vote_img = (script["vote"].get("image_prompt") or "").strip()
+    cta_scene_img = {"image": "vote.png", "image_prompt": vote_img, "character": True, "wears_new": bool(
+        script.get("new_look")), "darken": 0.3, "blur": 1} if vote_img else {"image": scenes[-1]["image"],
+                                                                              "darken": 0.45, "blur": 3}
     scenes.append({
-        "image": scenes[-1]["image"], "darken": 0.45, "blur": 3, "duration": 5.0, "timer": "hide",
+        **cta_scene_img, "duration": 5.0, "timer": "hide",
         "narration": closing_line(script["vote"]["narration"].strip(), opts, n, finale),
         "camera": {"zoom": [1.05, 1.1]},
         "cta": {"title": script["vote"]["question"].upper()[:26], "options": opts, "fans": fans,
@@ -380,6 +416,13 @@ def write(n):
     else:
         script = ask_json(cfg["openai"]["text_model"], system, build_prompt(n, cfg, st, col), SCHEMA, "episode")
     save_json(os.path.join(DATA, f"script_ep{n:02d}.json"), script)
+    # ganci gia' usati: la prossima puntata non deve ripeterli
+    first = (script.get("shots") or [{}])[0].get("narration", "").replace("*", "").strip()
+    hook = f"EP{n}: {(script.get('hook_text') or '').strip().upper()} | {first}"
+    st2 = state()
+    hu = [h for h in (st2.get("hooks_used") or past_hooks()) if not h.startswith(f"EP{n}:")]
+    st2["hooks_used"] = (hu + [hook])[-60:]
+    save_state(st2)
     ep, chosen = build_episode(n, cfg, st, col, script)
     folder = ep_folder(n)
     os.makedirs(folder, exist_ok=True)
