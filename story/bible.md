@@ -1,19 +1,20 @@
 # From Zero — story bible
 
 ## Premise
-A young homeless guy (about 19) promises himself he will become the richest man in the world, starting from zero.
+A young homeless guy (21, an adult) promises himself he will become the richest man in the world, starting from zero.
 The audience decides how fast: every follower of the page = $10, every like on the latest episode = $1
 (never said or shown in the AD-SAFE episode, part 5 of each season: see director.md).
 At the end of every episode the audience votes in the comments between two choices, and the next episode follows the winning choice.
 
 ## The main character (always the same person)
-- Late teens / about 19, slim, warm brown skin with freckles, big brown eyes, thick dark eyebrows.
+- 21 years old (an adult; he looks young), slim, warm brown skin with freckles, big brown eyes, thick dark eyebrows.
 - Messy curly dark-brown hair with ONE white streak at the front.
 - Burnt-orange knitted beanie, small beige bandage across the nose.
 - Worn grey hoodie with a small star patch on the left sleeve, ripped dark jeans, dirty white sneakers.
 - Olive-green canvas backpack with a big tan star patch.
 - He has no name yet. He narrates in first person ("I").
-- Personality: stubborn, optimistic, funny, street-smart, kind. Never cruel, never a criminal.
+- Personality: stubborn, hungry, funny, street-smart, a risk-taker. Morally GREY: he gets tempted, gambles, bends
+  rules and sometimes makes the wrong call, and pays for it. Never cruel to innocent people.
 - He keeps an old photo of himself with a smiling girl (his sister). Her story is a slow mystery: reveal tiny hints only, very rarely.
 
 ## Style

@@ -42,7 +42,7 @@
     ]
   },
   "episode": {
-    "shots": 16,
+    "shots": 20,
     "words": 120,
     "max_new_images": 14,
     "footer": "TOMORROW · PART {next}",
@@ -64,11 +64,11 @@
     "el_stability": 0.45,
     "el_similarity": 0.75,
     "el_style": 0.3,
-    "el_speed": 1.05,
+    "el_speed": 1.1,
     "openai_voice": "ash",
     "openai_tts_model": "gpt-4o-mini-tts",
     "openai_tts_speed": 1.05,
-    "openai_tts_instructions": "You are a teenage boy narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
+    "openai_tts_instructions": "You are a 21-year-old young man narrating his own high-stakes, fast-moving story as it happens. Speak with real urgency and emotion: lean in and quicken slightly before a twist, pause briefly before revealing a choice or its result, let relief, worry or excitement color your voice when the outcome lands. Keep it natural and conversational, never flat, never robotic, never overly theatrical.",
     "kokoro_voice": "am_fenrir",
     "kokoro_speed": 1.08,
     "voice_fx": "",
@@ -78,5 +78,9 @@
   "next_episode_note": "",
   "min_hours_between_episodes": 16,
   "publish_time_utc": "12:00",
-  "require_review": false
+  "require_review": false,
+  "money_goal": {
+    "target": 10000,
+    "by_episode": 25
+  }
 }

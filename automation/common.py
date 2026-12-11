@@ -131,6 +131,10 @@ def make_image(model, prompt, refs, out_path, size="1024x1536", quality="medium"
 EL_API = "https://api.elevenlabs.io"
 
 
+class ImageRefused(Exception):
+    """Immagine rifiutata dal filtro (contenuto) o parametri non validi: non si riprova uguale."""
+
+
 def el_key():
     k = os.environ.get("ELEVENLABS_API_KEY")
     if not k:
@@ -197,7 +201,7 @@ def el_make_image(model, prompt, refs, out_path, aspect_ratio="2:3", resolution=
             if d.get("status") == "failed":
                 last = f"{d.get('failure_reason')}: {d.get('error_message')}"
                 if d.get("failure_reason") in ("moderated", "invalid_parameters"):
-                    raise SystemExit(f"ElevenLabs ha rifiutato l'immagine ({last})")
+                    raise ImageRefused(f"ElevenLabs ha rifiutato l'immagine ({last})")
                 break
         else:
             last = f"tempo scaduto per la generazione {gen_id}"

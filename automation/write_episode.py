@@ -154,6 +154,19 @@ def build_prompt(n, cfg, st, col):
     note = cfg.get("next_episode_note", "").strip()
     note = f"- NOTE FROM THE PRODUCER (follow it): {note}" if note else ""
     used = st.get("hooks_used") or past_hooks()
+    goal = cfg.get("money_goal") or {}
+    goal_txt = ""
+    if goal.get("target") and goal.get("by_episode") and n <= int(goal["by_episode"]):
+        left = int(goal["by_episode"]) - n + 1
+        now_cash = max(1, int(col["net_worth_start"]))
+        tgt = int(goal["target"])
+        geo = now_cash * (tgt / now_cash) ** (1 / left) if tgt > now_cash else now_cash
+        lin = now_cash + (tgt - now_cash) / left if tgt > now_cash else now_cash
+        step = int(round((geo + lin) / 2, -1))  # crescita veloce fin da subito (media tra geometrica e lineare)
+        goal_txt = (f"- MONEY GOAL: by the end of episode {goal['by_episode']} Leo must have AT LEAST ${tgt:,} "
+                    f"(now ${now_cash:,}, {left} episodes left including this one). Aim to END this episode around "
+                    f"${step:,} (it can be more, or less after a real loss, but the trend must climb FAST). Get there "
+                    "with big visible swings: bets, flips, trades, deals, prizes, a rich stranger's offer.")
     used_txt = "\n".join(f"  - {h}" for h in used[-40:]) or "  (none yet)"
     return f"""Write EPISODE {n} (PART {n}).
 
@@ -171,6 +184,7 @@ AUDIENCE RESULTS:
 {others}
 - STORY ARC: {arc_txt}
 - LEO'S CURRENT OUTFIT: {look}
+{goal_txt}
 {note}
 - New followers: {col['new_followers']}, likes on the last episode: {col['likes_last_episode']} ->
   the audience gave him ${col['money_from_audience']:,}. This audience money is ALREADY added automatically

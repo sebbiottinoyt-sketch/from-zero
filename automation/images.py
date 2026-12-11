@@ -9,14 +9,14 @@ import os
 import shutil
 import sys
 
-from common import MOCK, ROOT, config, el_make_image, ep_folder, load_json, log, make_image, save_state, state
+from common import MOCK, ROOT, ImageRefused, config, el_make_image, ep_folder, load_json, log, make_image, save_state, state
 
 STYLE = (
     "Vertical still from a 3D animated feature film (Pixar-like), cinematic lighting, rich warm colours, "
     "soft depth of field, high detail. "
 )
 IDENTITY = (
-    "The main character is EXACTLY the same young man shown in the reference images: about 19, slim, warm brown "
+    "The main character is EXACTLY the same young man shown in the reference images: 21 years old, slim, warm brown "
     "skin with freckles, big brown eyes, thick dark eyebrows, messy curly dark-brown hair with one white streak at "
     "the front. Keep his face, hair and proportions identical to the references. "
 )
@@ -29,6 +29,10 @@ FRAMING = (
     "picture free of important details and nothing important in the bottom 20%. His eyes, when visible, are open "
     "and clearly drawn. No text, no letters, no numbers, no logos, no watermarks."
 )
+
+
+SAFE_RETRY = (" Keep it tasteful and platform-safe: everyone fully clothed, no nudity, no intimacy, no drugs, "
+              "no weapons, no blood; show tension through faces, light, money and objects.")
 
 
 def outfit_text(look, changed):
@@ -85,8 +89,21 @@ def make_images(n):
             log("  (manca ELEVENLABS_API_KEY: questa immagine la fa OpenAI)")
             use_el = False
         if use_el:
-            el_make_image(ic["model"], full, use_refs, out, aspect_ratio=ic.get("aspect_ratio", "2:3"),
-                          resolution=ic.get("resolution", "1K"), quality=ic.get("quality", "medium"))
+            kw = dict(aspect_ratio=ic.get("aspect_ratio", "2:3"), resolution=ic.get("resolution", "1K"),
+                      quality=ic.get("quality", "medium"))
+            try:
+                el_make_image(ic["model"], full, use_refs, out, **kw)
+            except ImageRefused as e:
+                log(f"  ({e}: riprovo con una versione piu' sobria)")
+                safe = full + SAFE_RETRY
+                try:
+                    el_make_image(ic["model"], safe, use_refs, out, **kw)
+                except ImageRefused as e2:
+                    prev = [x for x in sorted(os.listdir(folder)) if x.endswith(".png") and x != s["image"]]
+                    if not prev:
+                        raise SystemExit(str(e2))
+                    shutil.copy(os.path.join(folder, prev[-1]), out)
+                    log(f"  (rifiutata di nuovo: uso {prev[-1]} al suo posto)")
         else:
             make_image(oc["image_model"], full, use_refs, out, size=oc["image_size"], quality=oc["image_quality"])
     if new_look:

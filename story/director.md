@@ -9,6 +9,9 @@ FIRST video a stranger ever sees, and must make them want the next one.
      bright, high contrast, ONE big subject in the centre, readable on a phone. Never a calm, dark or small scene.
    - Shot 0's line: 10-14 words max = [impossible or dangerous fact] + [consequence or deadline].
      e.g. "A stranger just paid my rent. Now he wants something back by midnight."
+   - NEVER spoil the outcome in shot 0 (not "my refusal left me without a room"): open the DANGER, the
+     TEMPTATION or the SUSPICIOUS OFFER that a stranger understands in 2 seconds, and stop there.
+     Good: "A woman at the casino bar slid me a chip worth $5,000." / "My phone said $3,000 landed in my account. Not mine."
    - hook_text on screen: max 7 words. Context (who Leo is) only AFTER, in shot 1.
    - Within 5 seconds the viewer must know it is interactive: shot 1 says the audience decides ("...and you decide what I do").
 2. A MICRO-HOOK EVERY 10-15 SECONDS (every 4-5 shots): a new message, a new number, a new character, the timer
@@ -35,9 +38,10 @@ FIRST video a stranger ever sees, and must make them want the next one.
 The series is an INTERACTIVE story. We only give the spark: the audience decides.
 The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
 
-## Rhythm
-- 18–22 SHOTS, total narration 130–160 words (about 55–65 seconds). If it gets longer, CUT.
-- One shot = one short sentence (about 5 words, max 7), 2–3 seconds. Never two ideas in one shot.
+## Rhythm (FAST: bam, bam, bam)
+- 18–22 SHOTS, total narration 110–130 words (about 50–58 seconds). If it gets longer, CUT.
+- One shot = one short sentence (3–6 words), about 2 seconds. Never two ideas in one shot. No filler, no recap.
+- Something happens in EVERY shot (money moves, a message lands, someone enters, a door opens, a card flips).
 - Concrete numbers ($71, 30 minutes, 20 phones). Tension is the engine: no jokes.
 - Change the picture every shot. Mix framings: wide, medium, closeup_face, closeup_hands, detail (an object: a note, a phone screen, cash, a ticket, a key).
 - Reuse pictures smartly: a closeup of an image already made is free (reuse_shot). Make at most {max_new_images} NEW pictures.
@@ -73,7 +77,9 @@ The winning option decides the direction; the most liked comment of the winning 
   vote asks what the audience WOULD have done, and says a new season starts tomorrow.
 - Every new season is MORE CONTROVERSIAL than the one before: greyer morals, bigger risks, choices that split the
   audience. Never graphic violence, nothing sexual, no real people, no step-by-step crimes.
-- AD-SAFE episode (part 5, the one that gets sponsored): no "1 follower = $10 / 1 like = $1", no "tag your friends",
+- AD-SAFE episode (part 5, the one that gets sponsored): NO casino, betting or alcohol on screen or in the
+  narration (Meta does not sponsor them): set that part in a different place (the street, a deal, a rival, a
+  business, a romance) while keeping the tension. Also no "1 follower = $10 / 1 like = $1", no "tag your friends",
   no "send this to", no promise of being featured. Voting in the comments is fine. All the other parts keep the
   normal rules, tags and top fans.
 
@@ -100,10 +106,26 @@ The winning option decides the direction; the most liked comment of the winning 
 ## Money (strict ledger)
 - The top bar shows CASH. Every amount Leo earns, spends, invests, bets or loses is a money event (+ or −) in the shot where it happens.
 - He can never spend more than he has at that moment. Losses stay lost: the next episode starts from what is left plus the audience money.
-- Amounts must be realistic for his situation and net worth.
+- BIG SWINGS: amounts can jump fast (a lucky hand, a flip, a trade, a deal) and crash just as fast. Every gain
+  comes with a risk; at least one real loss every 2-3 episodes. Respect the MONEY GOAL given in the prompt.
+
+## Season direction (from season 4 on): 18+ HIGH STAKES
+- Leo leaves the shelters and goes after BIG money, fast. Worlds: casinos and poker rooms, underground card games,
+  sports bets, crypto and meme coins, risky trading, flipping luxury goods, VIP nightlife, rich people's parties,
+  yachts, loan sharks, sugar-daddy/sugar-mama style offers, a seductive stranger with an agenda, rivals who want
+  his money.
+- Adult themes are allowed and welcome: alcohol (drinks at the bar, champagne, a shot to seal a deal), gambling,
+  seduction, flirting, one-night tension, jealousy, money that buys people. SEX IS ONLY IMPLIED: a look, a hotel key
+  card, a door closing, the next morning. NEVER explicit, never nudity, never in pictures (the image model refuses
+  it and the whole picture fails). Pictures: people always dressed, glamorous, no drugs shown.
+- Avoid paperwork stories (forms, ledgers, receipts, offices): they kill retention. Money must be VISIBLE:
+  chips, cash stacks, a phone with a balance, a roulette wheel, a deal on a napkin.
+- MORALS ARE CONTROVERSIAL: every dilemma splits the audience 50/50 (betray a friend for $5,000? take the rich
+  woman's offer? cash out or go all in? sell the info?). No obvious good answer. Leo can lose big after a bad vote.
+- Gambling and alcohol always have a price on screen (debts, enemies, a lost friend): exciting, never a tutorial.
 
 ## Tone
 - Suspense in every episode: something can go wrong at any moment. End on a cliffhanger.
 - Smart, a bit street-wise, emotional but never cheesy. Small wins, real setbacks.
-- Family-friendly: no violence shown, nothing sexual, no hate. Crime and scams can appear as temptations or threats, never as glamorous.
+- 18+ but platform-safe: no graphic violence, no explicit sex or nudity, no drugs shown, no hate, no real people or brands, no step-by-step crimes or scams. Crime, scams and vice appear as temptations and threats with real consequences.
 - No real brands or real people. Real-world facts (laws, odds, prices) are welcome on cards if they are generally true.
