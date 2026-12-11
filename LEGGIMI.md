@@ -7,7 +7,7 @@ Ogni giorno GitHub fa tutto da solo:
 3. **Calcola i soldi**: ogni follower nuovo = $10, ogni like = $1 → il contatore del nuovo episodio parte da lì.
 4. **Fa la classifica dei fan** e mette i primi 3 con il loro @nome nella scena "TOP SUPPORTERS".
 5. **Scrive il copione** con GPT seguendo la scelta più votata (`story/bible.md` = le regole della storia).
-6. **Crea le immagini** con GPT Image usando il ragazzo dell'episodio 1 come riferimento.
+6. **Crea le immagini** con ElevenLabs (modello `gpt-image-2.5-sunburst`) usando il ragazzo dell'episodio 1 come riferimento.
 7. **Anima il ragazzo** (respiro, testa, mani, occhi che sbattono) e monta il video con voce, contatore e barra episodi.
 8. **Pubblica il Reel** (subito, oppure dopo il tuo OK).
 
@@ -63,13 +63,18 @@ Instagram **non dice chi ti segue o chi mette like** (solo i totali), quindi i p
 2. Billing → aggiungi credito (5–10 $ bastano per partire).
 3. Se le immagini danno errore di "verification": Settings → Organization → **Verify organization**.
 
+### 3b. ElevenLabs (immagini e voce)
+Su **elevenlabs.io** → Developers → API Keys → **Create API key** (permessi: Text to Speech, Image/Flows; oppure accesso completo) e copiala.
+I crediti si scalano dal tuo piano ElevenLabs (circa 150 crediti a immagine, circa 1 credito a carattere di voce).
+
 ### 4. Token GitHub (per rinnovare da solo il token di Instagram)
 github.com → foto profilo → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate:
 repository `from-zero`, permesso **Secrets: Read and write**. Copialo.
 
 ### 5. Le chiavi segrete
-Nel repository: Settings → Secrets and variables → Actions → **New repository secret**, tre volte:
-- `OPENAI_API_KEY` = chiave del punto 3
+Nel repository: Settings → Secrets and variables → Actions → **New repository secret**, quattro volte:
+- `OPENAI_API_KEY` = chiave del punto 3 (serve ancora per scrivere il copione e animare il ragazzo)
+- `ELEVENLABS_API_KEY` = chiave del punto 3b (immagini e voce; se manca si usa OpenAI come prima)
 - `IG_TOKEN` = token del punto 2
 - `GH_PAT` = token del punto 4
 
@@ -92,7 +97,8 @@ il sistema lo trova da solo. Oppure Actions → **Pubblica episodio** → Run wo
 - Finché un episodio non è pubblicato, il sistema non ne crea un altro.
 
 ## Costi indicativi
-- Immagini: circa 0,04 $ l'una in qualità media → 5 immagini ≈ 0,20–0,30 $ a episodio.
+- Immagini (ElevenLabs): circa 150 crediti l'una → fino a 14 immagini ≈ 2.100 crediti a episodio.
+- Voce (ElevenLabs): circa 1 credito a carattere → circa 700 crediti a episodio.
 - Copione e animazione: pochi centesimi.
 - GitHub Actions: gratis per i repository pubblici.
 
@@ -102,8 +108,12 @@ il sistema lo trova da solo. Oppure Actions → **Pubblica episodio** → Run wo
 - `data/collect_epNN.json`: voti, follower, like e classifica fan usati per l'episodio NN.
 - `episodes/epNN/episode.json`: il copione montato (scene, testi, soldi, animazioni).
 
+## Immagini
+In `config.json` → `images`: `provider` (`elevenlabs` oppure `openai`), `model`, `aspect_ratio`, `resolution`, `quality`.
+
 ## Voce
-Voce di un ragazzo (Kokoro, gratis, gira dentro GitHub). Le impostazioni sono in `config.json` → `voice`.
+Voce di un ragazzo con ElevenLabs (Liam, `el_voice_id`), con OpenAI e Kokoro come riserva se ElevenLabs non risponde.
+Le impostazioni sono in `config.json` → `voice` (`tts`, `el_voice_id`, `el_model`, `el_stability`, `el_style`, `el_speed`).
 Le voci generate restano in `episodes/epNN/voice/` e vengono riusate finché il testo non cambia.
 
 ## Musica

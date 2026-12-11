@@ -26,6 +26,7 @@ jobs:
     timeout-minutes: 60
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       KOKORO_DIR: ${{ github.workspace }}/kokoro
     steps:

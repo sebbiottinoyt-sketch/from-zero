@@ -11,7 +11,7 @@ output/<cartella>.mp4 in 1080x1920 (Reel) con:
   - movimento di camera morbido + effetti (pioggia, polvere, bolle, scintille, bagliori)
   - barra in alto con logo, episodio, contatore NET WORTH a rulli ed elenco episodi
   - monete che volano nel contatore con suono "cha-ching"
-  - didascalie animate, voce narrante (edge-tts; Kokoro offline come riserva)
+  - didascalie animate, voce narrante (ElevenLabs; OpenAI/Kokoro come riserva)
   - musica di sottofondo se esiste assets/music.mp3
 """
 import glob
@@ -141,6 +141,36 @@ def _openai(text, ep, path_base):
     return mp3
 
 
+def _elevenlabs(text, ep, path_base):
+    """Voce via ElevenLabs (POST /v1/text-to-speech/{voice_id}): la stessa voce in tutte le puntate."""
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        raise RuntimeError("manca ELEVENLABS_API_KEY")
+    vs = {"stability": ep.get("el_stability", 0.45), "similarity_boost": ep.get("el_similarity", 0.75),
+          "style": ep.get("el_style", 0.3), "use_speaker_boost": True, "speed": ep.get("el_speed", 1.05)}
+    payload = {"text": text, "model_id": ep.get("el_model", "eleven_multilingual_v2"), "voice_settings": vs}
+    mp3 = path_base + ".mp3"
+    last = None
+    for a in range(3):
+        try:
+            r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{ep.get('el_voice_id', 'TX3LPaxmHKxFdv7VOQHJ')}",
+                              params={"output_format": "mp3_44100_128"},
+                              headers={"xi-api-key": key, "Content-Type": "application/json"},
+                              json=payload, timeout=120)
+            if r.status_code == 200:
+                with open(mp3, "wb") as f:
+                    f.write(r.content)
+                return mp3
+            last = f"{r.status_code}: {r.text[:200]}"
+            if r.status_code < 500 and r.status_code != 429:
+                break
+        except requests.RequestException as e:
+            last = str(e)
+        import time
+        time.sleep(5 * (a + 1))
+    raise RuntimeError(f"ElevenLabs TTS errore {last}")
+
+
 def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     """Voce narrante. Le voci gia' generate restano in episodes/epXX/voice/ e vengono riusate
     finche' il testo e le impostazioni non cambiano (cosi' il video esce sempre uguale)."""
@@ -150,14 +180,17 @@ def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     fx = ep.get("voice_fx", "")
     key = json.dumps([text, tts, ep.get("kokoro_voice"), ep.get("kokoro_speed"), ep.get("voice"),
                       ep.get("voice_rate"), ep.get("openai_voice"), ep.get("openai_tts_model"),
-                      ep.get("openai_tts_speed"), ep.get("openai_tts_instructions"), fx])
+                      ep.get("openai_tts_speed"), ep.get("openai_tts_instructions"), fx]
+                     + ([ep.get("el_voice_id"), ep.get("el_model"), ep.get("el_stability"), ep.get("el_similarity"),
+                         ep.get("el_style"), ep.get("el_speed")] if tts == "elevenlabs" else []))
     cache_wav = cache_key = None
     if ep_dir:
         vd = os.path.join(ep_dir, "voice")
         cache_wav, cache_key = os.path.join(vd, f"v{idx + 1:02d}.wav"), os.path.join(vd, f"v{idx + 1:02d}.txt")
         if os.path.exists(cache_wav) and os.path.exists(cache_key) and open(cache_key).read() == key:
             return load_audio(cache_wav)
-    orders = {"kokoro": [_kokoro, _edge], "openai": [_openai, _kokoro]}
+    orders = {"kokoro": [_kokoro, _edge], "openai": [_openai, _kokoro],
+              "elevenlabs": [_elevenlabs, _openai, _kokoro]}
     order = orders.get(tts, [_edge, _kokoro])
     for fn in order:
         try:

@@ -123,3 +123,83 @@ def make_image(model, prompt, refs, out_path, size="1024x1536", quality="medium"
     with open(out_path, "wb") as f:
         f.write(raw)
     return out_path
+
+
+# ----------------------------------------------------------------------------
+# ElevenLabs (immagini con l'API Flows: POST /v1/flows/image, poi GET finche' e' pronta)
+# ----------------------------------------------------------------------------
+EL_API = "https://api.elevenlabs.io"
+
+
+def el_key():
+    k = os.environ.get("ELEVENLABS_API_KEY")
+    if not k:
+        raise SystemExit("Manca ELEVENLABS_API_KEY (secret di GitHub)")
+    return k
+
+
+def _el_ref(path):
+    with open(path, "rb") as f:
+        b64 = base64.b64encode(f.read()).decode()
+    low = path.lower()
+    mime = "image/png" if low.endswith(".png") else "image/webp" if low.endswith(".webp") else "image/jpeg"
+    return {"type": "inline_base64", "content_base64": b64, "mime_type": mime}
+
+
+def el_make_image(model, prompt, refs, out_path, aspect_ratio="2:3", resolution="1K", quality="medium",
+                  max_wait=900):
+    """Crea un'immagine con ElevenLabs. Con refs (fino a 10) tiene lo stesso personaggio.
+    Le generazioni fallite non vengono addebitate; in caso di errore temporaneo riprova (max 3 volte)."""
+    headers = {"xi-api-key": el_key(), "Content-Type": "application/json"}
+    body = {"model_id": model, "prompt": prompt, "aspect_ratio": aspect_ratio,
+            "resolution": resolution, "quality": quality}
+    if refs:
+        body["images"] = [_el_ref(p) for p in refs[:10]]
+    last = None
+    for attempt in range(3):
+        r = None
+        for a in range(3):
+            try:
+                r = requests.post(f"{EL_API}/v1/flows/image", headers=headers, json=body, timeout=120)
+                if r.status_code < 500 and r.status_code != 429:
+                    break
+                last = f"{r.status_code}: {r.text[:300]}"
+            except requests.RequestException as e:
+                last = str(e)
+            time.sleep(10 * (a + 1))
+        if r is None or r.status_code >= 400:
+            raise SystemExit(f"ElevenLabs immagine errore: {last or (r.status_code, r.text[:800])}")
+        gen_id = r.json()["id"]
+        t0 = time.time()
+        while time.time() - t0 < max_wait:
+            time.sleep(6)
+            try:
+                g = requests.get(f"{EL_API}/v1/flows/image/{gen_id}", headers=headers, timeout=60)
+            except requests.RequestException as e:
+                last = str(e)
+                continue
+            if g.status_code >= 400:
+                last = f"{g.status_code}: {g.text[:300]}"
+                continue
+            d = g.json()
+            if d.get("status") == "completed":
+                raw = requests.get(d["content_url"], timeout=180).content
+                if "png" not in d.get("content_mime_type", "png") and out_path.lower().endswith(".png"):
+                    # converte in PNG per il montaggio (stesso nome file di prima)
+                    import io
+                    from PIL import Image
+                    buf = io.BytesIO()
+                    Image.open(io.BytesIO(raw)).convert("RGB").save(buf, "PNG")
+                    raw = buf.getvalue()
+                with open(out_path, "wb") as f:
+                    f.write(raw)
+                return out_path
+            if d.get("status") == "failed":
+                last = f"{d.get('failure_reason')}: {d.get('error_message')}"
+                if d.get("failure_reason") in ("moderated", "invalid_parameters"):
+                    raise SystemExit(f"ElevenLabs ha rifiutato l'immagine ({last})")
+                break
+        else:
+            last = f"tempo scaduto per la generazione {gen_id}"
+        log(f"  (immagine non riuscita, riprovo: {last})")
+    raise SystemExit(f"ElevenLabs immagine non riuscita: {last}")

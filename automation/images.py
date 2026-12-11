@@ -1,4 +1,4 @@
-"""Crea con GPT Image le immagini delle scene che non esistono ancora.
+"""Crea (con ElevenLabs, o con OpenAI se in config.json images.provider = "openai") le immagini delle scene che non esistono ancora.
 
 Il volto di Leo e' sempre lo stesso (immagini di riferimento); il vestito cambia con la storia:
 l'outfit attuale e' in data/state.json -> "look". Quando la puntata gli fa cambiare vestito
@@ -9,7 +9,7 @@ import os
 import shutil
 import sys
 
-from common import MOCK, ROOT, config, ep_folder, load_json, log, make_image, save_state, state
+from common import MOCK, ROOT, config, el_make_image, ep_folder, load_json, log, make_image, save_state, state
 
 STYLE = (
     "Vertical still from a 3D animated feature film (Pixar-like), cinematic lighting, rich warm colours, "
@@ -79,7 +79,16 @@ def make_images(n):
             outfit = outfit_text(cur_look, bool(look.get("description")) and ref_paths == cfg["character_refs"])
         full = STYLE + IDENTITY + outfit + "Scene: " + prompt + FRAMING
         log(f"  immagine {s['image']}{' (nuovo outfit)' if wears_new else ''}: {prompt[:70]}...")
-        make_image(oc["image_model"], full, use_refs, out, size=oc["image_size"], quality=oc["image_quality"])
+        ic = cfg.get("images") or {}
+        use_el = ic.get("provider", "openai") == "elevenlabs"
+        if use_el and not os.environ.get("ELEVENLABS_API_KEY"):
+            log("  (manca ELEVENLABS_API_KEY: questa immagine la fa OpenAI)")
+            use_el = False
+        if use_el:
+            el_make_image(ic["model"], full, use_refs, out, aspect_ratio=ic.get("aspect_ratio", "2:3"),
+                          resolution=ic.get("resolution", "1K"), quality=ic.get("quality", "medium"))
+        else:
+            make_image(oc["image_model"], full, use_refs, out, size=oc["image_size"], quality=oc["image_quality"])
     if new_look:
         st = state()
         st["look"] = {"description": new_look, "since_episode": n,

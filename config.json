@@ -12,6 +12,13 @@
     "image_quality": "medium",
     "image_size": "1024x1536"
   },
+  "images": {
+    "provider": "elevenlabs",
+    "model": "gpt-image-2.5-sunburst",
+    "aspect_ratio": "2:3",
+    "resolution": "1K",
+    "quality": "medium"
+  },
   "auto_publish": true,
   "ai_label": true,
   "money": {
@@ -51,7 +58,13 @@
     "episodes/ep01/01-station-night.png"
   ],
   "voice": {
-    "tts": "openai",
+    "tts": "elevenlabs",
+    "el_voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "el_model": "eleven_multilingual_v2",
+    "el_stability": 0.45,
+    "el_similarity": 0.75,
+    "el_style": 0.3,
+    "el_speed": 1.05,
     "openai_voice": "ash",
     "openai_tts_model": "gpt-4o-mini-tts",
     "openai_tts_speed": 1.05,
