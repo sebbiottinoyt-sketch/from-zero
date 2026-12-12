@@ -1,0 +1,579 @@
+{
+  "hook_text": "WOULD YOU SELL YOUR ONLY FAMILY PHOTO?",
+  "title": "WOULD YOU SELL YOUR ONLY FAMILY PHOTO?",
+  "new_look": "",
+  "arc_title": "The Missing Portrait",
+  "arc_part": 1,
+  "is_arc_finale": false,
+  "day_label": "DAY 16",
+  "summary": "The SHARE/LEAVE vote tied, so Leo chose SHARE and slept on Jo’s floor, putting her lease at risk. He took a $600 overnight gallery setup shift and spent $60 on a used phone, bringing his cash to $744. Collector Mira offered another $600 for his sister’s photo, claiming her brother painted the girl—but the night porter denied it and pointed to a blue thread linking it to Portrait Seventeen. The missing portrait arrives with the girl’s face painted over; the photo’s sale and its connection to the portrait remain unresolved.",
+  "chosen_comment_index": -1,
+  "shots": [
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Bright, high-contrast closeup of Leo, 21, slim, warm brown skin with freckles, big brown eyes, thick dark eyebrows, messy curly dark-brown hair with one white streak, burnt-orange knitted beanie and small beige nose bandage. His face shows one clear emotion: shock. Beside his face, a well-dressed collector holds a bright stack of cash beside Leo’s old photo of a smiling girl. Original worn grey hoodie with small star patch, ripped dark jeans, dirty white sneakers, olive-green canvas backpack with big tan star patch. Dominant cobalt-blue season tint, warm gold highlights, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "A stranger offers *$600* for my sister’s only photo—by midnight.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "OFFER",
+          "value": "$600 · MIDNIGHT",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo stands at dawn outside a modest boarding house, his backpack on one shoulder, looking toward the street. Same face, white hair streak, burnt-orange beanie, nose bandage, worn grey hoodie with star patch, ripped dark jeans and dirty white sneakers. Dominant cobalt-blue season tint, warm amber dawn highlights, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Team *SHARE* tied *LEAVE*; I chose SHARE. I’m homeless, $204; you decide.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$204",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        },
+        {
+          "type": "card",
+          "label": "AUDIENCE",
+          "value": "+$1",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 1,
+      "framing": "closeup_face",
+      "narration": "Team *LEAVE*, your caution still matters.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. At a boarding-house doorway, Leo returns a folded floor mat to Jo before stepping into the dawn. Jo looks worried; a small lease notice is pinned inside the door. Leo wears his original street clothes and star-patched backpack. Dominant cobalt-blue season tint, warm amber highlights, no legible text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Jo’s *mat* saved me; her lease could crack.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. A small art truck unloads framed portraits beside Leo on a busy sidewalk; he turns as a large frame nearly blocks his path. Same original street outfit and backpack. Dominant cobalt-blue season tint, warm gold highlights, no brands, no text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "An *art truck* blocks my route.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Outside a refined private gallery, Mira, a composed woman in elegant clothes, urgently gestures toward a row of framed portraits while speaking to Leo. Leo listens, wary. Dominant cobalt-blue season tint with warm gold lighting, no brands, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "Mira’s crew quit; her *preview* opens tonight.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "MIRA · COLLECTOR",
+          "value": "",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 5,
+      "framing": "closeup_hands",
+      "narration": "She offers *$600* for setup.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SHIFT PAY",
+          "value": "$600",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Inside a private gallery, Leo faces twenty carefully wrapped portraits stacked beneath high ceilings. Mira points to the last empty display wall. Dominant cobalt-blue season tint, warm gold spotlights, no brands, no text.",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "Twenty portraits, *six hours*, no crew.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "set",
+        "label": "PREVIEW OPENS IN",
+        "seconds": 21600
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "PORTRAITS",
+          "value": "20",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "medium",
+      "narration": "I take it; the *night* starts.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Closeup of Leo’s hands buying a plain, used phone from a small repair stall; a modest stack of bills changes hands. His worn hoodie sleeve and star patch are visible. Dominant cobalt-blue season tint, warm gold highlights, no brands, no legible text.",
+      "reuse_shot": -1,
+      "framing": "closeup_hands",
+      "narration": "A used phone costs *$60*.",
+      "money": [
+        {
+          "amount": -60,
+          "label": "USED PHONE",
+          "at": 0.6
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 7,
+      "framing": "detail",
+      "narration": "The *wrapped portrait* stays locked.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "jump",
+        "label": "PREVIEW OPENS IN",
+        "seconds": 10800
+      },
+      "overlays": []
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo holds his old photo of a smiling girl as Mira notices it across the gallery. Her expression shifts from businesslike to startled. Same street clothes and face. Dominant cobalt-blue season tint, warm gold gallery lights, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "Mira sees my *sister’s photo*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    },
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 11,
+      "framing": "closeup_hands",
+      "narration": "Her face changes; *another $600*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "MIRA",
+          "value": "",
+          "color": "white",
+          "sender": "MIRA",
+          "text": "I’ll pay $600 for that photo.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Mira speaks to Leo in the gallery while an older night porter watches from the shadowed doorway, clearly listening. Leo grips the photo in one hand. Dominant cobalt-blue season tint, warm gold spotlights, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "“My brother painted her,” she *says*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "say",
+          "label": "MIRA",
+          "value": "",
+          "color": "white",
+          "sender": "MIRA",
+          "text": "My brother painted her.",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 13,
+      "framing": "closeup_face",
+      "narration": "The porter contradicts her: *“Never.”*",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "tag",
+          "label": "NIGHT PORTER",
+          "value": "",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.1
+        },
+        {
+          "type": "say",
+          "label": "NIGHT PORTER",
+          "value": "",
+          "color": "white",
+          "sender": "NIGHT PORTER",
+          "text": "He never painted her.",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Closeup of Leo’s hands turning over the old photo. A tiny blue thread is knotted through one corner; the porter’s finger points to it. Dominant cobalt-blue season tint, warm gold highlights, no text.",
+      "reuse_shot": -1,
+      "framing": "detail",
+      "narration": "He points to the *blue knot*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "PHOTO BACK",
+          "value": "BLUE THREAD",
+          "color": "yellow",
+          "sender": "",
+          "text": "",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": 15,
+      "framing": "detail",
+      "narration": "It marks *Portrait Seventeen*, missing for years.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "red",
+        "label": "PREVIEW OPENS IN",
+        "seconds": 300
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "SEND THIS TO",
+          "value": "The friend who’d sell a memory",
+          "color": "white",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. Leo finishes arranging frames as Mira hands him a thick envelope of cash; he looks exhausted but stunned. Same original street clothes. Dominant cobalt-blue season tint, warm gold gallery lighting, no brands, no text.",
+      "reuse_shot": -1,
+      "framing": "medium",
+      "narration": "I finish; she pays *$600*.",
+      "money": [
+        {
+          "amount": 600,
+          "label": "GALLERY SETUP",
+          "at": 0.7
+        }
+      ],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "hide",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "card",
+          "label": "CASH",
+          "value": "$744",
+          "color": "green",
+          "sender": "",
+          "text": "",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "impact": true,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "Vertical 9:16, cinematic 3D animated movie look. A newly arrived portrait is uncovered in the gallery: the same smiling girl from Leo’s photo, but her painted face is obscured by a fresh, uneven layer of paint. Leo recoils in the foreground; Mira freezes beside it. Dominant cobalt-blue season tint, warm gold highlights, no red, no text.",
+      "reuse_shot": -1,
+      "framing": "closeup_face",
+      "narration": "The missing frame arrives—girl’s face *painted over*.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": [
+        {
+          "type": "alert",
+          "label": "",
+          "value": "",
+          "color": "red",
+          "sender": "",
+          "text": "FACE PAINTED OVER",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "impact": false,
+      "wears_new": false,
+      "character": true,
+      "image_prompt": "",
+      "reuse_shot": -1,
+      "framing": "wide",
+      "narration": "SELL, *$600*, but lose my only photo? KEEP it, risk losing her lead? Tomorrow, we uncover the paint.",
+      "money": [],
+      "stats": {
+        "home": "",
+        "job": ""
+      },
+      "timer": {
+        "action": "none",
+        "label": "",
+        "seconds": 0
+      },
+      "overlays": []
+    }
+  ],
+  "vote": {
+    "image_prompt": "Vertical 9:16 split composition echoing the gallery portrait. Leo stands in the middle, seen from behind, deciding. LEFT half warm amber: an envelope of $600 beside his old photo. RIGHT half cold cobalt-blue: the portrait with its face painted over, the blue thread visible. Cinematic 3D animated movie look, strong readable shapes, no text.",
+    "question": "WHAT WOULD YOU DO?",
+    "options": [
+      {
+        "label": "SELL",
+        "sub": "Extra $600 now; lose your only photo."
+      },
+      {
+        "label": "KEEP",
+        "sub": "No sale; risk losing Mira’s lead."
+      }
+    ],
+    "narration": "SELL, *$600*, but lose my only photo? KEEP it, risk losing her lead? Tomorrow, we uncover the paint."
+  },
+  "instagram_caption": "WOULD YOU SELL YOUR ONLY FAMILY PHOTO?\nThe SHARE/LEAVE vote tied; I chose SHARE. Tonight, $600 could buy my sister’s photo.\nCASH: $744. Each follower = $10; each like = $1.\nSELL or KEEP?\nPick your team and tell me WHY: the most liked comment from the winning team decides how it happens.\nYour vote decides Part 17. Follow so you don't miss it.\nTag your friends: the top fans appear in the next episode\n#fromzero #mystery #money #choice"
+}

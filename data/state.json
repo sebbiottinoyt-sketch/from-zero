@@ -427,7 +427,35 @@
       "published_at": "2026-12-11T12:18:37+00:00",
       "followers_at_publish": 40,
       "auto": true,
-      "story_id": "18088411118719088"
+      "story_id": "18088411118719088",
+      "followers_counted": 40
+    },
+    {
+      "episode": 16,
+      "folder": "ep16",
+      "day_label": "DAY 16",
+      "title": "WOULD YOU SELL YOUR ONLY FAMILY PHOTO?",
+      "summary": "The SHARE/LEAVE vote tied, so Leo chose SHARE and slept on Jo’s floor, putting her lease at risk. He took a $600 overnight gallery setup shift and spent $60 on a used phone, bringing his cash to $744. Collector Mira offered another $600 for his sister’s photo, claiming her brother painted the girl—but the night porter denied it and pointed to a blue thread linking it to Portrait Seventeen. The missing portrait arrives with the girl’s face painted over; the photo’s sale and its connection to the portrait remain unresolved.",
+      "vote_options": [
+        "SELL",
+        "KEEP"
+      ],
+      "stats": {
+        "home": "NO",
+        "job": "CAR WASH"
+      },
+      "arc": {
+        "title": "The Missing Portrait",
+        "part": 1,
+        "season": 4,
+        "finale": false
+      },
+      "final_net_worth": 743,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null,
+      "auto": true
     }
   ],
   "last_followers": 4,
@@ -476,6 +504,7 @@
     "EP12: ONE ROOM. TWO CLAIMS. $60 TO HOLD. | At closing, Mara puts Jo’s key in my hand.",
     "EP13: ONE KEY. TWO CLAIMS. $60. | Jo's inside, but the key is mine.",
     "EP14: ONE SIGNATURE. ONE BED. WHO LOSES? | One signature could cost me Room Four.",
-    "EP15: MY REFUSAL LEAVES ME WITHOUT A ROOM | My refusal gives Jo my bed—and leaves me without a room tonight."
+    "EP15: MY REFUSAL LEAVES ME WITHOUT A ROOM | My refusal gives Jo my bed—and leaves me without a room tonight.",
+    "EP16: WOULD YOU SELL YOUR ONLY FAMILY PHOTO? | A stranger offers $600 for my sister’s only photo—by midnight."
   ]
 }
