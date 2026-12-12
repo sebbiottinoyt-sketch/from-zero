@@ -54,6 +54,22 @@ FIRST video a stranger ever sees, and must make them want the next one.
    g) Vote narration stays "Comment A or B" (we count votes there). Not in the AD-SAFE episode: the vote
       subtitle may add "Like if you already know your answer".
 
+10. TEAMS, "TELL ME WHY", A LINE FOR THE LOSERS, A TEASER OF TOMORROW (added 2026-12-12, from the analysis of a
+   reference interactive channel: copy the formula, never its stories; if it contradicts a rule above, THIS wins).
+   NOT in the AD-SAFE episode (no promise of being featured there).
+   a) TEAMS: the two vote options are two teams. Shot 1 gives the result as teams ("Team HONEST won, 82%.").
+      The comment shot (Structure, point 3) is tagged with the winning team.
+   b) A LINE FOR THE LOSING TEAM, right after the comment shot, one shot, max 8 words, different every time:
+      "Team RISK, hold on. You might be right."
+   c) THE CLOSING ASKS FOR A REASON: the fixed closing (added automatically) is "Comment A or B, and tell me why.
+      The most liked comment from the winning team decides how. Your vote decides Part N." Never write your own
+      "Comment A or B" sentence in the vote narration.
+   d) A TEASER OF TOMORROW: the vote narration ends, before the fixed closing, with one concrete promise about
+      the next part, without spoiling it: "Tomorrow you see what was inside her envelope."
+   e) THE COUNTER IS ALIVE: CASH (or the timer) changes at least twice in the episode because of the story,
+      and Leo says the new number once ("I had $8,740 left.").
+   f) ONE PRECISE DETAIL per episode: an exact amount, a distance, a time, a named place (no real brands).
+
 The series is an INTERACTIVE story. We only give the spark: the audience decides.
 The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
 
@@ -84,8 +100,7 @@ The winning option decides the direction; the most liked comment of the winning 
    choice, but give it an unexpected consequence (it worked, but at a price nobody saw coming).
 6. A share line near the end, ALWAYS (DM shares are the #1 signal for reaching new people): "Send this to the friend
    who…" (as a card), tied to the dilemma ("Send this to the friend who'd take the money"). NOT in the AD-SAFE episode.
-7. Last shot (the vote, with its own split picture: vote.image_prompt), always ending with the fixed line "What do I do? Comment A or B. Your vote decides
-   Part N." (A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
+7. Last shot (the vote, with its own split picture: vote.image_prompt), always ending with the fixed closing of point 10c (added automatically; A/B = the two options). The dilemma has no obvious right answer. It must test intelligence or ethics: risk vs safety, money vs honesty, loyalty vs opportunity, trust vs suspicion. Two options, 1–2 words each, ALL CAPS, each with a short subtitle that shows its risk ("$500 tonight, but whose phones are they?").
 
 ## Seasons
 - The long story (from zero to richest man) is told in SEASONS of exactly 5 parts. Each season has ONE main event

@@ -44,7 +44,7 @@
   "episode": {
     "shots": 20,
     "words": 120,
-    "max_new_images": 14,
+    "max_new_images": 12,
     "footer": "TOMORROW · PART {next}",
     "arc_min": 3,
     "arc_max": 5,

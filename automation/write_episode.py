@@ -205,6 +205,10 @@ shot 1 or 2 has a yellow card "YOUR CALL" = "A or B?" (the two vote words); a nu
 screen within the first 3 shots; open a new small question before closing the previous one; a second hook
 around the middle; the main question stays open until the vote. A micro-hook every 4-5 shots
 (a new message, number, character or deadline that makes things worse); never two descriptive shots in a row.
+PLAYBOOK POINT 10 (mandatory, not in the AD-SAFE episode): shot 1 names the two sides as teams ("Team A won,
+61%"); right after the comment shot, ONE short line for the losing team; CASH changes at least twice; the vote
+narration ends with a concrete teaser of tomorrow BEFORE any "Comment" sentence (the fixed closing is added
+automatically: do not write "Comment A or B" yourself).
 The shot right before the vote is a CLIFFHANGER (a new threat or revelation, not a summary). Mark the twist
 (and at most 2 other shocks) with impact=true. Both vote options must be tempting AND have a visible cost.
 HOOKS ALREADY USED (never repeat them or their idea, never start the same way):
@@ -213,7 +217,8 @@ Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
 {"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
 instagram_caption, in this order: 1) the hook question with "you" (same idea as hook_text, max 100 characters),
 2) the vote result in one line (e.g. "67% chose WAIT.") and a tension line without spoilers, 3) CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
-the question with the two options in CAPS, "Your vote decides Part {n + 1}. Follow so you don't miss it.",
+the question with the two options in CAPS, "Pick your team and tell me WHY: the most liked comment from the
+winning team decides how it happens.", "Your vote decides Part {n + 1}. Follow so you don't miss it.",
 "Tag your friends: the top fans appear in the next episode", 3-4 hashtags incl. #fromzero (hashtags on the
 last line). Do NOT list the fans: the top fans section is added automatically.
 """
@@ -228,16 +233,21 @@ AD_SAFE_NOTE = (
     "Follow so you don't miss it.\", 3-4 hashtags.")
 
 
-def closing_line(narr, opts, n, finale):
-    """Chiusura fissa (come nella guida): 'What do I do? Comment A or B. Your vote decides Part N.'"""
+def closing_line(narr, opts, n, finale, ad=False):
+    """Chiusura fissa: 'What do I do? Comment A or B, and tell me why. The most liked comment from the
+    winning team decides how. Your vote decides Part N.' (puntata AD-SAFE: senza la promessa sul commento)."""
     if "vote decides" in narr.lower() or len(opts) < 2:
         return narr
     a, b = opts[0]["label"].title(), opts[1]["label"].title()
     end = "Your vote decides the next season." if finale else f"Your vote decides Part {n + 1}."
-    tail = f"Comment *{a}*... or *{b}*. {end}"
+    if ad or finale:
+        tail = f"Comment *{a}*... or *{b}*. {end}"
+    else:
+        tail = (f"Comment *{a}*... or *{b}*, and tell me *why*. "
+                f"The most liked comment from the winning team decides how. {end}")
     if "comment" in narr.lower():  # tolgo la vecchia frase "Comment X or Y" scritta da GPT
         narr = re.split(r"(?i)\bcomment\b", narr)[0].strip().rstrip(".,;:")
-        narr = (narr + ".") if narr else ""
+        narr = (narr if narr[-1] in "?!" else narr + ".") if narr else ""
     if "what do i do" not in narr.lower() and "?" not in narr:
         narr = (narr + " What do I do?").strip()
     return f"{narr} {tail}".strip()
@@ -394,7 +404,7 @@ def build_episode(n, cfg, st, col, script):
                                                                               "darken": 0.45, "blur": 3}
     scenes.append({
         **cta_scene_img, "duration": 5.0, "timer": "hide",
-        "narration": closing_line(script["vote"]["narration"].strip(), opts, n, finale),
+        "narration": closing_line(script["vote"]["narration"].strip(), opts, n, finale, ad=is_ad),
         "camera": {"zoom": [1.05, 1.1]},
         "cta": {"title": script["vote"]["question"].upper()[:26], "options": opts, "fans": fans,
                 "footer": footer.format(next=n + 1), "finale": finale,
