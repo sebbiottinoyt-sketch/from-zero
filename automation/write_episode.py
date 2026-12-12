@@ -33,8 +33,9 @@ SCHEMA = {
     "required": ["hook_text", "title", "day_label", "summary", "chosen_comment_index", "arc_title", "arc_part", "is_arc_finale",
                  "new_look", "shots", "vote", "instagram_caption"],
     "properties": {
-        "hook_text": {"type": "string", "description": "big text on the FIRST frame (the cold open), max 7 words, ALL CAPS: the "
-                      "stakes of THIS episode for a stranger, readable without sound (e.g. 'HOMELESS. $500 FOR STOLEN PHONES?')"},
+        "hook_text": {"type": "string", "description": "big text on the FIRST frame (the cold open), ALL CAPS: a QUESTION to the viewer with "
+                      "'YOU' about the dilemma of THIS episode, 5-8 words, max 45 characters, readable without sound "
+                      "(e.g. 'WOULD YOU TAKE HER $5,000?')"},
         "title": STR,
         "new_look": {"type": "string",
                      "description": "empty, or the FULL description of Leo's new outfit if he changes clothes in this episode"},
@@ -198,7 +199,11 @@ Shot 0 is the COLD OPEN: a flash-forward to the most tense moment of THIS episod
 with its most dramatic new picture (the later shot of that moment can reuse_shot 0). Shot 1 rewinds: who Leo is
 in a few words + the vote result + that the viewers control his life ("...and you decide what I do").
 HOOK CHECK (see the VIRAL PLAYBOOK): shot 0 narration = [impossible/dangerous fact] + [consequence or deadline],
-10-14 words max; its picture is bright, high-contrast, one big centered subject. A micro-hook every 4-5 shots
+10-14 words max; its picture is bright, high-contrast, a well-lit closeup_face with one clear emotion.
+PLAYBOOK POINT 9 (mandatory): hook_text is a question with "YOU" (5-8 words); title starts with the same question;
+shot 1 or 2 has a yellow card "YOUR CALL" = "A or B?" (the two vote words); a number (amount or timer) is on
+screen within the first 3 shots; open a new small question before closing the previous one; a second hook
+around the middle; the main question stays open until the vote. A micro-hook every 4-5 shots
 (a new message, number, character or deadline that makes things worse); never two descriptive shots in a row.
 The shot right before the vote is a CLIFFHANGER (a new threat or revelation, not a summary). Mark the twist
 (and at most 2 other shocks) with impact=true. Both vote options must be tempting AND have a visible cost.
@@ -206,8 +211,8 @@ HOOKS ALREADY USED (never repeat them or their idea, never start the same way):
 {used_txt}
 Money events: "at" is 0.2-0.9 (moment inside the shot). Overlays "at" 0.0-0.5.
 {"(AD-SAFE episode: IGNORE the rules/tag lines below; see AD-SAFE note.)" if is_ad else ""}
-instagram_caption, in this order: 1) the vote result in one line (e.g. "67% chose WAIT."), 2) a tension line
-without spoilers, 3) CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
+instagram_caption, in this order: 1) the hook question with "you" (same idea as hook_text, max 100 characters),
+2) the vote result in one line (e.g. "67% chose WAIT.") and a tension line without spoilers, 3) CASH now, the rules (follower = ${cfg['money']['per_follower']}, like = ${cfg['money']['per_like']}),
 the question with the two options in CAPS, "Your vote decides Part {n + 1}. Follow so you don't miss it.",
 "Tag your friends: the top fans appear in the next episode", 3-4 hashtags incl. #fromzero (hashtags on the
 last line). Do NOT list the fans: the top fans section is added automatically.

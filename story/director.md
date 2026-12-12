@@ -35,6 +35,25 @@ FIRST video a stranger ever sees, and must make them want the next one.
 8. SOUND (automatic): impact=true gives a boom + white flash (max 3, on the twist and the biggest shocks); the timer
    ticks when it jumps; a heartbeat starts when the timer turns red. Use timer "red" when time becomes the problem.
 
+9. WHAT THE 100 FRESH VIRAL VIDEOS DO (added 2026-12-12; if it contradicts a rule above, THIS wins).
+   Source: 100 Shorts of our niche published after 2026-11-22, all above 760,000 views.
+   a) hook_text IS A QUESTION TO THE VIEWER with "YOU": 5-8 words, max 45 characters, one dilemma, e.g.
+      "WOULD YOU TAKE HER $5,000?", "WOULD YOU BET IT ALL?", "COULD YOU WALK AWAY FROM $20,000?".
+      Never the season name, never "PART N". The title and the first caption line are the same question.
+   b) THE CHOICE IS VISIBLE EARLY: shot 1 or shot 2 carries a yellow card, label "YOUR CALL", value "A or B?"
+      (the two vote words in CAPS). The viewer knows in 5 seconds what they will be asked.
+   c) SHOT 0 IS A FACE: framing closeup_face, Leo (or the threat) with ONE clear emotion (fear, shock, temptation),
+      well lit, saturated colours, the money or the danger next to him. Night scene = light the face (neon, phone
+      screen, headlights). Never a dark frame, never an object alone.
+   d) A NUMBER ON SCREEN IN THE FIRST 5 SECONDS: a card with the amount at stake, or the timer.
+   e) LOOPS: shot 0 opens the MAIN question and it stays open until the last shot (and is answered only in the
+      next part). Every 4-5 shots open a NEW small question BEFORE answering the previous one. Around the middle,
+      a second hook for people about to swipe: a new fact, number or message (never a banned phrase).
+      The video stops right after the vote: no goodbye, no recap.
+   f) EVERY PART STANDS ALONE: a stranger must get premise, danger and choice in the first 5 seconds.
+   g) Vote narration stays "Comment A or B" (we count votes there). Not in the AD-SAFE episode: the vote
+      subtitle may add "Like if you already know your answer".
+
 The series is an INTERACTIVE story. We only give the spark: the audience decides.
 The winning option decides the direction; the most liked comment of the winning team decides HOW it happens.
 
